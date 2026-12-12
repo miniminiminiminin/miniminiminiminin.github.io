@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "crate-cut",
+    "name": "상자판",
+    "type": "제목용",
+    "tags": [
+      "Crate Cut",
+      "물류",
+      "포장",
+      "창고",
+      "스텐실",
+      "운송",
+      "OFL"
+    ],
+    "about": "상자 외부에 품목과 구역을 표시하는 스텐실 서체입니다. ㅁ과 ㅇ, 영문 O와 숫자 0의 윗변과 아랫변을 끊어 바탕이 보이도록 했습니다.",
+    "file": "fonts/crate-cut/CrateCut.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/crate-cut/CrateCut-Regular.ttf",
+        "web": "fonts/crate-cut/CrateCut-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/crate-cut/CrateCut.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/crate-cut/OFL.txt"
+    }
+  },
+  {
     id: "read-even-serif",
     name: "저대비 명조",
     type: "명조",
