@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "yeoul-letter-flow",
+    name: "여울편지 이음",
+    type: "손글씨",
+    tags: ["Yeoul Letter Flow", "여울편지", "필기체", "흘림체", "편지", "청첩장", "결혼식", "초대장", "연결체", "영문"],
+    about:
+      "‘우리’의 ㅜ 끝에서 가는 선이 올라와 다음 글자의 ㄹ에 닿습니다. 겹받침 뒤에서는 펜을 들어 글자의 경계를 남겼습니다. 청첩장에 나란히 적는 한글 이름과 영문 이름을 같은 펜으로 그렸습니다. OpenType을 지원하는 앱에서 기본 자간으로 써 보세요.",
+    file: "fonts/yeoul-letter-flow/YeoulLetterFlow-Regular.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/yeoul-letter-flow/YeoulLetterFlow-Regular.ttf", web: "fonts/yeoul-letter-flow/YeoulLetterFlow-Regular.woff2" },
+    ],
+    license: { name: "상업적 이용 가능 · 폰트 파일 자체의 재배포만 자제해 주세요", url: "fonts/yeoul-letter-flow/LICENSE.txt" },
+  },
+  {
     id: "cheolgak02",
     name: "철각 02",
     type: "고딕",

@@ -1,4 +1,6 @@
 const samples = [
+  {font:"여울편지 이음",title:"우리의 여름",src:"samples/YeoulLetterFlow-Summer.webp"},
+  {font:"여울편지 이음",title:"우리 결혼해요",src:"samples/YeoulLetterFlow-Wedding.webp"},
   {font:"철각 02",title:"제7부두",src:"samples/Cheolgak02-Pier07.webp"},
   {font:"철각 02",title:"야전정비함",src:"samples/Cheolgak02-Field.webp"},
   {font:"여운 디스플레이",title:"여운 오 드 퍼퓸",src:"samples/Yeoun-Parfum.png"},
