@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-clarity",
+    name: "고대비 접근성체",
+    type: "고딕",
+    tags: ["Read Clarity", "읽는 글자", "본문", "한글", "영문", "OFL", "저시력 사용자용 UI", "18"],
+    about: "굵은 획과 넓은 글자 칸을 함께 썼습니다. 숫자 0의 점, 대문자 I의 가로획, 소문자 l의 굽은 끝을 서로 다르게 그렸습니다.",
+    file: "fonts/read-clarity/ReadClarity.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-clarity/ReadClarity-Regular.ttf", web: "fonts/read-clarity/ReadClarity-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-clarity/ReadClarity.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-clarity/OFL.txt" },
+  },
+  {
     id: "read-light",
     name: "잉크 절약체",
     type: "고딕",

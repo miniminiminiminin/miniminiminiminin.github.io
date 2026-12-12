@@ -1,4 +1,5 @@
 const samples = [
+  {font:"고대비 접근성체",title:"몇 번 창구인가요?",src:"samples/ReadClarity.webp"},
   {font:"잉크 절약체",title:"오늘의 인쇄물",src:"samples/ReadLight.webp"},
   {"font": "화자막", "title": "대사와 소리 설명", "src": "samples/cue-caption.webp"},
   {font:"균등 비례체",title:"열람실 이용표",src:"samples/ReadGrid.webp"},
