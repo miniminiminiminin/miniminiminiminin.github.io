@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-compact",
+    name: "고밀도 본문체",
+    type: "고딕",
+    tags: ["Read Compact", "읽는 글자", "본문", "한글", "영문", "OFL", "사전·법전", "11"],
+    about: "한글 자폭을 805단위로 좁혔습니다. ㅁ과 ㅂ의 기둥도 함께 가늘게 조정해 사전의 좁은 단에 들어가는 글자의 속공간을 남겼습니다.",
+    file: "fonts/read-compact/ReadCompact.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-compact/ReadCompact-Regular.ttf", web: "fonts/read-compact/ReadCompact-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-compact/ReadCompact.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-compact/OFL.txt" },
+  },
   {"id": "bumper", "name": "풍년 목판", "type": "제목용", "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
   {
     "id": "trace-line",
