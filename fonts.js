@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-micro",
+    name: "미세 화면 고딕",
+    type: "고딕",
+    tags: ["Read Micro", "읽는 글자", "본문", "한글", "영문", "OFL", "스마트워치·소형 화면", "06"],
+    about: "작은 화면에 맞춰 ㄱ의 꺾임을 직각으로 단순화했습니다. ㅎ과 ㄹ의 가로획을 덜어 내고 영문 소문자의 몸통을 높였습니다.",
+    file: "fonts/read-micro/ReadMicro.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-micro/ReadMicro-Regular.ttf", web: "fonts/read-micro/ReadMicro-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-micro/ReadMicro.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-micro/OFL.txt" },
+  },
+  {
     "id": "seat-mark",
     "name": "좌석표",
     "type": "제목용",
