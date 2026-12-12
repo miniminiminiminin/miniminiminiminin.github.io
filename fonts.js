@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "park-deck",
+    "name": "주차층",
+    "type": "제목용",
+    "tags": [
+      "Park Deck",
+      "주차장",
+      "층수",
+      "구역",
+      "안내",
+      "벽면",
+      "OFL"
+    ],
+    "about": "획 안에 가느다란 빈 선을 넣은 대형 표기용 서체입니다. 획이 몰리는 작은 받침은 실선으로 전환합니다. 지하층 표시 B와 숫자 8은 왼쪽 윤곽으로 구별합니다.",
+    "file": "fonts/park-deck/ParkDeck.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/park-deck/ParkDeck-Regular.ttf",
+        "web": "fonts/park-deck/ParkDeck-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/park-deck/ParkDeck.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/park-deck/OFL.txt"
+    }
+  },
+  {
     id: "read-air",
     name: "여백 본문체",
     type: "고딕",
