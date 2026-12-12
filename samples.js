@@ -1,4 +1,5 @@
 const samples = [
+  {font:"저대비 명조",title:"밤의 독서실",src:"samples/ReadEvenSerif.webp"},
   {"font": "한 바퀴", "title": "한 바퀴 더", "src": "samples/Velodrome.webp"},
   {"font": "서가색인", "title": "분류번호와 서명", "src": "samples/stack-index.webp"},
   {font:"현대 본문 명조",title:"나의 작은 활자들",src:"samples/ReadEssay.webp"},
