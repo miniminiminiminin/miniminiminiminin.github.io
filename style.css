@@ -1060,3 +1060,71 @@ dialog a {
   object-fit: contain;
   border-radius: inherit;
 }
+
+/* The compact preview sits above the catalogue, never over a focused result. */
+html:has(#try:not([hidden])) {
+  scroll-padding-top: 88px;
+}
+#try.docked {
+  height: var(--expanded);
+  background: transparent;
+}
+.docked .drawing {
+  display: none;
+}
+.docked .editor {
+  position: fixed;
+  inset: 0 0 auto;
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px max(5%, (100% - 1184px) / 2);
+  background: var(--soft);
+  border-bottom: 1px solid #211e151a;
+  box-shadow: 0 4px 16px #211e1510;
+}
+.docked .editor > label {
+  position: absolute;
+  left: max(5%, (100% - 1184px) / 2);
+  padding-left: 16px;
+  font-size: 0;
+  height: 44px;
+}
+.docked #copy {
+  width: auto;
+  flex: 1;
+  background: white;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 0 14px 0 44px;
+  font: 17px/1.5 Onmaru, sans-serif;
+  letter-spacing: 0;
+  height: 44px;
+}
+.docked #copy:focus {
+  border-color: var(--ink);
+}
+.docked .tools {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  html:has(#try:not([hidden])) {
+    scroll-padding-top: 122px;
+  }
+  .docked .editor {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 8px 4%;
+  }
+  .docked .editor > label {
+    left: 4%;
+    top: 8px;
+  }
+  .docked #copy {
+    width: 100%;
+    font-size: 16px;
+  }
+}

@@ -78,6 +78,27 @@ const query = $("#query"),
   copy = $("#copy"),
   size = $("#size"),
   results = $("#results");
+// Keep one set of controls, including the active Korean input and cursor.
+// Reserve the editor's original space so docking never moves the results.
+const hero = $("#try");
+function dockPreview() {
+  if (hero.hidden) return;
+  const rect = hero.getBoundingClientRect();
+  // Switch as the large input leaves view, while the last row is still visible.
+  const dock = rect.bottom <= 126;
+  if (dock === hero.classList.contains("docked")) return;
+  if (dock) hero.style.setProperty("--expanded", rect.height + "px");
+  hero.classList.toggle("docked", dock);
+}
+window.addEventListener("scroll", dockPreview, { passive: true });
+let layoutWidth = innerWidth;
+window.addEventListener("resize", () => {
+  if (layoutWidth === innerWidth) return;
+  layoutWidth = innerWidth;
+  hero.classList.remove("docked");
+  dockPreview();
+});
+
 const pageSize = 12;
 let section,
   category = "",
@@ -469,7 +490,8 @@ function route() {
     if (a.hash === "#" + section) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
-  $("#try").hidden = section === "gallery";
+  hero.classList.remove("docked");
+  hero.hidden = section === "gallery";
   query.placeholder = section === "gallery" ? "견본 제목, 글꼴 검색" : "글꼴 이름, 용도, 초성 검색";
   const types = new Set(
     (section === "gallery" ? pictures.map((p) => p.font) : fonts).map((f) => f.type),
