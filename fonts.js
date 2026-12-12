@@ -1,5 +1,6 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {"id": "bumper", "name": "풍년 목판", "type": "제목용", "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
   {
     "id": "trace-line",
     "name": "따라선",
