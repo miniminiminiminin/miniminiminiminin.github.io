@@ -1,6 +1,20 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "padonal",
+    name: "파도날",
+    type: "제목용",
+    tags: ["Padonal", "파도", "바다", "여름", "포스터", "앨범", "표지", "물결", "한글", "영문"],
+    about:
+      "‘파’의 두 기둥은 허리가 잘록하고, ‘도’의 가로획은 파도처럼 끝에서 솟아오릅니다. 한글 ㅇ과 영문 O 안에는 비스듬한 잎 모양이 남습니다. 포스터나 앨범 표지에 48px 이상으로 크게 써 보세요.",
+    file: "fonts/padonal/Padonal.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/padonal/Padonal.ttf", web: "fonts/padonal/Padonal.woff2" },
+    ],
+    extras: [{ name: "물결 효과를 넣는 견본 HTML", file: "fonts/padonal/Padonal.html" }],
+    license: { name: "개인과 기업 모두 상업적 용도를 포함해 자유롭게 사용할 수 있습니다. 폰트 파일 자체의 재배포만 자제해 주세요.", url: "fonts/padonal/LICENSE.txt" },
+  },
+  {
     id: "yeoul-letter-flow",
     name: "여울편지 이음",
     type: "손글씨",
