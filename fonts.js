@@ -1,6 +1,40 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "dim-note",
+    "name": "치수선",
+    "type": "고딕",
+    "tags": [
+      "Dim Note",
+      "도면",
+      "기계",
+      "제도",
+      "단위",
+      "공차",
+      "지름",
+      "OFL"
+    ],
+    "about": "도면에서 치수와 부품명을 함께 쓰는 가는 오른기울임 글씨입니다. 지름 기호 ⌀는 원을 가로질러 밖으로 뻗고 숫자 0은 세로로 긴 타원입니다. ±, ×, °와 화살표를 포함합니다.",
+    "file": "fonts/dim-note/DimNote.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/dim-note/DimNote-Regular.ttf",
+        "web": "fonts/dim-note/DimNote-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/dim-note/DimNote.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/dim-note/OFL.txt"
+    }
+  },
+  {
     id: "read-lift",
     name: "고중심 고딕",
     type: "고딕",
