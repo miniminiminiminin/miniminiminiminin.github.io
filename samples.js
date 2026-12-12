@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "첨벙이", "title": "비가 더 왔으면!", "src": "samples/Puddle.webp"},
   {font:"미세 화면 고딕",title:"한 바퀴 더",src:"samples/ReadMicro.webp"},
   {"font": "좌석표", "title": "실내경기장 입장권", "src": "samples/seat-mark.webp"},
   {font:"개방형 고딕",title:"어디로 가시나요?",src:"samples/ReadOpen.webp"},
