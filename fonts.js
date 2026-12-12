@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "lap-time",
+    "name": "랩타임",
+    "type": "제목용",
+    "tags": [
+      "Lap Time",
+      "육상",
+      "수영",
+      "기록",
+      "순위",
+      "스포츠",
+      "OFL"
+    ],
+    "about": "경기 기록판용 오른기울임 서체입니다. 숫자는 가로폭을 통일하고, 1과 7은 상단의 빗금 길이를 다르게 잡았습니다. 콜론과 소수점은 굵은 점으로 구분합니다.",
+    "file": "fonts/lap-time/LapTime.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/lap-time/LapTime-Regular.ttf",
+        "web": "fonts/lap-time/LapTime-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/lap-time/LapTime.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/lap-time/OFL.txt"
+    }
+  },
+  {
     id: "read-compact",
     name: "고밀도 본문체",
     type: "고딕",

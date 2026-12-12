@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "랩타임", "title": "수영 결승 기록", "src": "samples/lap-time.webp"},
   {font:"고밀도 본문체",title:"말의 쓰임",src:"samples/ReadCompact.webp"},
   {"font": "풍년 목판", "title": "제주 햇감귤", "src": "samples/Bumper.webp"},
   {"font": "따라선", "title": "한글과 수 쓰기 연습", "src": "samples/trace-line.webp"},
