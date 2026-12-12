@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-essay",
+    name: "현대 본문 명조",
+    type: "명조",
+    tags: ["Read Essay", "읽는 글자", "본문", "한글", "영문", "OFL", "에세이·칼럼", "08"],
+    about: "가로획 끝의 부리를 줄이고 ㅇ을 세로로 길게 다듬었습니다. 글줄이 가볍게 이어지도록 ㅅ의 키도 조금 낮췄습니다.",
+    file: "fonts/read-essay/ReadEssay.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-essay/ReadEssay-Regular.ttf", web: "fonts/read-essay/ReadEssay-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-essay/ReadEssay.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-essay/OFL.txt" },
+  },
   {"id": "calyx", "name": "꽃받침", "type": "명조", "tags": ["Calyx", "식물", "도감", "꽃", "잡지", "세리프", "OFL"], "about": "얇은 가로획 끝에 꽃봉오리 모양의 방점을 달았습니다. ㅅ과 ㅈ은 긴 곡선을 타고 내려오고, 영문 세로줄은 아래에서 작게 벌어집니다.", "file": "fonts/calyx/Calyx.zip", "faces": [{"name": "Regular", "file": "fonts/calyx/Calyx.ttf", "web": "fonts/calyx/Calyx.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/calyx/Calyx.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/calyx/OFL.txt"}},
   {
     "id": "mass-dot",
