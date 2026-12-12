@@ -1,5 +1,6 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {"id": "trailmark", "name": "산행 표식", "type": "장식용", "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
   {
     "id": "dim-note",
     "name": "치수선",

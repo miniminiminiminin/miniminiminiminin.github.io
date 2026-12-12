@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "산행 표식", "title": "능선 산악회", "src": "samples/Trailmark.webp"},
   {"font": "치수선", "title": "판재 치수와 구멍 간격", "src": "samples/dim-note.webp"},
   {font:"고중심 고딕",title:"물방울의 여행",src:"samples/ReadLift.webp"},
   {font:"저중심 고딕",title:"광장으로 가는 길",src:"samples/ReadGround.webp"},
