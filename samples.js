@@ -1,4 +1,5 @@
 const samples = [
+  {font:"여백 본문체",title:"숨이 머무는 곳",src:"samples/ReadAir.webp"},
   {"font": "새벽관", "title": "푸른 밤의 재즈", "src": "samples/BlueHour.webp"},
   {"font": "랩타임", "title": "수영 결승 기록", "src": "samples/lap-time.webp"},
   {font:"고밀도 본문체",title:"말의 쓰임",src:"samples/ReadCompact.webp"},

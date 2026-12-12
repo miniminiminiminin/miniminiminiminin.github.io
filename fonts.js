@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-air",
+    name: "여백 본문체",
+    type: "고딕",
+    tags: ["Read Air", "읽는 글자", "본문", "한글", "영문", "OFL", "명상·인문학", "12"],
+    about: "얇은 획을 넓은 글자 칸에 얹었습니다. ㅇ의 기둥은 한 번 더 가늘게 깎고 받침 위의 여백을 넓혔습니다.",
+    file: "fonts/read-air/ReadAir.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-air/ReadAir-Regular.ttf", web: "fonts/read-air/ReadAir-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-air/ReadAir.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-air/OFL.txt" },
+  },
   {"id": "bluehour", "name": "새벽관", "type": "장식용", "tags": ["BlueHour", "재즈", "네온", "야간", "라인", "공연", "OFL"], "about": "유리관 하나를 휘어 만든 네온사인처럼 ㄹ이 이어집니다. ㅂ의 가운데와 영문 E의 짧은 획은 살짝 띄워 불빛이 새어 나올 틈을 뒀습니다.", "file": "fonts/bluehour/BlueHour.zip", "faces": [{"name": "Regular", "file": "fonts/bluehour/BlueHour.ttf", "web": "fonts/bluehour/BlueHour.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bluehour/BlueHour.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bluehour/OFL.txt"}},
   {
     "id": "lap-time",
