@@ -1,6 +1,40 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "lot-price",
+    "name": "묶음값",
+    "type": "제목용",
+    "tags": [
+      "Lot Price",
+      "도매",
+      "가격표",
+      "묶음",
+      "단가",
+      "원화",
+      "역대비",
+      "OFL"
+    ],
+    "about": "굵은 가로획과 가는 세로획을 조합했습니다. 숫자 폭을 통일하고 천 단위 쉼표는 기준선 아래로 길게 뺐습니다. 한 상자 가격과 낱개 가격을 비교하는 표에 맞췄습니다.",
+    "file": "fonts/lot-price/LotPrice.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/lot-price/LotPrice-Regular.ttf",
+        "web": "fonts/lot-price/LotPrice-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/lot-price/LotPrice.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/lot-price/OFL.txt"
+    }
+  },
+  {
     id: "read-rhythm",
     name: "자연 비례체",
     type: "고딕",
