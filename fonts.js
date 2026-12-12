@@ -1,6 +1,44 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "reflex",
+    "name": "리플렉스",
+    "type": "고딕",
+    "tags": [
+      "Reflex",
+      "Variable",
+      "가변",
+      "반응형",
+      "UI",
+      "자폭",
+      "굵기",
+      "OFL"
+    ],
+    "about": "팔각형 ㅇ과 O, 가운데 점이 있는 0을 그렸습니다. 굵기 300~700, 폭 86~110%에서 ㄱ의 모서리와 ㅅ·ㅈ의 안쪽 꺾임을 일정하게 유지합니다. HTML 견본에서 문장을 입력하고 두 축을 움직여 보세요.",
+    "file": "fonts/reflex/Reflex.zip",
+    "faces": [
+      {
+        "name": "Variable",
+        "file": "fonts/reflex/Reflex-Variable.ttf",
+        "web": "fonts/reflex/Reflex-Variable.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "리플렉스 글꼴 묶음 ZIP",
+        "file": "fonts/reflex/Reflex.zip"
+      },
+      {
+        "name": "굵기와 폭을 바꿔 보는 HTML",
+        "file": "fonts/reflex/Reflex.html"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/reflex/OFL.txt"
+    }
+  },
+  {
     id: "read-neutral",
     name: "중립 고딕",
     type: "고딕",
