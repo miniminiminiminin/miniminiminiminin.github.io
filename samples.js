@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "꽃받침", "title": "꽃이 지는 순서", "src": "samples/Calyx.webp"},
   {"font": "계량점", "title": "계량대 순중량과 용기 중량", "src": "samples/mass-dot.webp"},
   {font:"장문 독서 명조",title:"강 건너 첫집",src:"samples/ReadNovel.webp"},
   {"font": "첨벙이", "title": "비가 더 왔으면!", "src": "samples/Puddle.webp"},
