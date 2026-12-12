@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "seat-mark",
+    "name": "좌석표",
+    "type": "제목용",
+    "tags": [
+      "Seat Mark",
+      "입장권",
+      "공연장",
+      "좌석",
+      "티켓",
+      "번호",
+      "OFL"
+    ],
+    "about": "짧은 받침과 넓은 가로 받침대를 붙인 입장권용 서체입니다. B는 곧은 기둥, 8은 두 개의 고리, 0은 사선으로 구분합니다. 숫자는 모두 같은 폭입니다.",
+    "file": "fonts/seat-mark/SeatMark.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/seat-mark/SeatMark-Regular.ttf",
+        "web": "fonts/seat-mark/SeatMark-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/seat-mark/SeatMark.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/seat-mark/OFL.txt"
+    }
+  },
+  {
     id: "read-open",
     name: "개방형 고딕",
     type: "고딕",
