@@ -1,6 +1,41 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "cue-caption",
+    "name": "화자막",
+    "type": "고딕",
+    "tags": [
+      "Cue Caption",
+      "영상",
+      "자막",
+      "화자",
+      "소리",
+      "설명",
+      "방송",
+      "편집",
+      "OFL"
+    ],
+    "about": "대사와 소리 설명을 두 줄에 함께 쓰는 자막 서체입니다. 한글에는 넓은 속공간을 두고 숫자는 같은 폭으로 그렸습니다. 화자 구분용 꺾쇠와 대괄호, 음표와 말줄임표를 포함합니다.",
+    "file": "fonts/cue-caption/CueCaption.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/cue-caption/CueCaption-Regular.ttf",
+        "web": "fonts/cue-caption/CueCaption-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/cue-caption/CueCaption.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/cue-caption/OFL.txt"
+    }
+  },
+  {
     id: "read-grid",
     name: "균등 비례체",
     type: "고딕",
