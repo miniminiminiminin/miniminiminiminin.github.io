@@ -1,4 +1,10 @@
 const samples = [
+  {font:"소프트프레임",title:"오늘도 한 걸음",src:"samples/SoftFrame.webp"},
+  {font:"에테르 고딕",title:"궤도에 진입",src:"samples/Aether.webp"},
+  {font:"도트리스",title:"오후 운동",src:"samples/Dotless.webp"},
+  {font:"스틸코어",title:"정밀 압연",src:"samples/SteelCore.webp"},
+  {font:"센트릭",title:"바로 결제",src:"samples/Centric.webp"},
+  {font:"누벨",title:"점과 선 사이",src:"samples/Nouvelle.webp"},
   {font:"육각 격자체",title:"결정의 질서",src:"samples/HexaLattice-Order.webp"},
   {font:"육각 격자체",title:"비틀린 원자층",src:"samples/HexaLattice-Twist.webp"},
   {font:"파도날",title:"부서져도 다시 파도",src:"samples/Padonal-Poster.webp"},

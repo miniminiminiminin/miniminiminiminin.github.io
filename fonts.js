@@ -1,6 +1,90 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "softframe",
+    name: "소프트프레임",
+    type: "고딕",
+    tags: ["SoftFrame", "UI", "헬스케어", "건강", "산책", "라이프스타일", "둥근고딕", "앱", "한영", "OFL"],
+    about:
+      "‘한 걸음’의 ㄴ과 ㄹ이 꺾이는 자리를 살짝 둥글렸습니다. 16pt에서 곧은 획 끝의 모서리 반경은 0.5pt입니다. 산책 기록과 하루의 안부를 한 화면에 담아 보세요. 영문과 숫자는 Nunito의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/softframe/SoftFrame.zip",
+    faces: [
+      { name: "Regular", file: "fonts/softframe/SoftFrame.ttf", web: "fonts/softframe/SoftFrame.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/softframe/SoftFrame.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/softframe/OFL.txt" },
+  },
+  {
+    id: "aether",
+    name: "에테르 고딕",
+    type: "고딕",
+    tags: ["Aether", "UI", "가상현실", "헤드셋", "VR", "AR", "오버레이", "한영", "OFL"],
+    about:
+      "‘궤도’의 ㅔ와 ㅗ에서 가로획과 세로획 사이에 작은 틈을 냈습니다. ㅇ은 바깥 크기를 그대로 두고 기본 획으로 그린 원형보다 안쪽 면적을 약 15% 넓혔습니다. 반투명 화면 위에 띄우는 짧은 안내에 어울립니다. 영문과 숫자는 Space Grotesk의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/aether/Aether.zip",
+    faces: [
+      { name: "Regular", file: "fonts/aether/Aether.ttf", web: "fonts/aether/Aether.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/aether/Aether.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/aether/OFL.txt" },
+  },
+  {
+    id: "dotless",
+    name: "도트리스",
+    type: "고딕",
+    tags: ["Dotless", "UI", "스마트워치", "마이크로텍스트", "시계", "운동", "한영", "OFL"],
+    about:
+      "‘오후’의 ㅇ과 ㅎ을 단순하게 다듬고 ㅎ의 꼭지를 가로획에 이었습니다. 글자 폭을 줄여 작은 시계 화면에 걸음 수와 시각을 나란히 담을 수 있습니다. 영문과 숫자는 Atkinson Hyperlegible의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/dotless/Dotless.zip",
+    faces: [
+      { name: "Regular", file: "fonts/dotless/Dotless.ttf", web: "fonts/dotless/Dotless.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/dotless/Dotless.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/dotless/OFL.txt" },
+  },
+  {
+    id: "steelcore",
+    name: "스틸코어",
+    type: "고딕",
+    tags: ["SteelCore", "UI", "산업", "제조", "엔지니어링", "명판", "브랜딩", "한영", "OFL"],
+    about:
+      "‘정밀 압연’의 굵은 가로세로획과 모서리를 깎은 팔각형 ㅇ이 특징입니다. 설비 명판이나 제조사 로고에서 한글과 영문 모델 번호를 이어 써 보세요. 영문과 숫자는 Chakra Petch의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/steelcore/SteelCore.zip",
+    faces: [
+      { name: "Regular", file: "fonts/steelcore/SteelCore.ttf", web: "fonts/steelcore/SteelCore.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/steelcore/SteelCore.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/steelcore/OFL.txt" },
+  },
+  {
+    id: "centric",
+    name: "센트릭",
+    type: "고딕",
+    tags: ["Centric", "UI", "쇼핑몰", "가격", "결제", "전자상거래", "카탈로그", "한영", "OFL"],
+    about:
+      "ㄹ의 두 칸과 ㅂ의 위아래 여백을 각각 같은 높이로 나눴습니다. 상품명과 원화 가격, 할인 금액이 함께 놓이는 주문 내역을 떠올리며 그렸습니다. 영문과 숫자는 Inter의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/centric/Centric.zip",
+    faces: [
+      { name: "Regular", file: "fonts/centric/Centric.ttf", web: "fonts/centric/Centric.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/centric/Centric.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/centric/OFL.txt" },
+  },
+  {
+    id: "nouvelle",
+    name: "누벨",
+    type: "고딕",
+    tags: ["Nouvelle", "UI", "미술관", "전시", "아카이브", "예술", "가는고딕", "한영", "OFL"],
+    about:
+      "넓은 글자 폭에 가로획과 세로획의 굵기를 거의 같게 맞췄습니다. 전시 제목부터 작은 영문 작가명까지 차분한 리듬으로 이어집니다. 영문과 숫자는 Raleway의 크기와 위치를 한글에 맞춰 조정했습니다.",
+    file: "fonts/nouvelle/Nouvelle.zip",
+    faces: [
+      { name: "Regular", file: "fonts/nouvelle/Nouvelle.ttf", web: "fonts/nouvelle/Nouvelle.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/nouvelle/Nouvelle.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/nouvelle/OFL.txt" },
+  },
+  {
     id: "hexa-lattice",
     name: "육각 격자체",
     type: "제목용",
