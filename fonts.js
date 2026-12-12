@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "medium-scale",
+    "name": "미디엄스케일",
+    "type": "고딕",
+    "tags": [
+      "Medium Scale",
+      "보고서",
+      "공공문서",
+      "표",
+      "본문",
+      "숫자",
+      "OFL"
+    ],
+    "about": "‘기록’의 첫 ㄱ은 안쪽으로 휘고 ‘한’의 받침 ㄴ은 오른쪽 끝에서 조금 올라갑니다. 한글의 평균 무게중심은 글자틀 아래에서 52%에 맞췄습니다. 숫자의 폭이 같아 연도별 실적을 나란히 비교하기 좋습니다.",
+    "file": "fonts/medium-scale/MediumScale.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/medium-scale/MediumScale-Regular.ttf",
+        "web": "fonts/medium-scale/MediumScale-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "미디엄스케일 글꼴 묶음 ZIP",
+        "file": "fonts/medium-scale/MediumScale.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/medium-scale/OFL.txt"
+    }
+  },
+  {
     id: "read-humanist",
     name: "휴머니스트 고딕",
     type: "고딕",
