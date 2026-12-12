@@ -1,6 +1,22 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "danrak",
+    name: "단락",
+    type: "제목용",
+    tags: ["DANRAK", "게임", "사이버펑크", "절단획", "모듈", "고딕", "SF", "타이틀", "HUD", "한글", "영문"],
+    about:
+      "사선으로 획을 나눈 Cut은 게임 타이틀에, 획을 이어 그린 Core는 메뉴와 자막에 어울립니다. 한글 11,172자를 담고, 시간이 바뀌어도 타이머가 흔들리지 않도록 숫자 폭을 맞췄습니다.",
+    file: "fonts/danrak/DANRAK-1.1.zip",
+    faces: [
+      { name: "Cut", file: "fonts/danrak/DANRAK-Cut.ttf", web: "fonts/danrak/DANRAK-Cut.woff2" },
+      { name: "Core", file: "fonts/danrak/DANRAK-Core.ttf", web: "fonts/danrak/DANRAK-Core.woff2" },
+    ],
+    preview: "fonts/danrak/preview.html",
+    extras: [{ name: "두 서체 묶음 ZIP", file: "fonts/danrak/DANRAK-1.1.zip" }],
+    license: { name: "개인·상업용 무료, 게임·앱 내장 허용 · 이용 조건", url: "fonts/danrak/LICENSE.txt" },
+  },
+  {
     id: "byeolbit16",
     name: "별빛 16",
     type: "픽셀",

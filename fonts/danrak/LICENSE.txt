@@ -1,0 +1,10 @@
+단락 DANRAK 1.1 이용 조건
+DANRAK Cut · DANRAK Core
+
+개인과 기업 모두 개인용 및 상업용 작업에 무료로 사용할 수 있습니다.
+게임과 앱에 글꼴을 내장하여 배포할 수 있습니다.
+글꼴 파일 자체를 판매하거나 수정하거나 재배포할 수 없습니다.
+
+Free for personal and commercial use.
+Embedding the fonts in distributed games and apps is permitted.
+Standalone sale, modification and redistribution of the font files are prohibited.

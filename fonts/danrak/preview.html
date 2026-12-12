@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단락 — DANRAK Cut &amp; Core</title>
+<style>
+@font-face{font-family:Cut;src:url(DANRAK-Cut.woff2) format("woff2")}
+@font-face{font-family:Core;src:url(DANRAK-Core.woff2) format("woff2")}
+*{box-sizing:border-box}
+:root{--hot:#ff5429;--ink:#101112;--paper:#f1f0e9;--dim:#a2a5a6;--line:#44464a}
+body{margin:0;font-family:Core,sans-serif;background:var(--ink);color:var(--paper)}
+main{max-width:1680px;margin:auto;container-type:inline-size}
+header,footer,.row,.tools,.group,.hero,.sub,.identity{display:flex;align-items:center;justify-content:space-between}
+header{padding:2.15cqw 4.6cqw;border-bottom:1px solid var(--line)}
+.identity{gap:1.18cqw;font:3.2cqw/1 Cut}
+.logo{width:4.7cqw; color:var(--hot)}
+.name{color:var(--dim);font:1.54cqw Core;border-left:1px solid var(--line);padding-left:1.24cqw}
+.top{text-transform:uppercase;letter-spacing:.105em;font-size:1.27cqw}
+section{padding:3.3cqw 4.6cqw}
+.tag{font:1.52cqw Core;letter-spacing:.065em}
+.tag small{font-size:inherit;color:var(--dim);margin-left:.9em}
+.orange{color:var(--hot)}
+.hero{margin:1.55cqw 0 1.7cqw;font:15.7cqw/1.07 Cut;white-space:nowrap;color:var(--hot);margin-left:-.59cqw}
+.hero span{letter-spacing:-.03em}
+.badge{background:var(--hot);color:var(--ink);padding:.35cqw 1.13cqw .2cqw .56cqw;clip-path:polygon(11% 0,100% 0,100% 86%,89% 100%,0 100%,0 14%);font:13.32cqw/1.02 Cut}
+.sub{font:6.38cqw/1.1 Cut;letter-spacing:.008em;margin-left:-.27cqw}
+.sign{width:23.9cqw;display:grid;gap:.68cqw}
+.bars{height:3.1cqw;background:repeating-linear-gradient(90deg,currentColor 0 .16cqw,transparent .16cqw .39cqw,currentColor .39cqw .89cqw,transparent .89cqw 1cqw,currentColor 1cqw 1.2cqw,transparent 1.2cqw 1.46cqw,currentColor 1.46cqw 1.54cqw,transparent 1.54cqw 1.8cqw,currentColor 1.8cqw 2.59cqw,transparent 2.59cqw 2.99cqw)}
+.serial{font:1.2cqw Core;letter-spacing:.1em}
+.core{background:var(--paper);color:var(--ink);padding-top:2.7cqw;padding-bottom:3.3cqw}
+.core small{color:#5b5d60}
+.core>.row{margin-top:1.9cqw;align-items:end}
+.kr{font-size:4.03cqw}.en{font-size:2.65cqw;margin-top:.76cqw}
+.score{font-size:5.4cqw;letter-spacing:-.012em}.clock{font-size:1.72cqw;letter-spacing:.06em;padding-bottom:.68cqw}
+.test{padding-top:3.3cqw}
+.tools,.group{gap:16px;flex-wrap:wrap}
+button,output,label{color:inherit;font:18px Core}
+button{appearance:none;cursor:pointer;border:1px solid #777;padding:9px 18px;background:none;min-height:44px}
+button:hover{border-color:var(--hot)}
+button[aria-pressed=true]{background:var(--hot);color:var(--ink);border-color:var(--hot)}
+button:focus-visible,input:focus-visible,textarea:focus{outline:2px solid var(--hot);outline-offset:4px}
+output{min-width:73px;font-size:16px}
+input{accent-color:var(--hot);width:clamp(110px,17cqw,230px);cursor:pointer}
+textarea{box-sizing:border-box;border:1px solid #5f5f5f;display:block;width:100%;resize:vertical;color:var(--paper);background:var(--ink);font:clamp(26px,5cqw,88px)/1.24 Cut;padding:2.2cqw 2.4cqw;min-height:3.45em;margin:2.1cqw 0 0;border-radius:0;word-break:break-all}
+textarea.invert{background:var(--paper);color:var(--ink)}
+footer{padding:1.7cqw 4.6cqw 4cqw;color:#bcbdbe;font-size:max(14px,1.26cqw);gap:20px;flex-wrap:wrap}
+.tools label{font-size:17px}
+@media(max-width:720px){
+header{padding-block:4.2cqw}.identity{font-size:5.7cqw;gap:2cqw}.name{font-size:3.3cqw;padding-left:2cqw}
+.logo{width:8cqw}.top{font-size:2.4cqw}.top span{display:none}
+section,.core,.test{padding-block:6cqw}.tag{font-size:3.25cqw}.hero{margin-block:4.5cqw 3.1cqw}
+.core>.row{margin-top:4cqw;align-items:start;gap:5cqw;flex-direction:column}.kr{font-size:7cqw}
+.en{font-size:5cqw}.clock{font-size:3.7cqw}.score{font-size:9cqw}
+.group{gap:8px}button{padding:7px 12px;font-size:16px}
+input{width:38cqw}.tools{margin-bottom:5cqw}textarea{padding:4cqw;min-height:5.1em}
+}
+</style>
+<main>
+<div id="poster">
+<header><div class="identity"><svg class="logo" viewBox="0 0 82 44" aria-hidden="true"><path fill="currentColor" d="M24 0h17L17 44H0zm21 0h37L71 19H34zM31 25h37L57 44H20z"/></svg>DANRAK<span class="name">단락</span></div><div class="top"><span>Game typeface &nbsp; / &nbsp; </span>KR + EN</div></header>
+<section>
+<div class="tag"><span class="orange">01</span> &nbsp; CUT<small>타이틀</small></div>
+<div class="hero"><span>심야 접속</span><div class="badge">07</div></div>
+<div class="sub">MIDNIGHT LINK <div class="sign"><div class="bars"></div><div class="row serial"><span>SEOUL</span><span>23:59:48</span></div></div></div>
+</section>
+<section class="core">
+<div class="tag">02 &nbsp; CORE<small>메뉴 / HUD</small></div>
+<div class="row"><div><div class="kr">마지막 저장 지점에서 시작</div><div class="en">Resume from checkpoint</div></div>
+<div><div class="clock">TIME LEFT</div><div class="score">02:47:19</div></div></div>
+</section>
+</div>
+<section class="test">
+<div class="tools">
+<div class="group"><label for="sample">직접 입력</label><button id="cut" aria-pressed="true">Cut</button><button id="core" aria-pressed="false">Core</button></div>
+<div class="group"><input id="size" type="range" min="16" max="180" aria-label="글자 크기"><output for="size"></output><button id="reverse" aria-pressed="false">색 반전</button></div>
+</div>
+<textarea id="sample" spellcheck="false" rows="2" aria-label="미리 볼 문구">신호를 찾았습니다.
+Signal found  /  98%</textarea>
+</section>
+<footer><span>한글 11,172자 · 자모 · 영문 대소문자 · 숫자 · 기호</span><span>DANRAK &nbsp; 1.100</span></footer>
+</main>
+<script>
+const q=s=>document.querySelector(s), sample=q('#sample'), size=q('#size');
+function adapt(){q('output').textContent=size.value+' px';sample.style.fontSize=size.value+'px'}
+size.value=Math.round(parseFloat(getComputedStyle(sample).fontSize));adapt();
+size.oninput=adapt;
+for(const id of ['cut','core'])q('#'+id).onclick=()=>{
+  for(const el of [q('#cut'),q('#core')])el.setAttribute('aria-pressed',String(el.id===id));
+  sample.style.fontFamily=id==='cut'?'Cut':'Core';
+};
+q('#reverse').onclick=()=>q('#reverse').setAttribute('aria-pressed',String(sample.classList.toggle('invert')));
+</script></html>
