@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "stack-index",
+    "name": "서가색인",
+    "type": "고딕",
+    "tags": [
+      "Stack Index",
+      "도서관",
+      "청구기호",
+      "분류번호",
+      "책등",
+      "색인",
+      "OFL"
+    ],
+    "about": "책등의 좁은 폭을 쓰는 세로로 긴 글자입니다. 초성 ㄱ은 왼쪽 아래로 길게 휘며 받침 ㄱ은 각을 유지합니다. 청구기호의 1에는 받침선을 넣고 I에는 위아래 가로선을 넣었습니다.",
+    "file": "fonts/stack-index/StackIndex.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/stack-index/StackIndex-Regular.ttf",
+        "web": "fonts/stack-index/StackIndex-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/stack-index/StackIndex.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/stack-index/OFL.txt"
+    }
+  },
+  {
     id: "read-essay",
     name: "현대 본문 명조",
     type: "명조",
