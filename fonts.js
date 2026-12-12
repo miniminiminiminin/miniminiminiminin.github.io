@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "equilibrium",
+    "name": "평형",
+    "type": "고딕",
+    "tags": [
+      "Equilibrium",
+      "브랜딩",
+      "로고",
+      "한영병기",
+      "다국어",
+      "네오그로테스크",
+      "OFL"
+    ],
+    "about": "한글과 영문으로 한 이름을 나란히 쓸 때, ‘사이’의 ㅇ과 영문 O가 같은 중심선에 놓입니다. 넓은 네모꼴과 수직으로 꺾이는 ㄱ, 끝까지 굵기를 유지하는 가로획으로 중심을 잡았습니다.",
+    "file": "fonts/equilibrium/Equilibrium.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/equilibrium/Equilibrium-Regular.ttf",
+        "web": "fonts/equilibrium/Equilibrium-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "평형 글꼴 묶음 ZIP",
+        "file": "fonts/equilibrium/Equilibrium.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/equilibrium/OFL.txt"
+    }
+  },
+  {
     id: "sigma",
     name: "시그마",
     type: "고딕",
