@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-soft",
+    name: "소프트 고딕",
+    type: "고딕",
+    tags: ["Read Soft", "읽는 글자", "본문", "한글", "영문", "OFL", "일상 서비스", "03"],
+    about: "ㅁ의 바깥 모서리와 속 모서리에 서로 다른 둥글기를 줬습니다. 알림 한 줄과 짧은 대화에 쓸 수 있도록 획 끝도 둥글게 마쳤습니다.",
+    file: "fonts/read-soft/ReadSoft.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-soft/ReadSoft-Regular.ttf", web: "fonts/read-soft/ReadSoft-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-soft/ReadSoft.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-soft/OFL.txt" },
+  },
+  {
     "id": "medium-scale",
     "name": "미디엄스케일",
     "type": "고딕",
