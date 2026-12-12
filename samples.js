@@ -1,4 +1,5 @@
 const samples = [
+  {font:"개방형 고딕",title:"어디로 가시나요?",src:"samples/ReadOpen.webp"},
   {"font": "막간 활자", "title": "마지막 상영", "src": "samples/Interlude.webp"},
   {font:"정밀 고딕",title:"측정값과 단위",src:"samples/ReadPrecision.webp"},
   {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},

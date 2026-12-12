@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-open",
+    name: "개방형 고딕",
+    type: "고딕",
+    tags: ["Read Open", "읽는 글자", "본문", "한글", "영문", "OFL", "고령자용 UI", "05"],
+    about: "모음과 받침 사이를 넓히고 받침 ㅇ의 속을 키웠습니다. 고령자용 화면을 염두에 두고 글자 사이에도 여유를 뒀습니다.",
+    file: "fonts/read-open/ReadOpen.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-open/ReadOpen-Regular.ttf", web: "fonts/read-open/ReadOpen-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-open/ReadOpen.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-open/OFL.txt" },
+  },
   {"id": "interlude", "name": "막간 활자", "type": "제목용", "tags": ["Interlude", "영화", "티켓", "간판", "상영표", "OFL"], "about": "영화관 입장권에 찍힌 좁은 활자를 그렸습니다. 네모의 두 모서리를 비스듬히 잘라 내고, 영문 가로획은 허리보다 높게 올렸습니다.", "file": "fonts/interlude/Interlude.zip", "faces": [{"name": "Regular", "file": "fonts/interlude/Interlude.ttf", "web": "fonts/interlude/Interlude.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/interlude/Interlude.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/interlude/OFL.txt"}},
   {
     id: "read-precision",
