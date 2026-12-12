@@ -1,4 +1,6 @@
 const samples = [
+  {font:"편심",title:"잔상",src:"samples/Pyeonsim-Afterimage.png"},
+  {font:"편심",title:"사이의 빛",src:"samples/Pyeonsim-LightBetween.png"},
   {font:"온마루 번짐",title:"산들밥상",src:"samples/Onmaru-Beonjim.webp"},
   {font:"온마루 갈필",title:"달빛주막",src:"samples/Onmaru-Galpil.webp"},
   {font:"단락",title:"심야급행",src:"samples/DANRAK-Night.png"},

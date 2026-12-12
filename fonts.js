@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "pyeonsim",
+    name: "편심",
+    type: "제목용",
+    tags: ["Pyeonsim", "전시", "현대미술", "포스터", "비대칭", "실험", "한글", "영문"],
+    about:
+      "ㅇ의 속을 오른쪽 위로 밀고 세로획은 아래로 갈수록 넓게 그렸습니다. 전시 포스터처럼 제목을 크게 놓으면 글자마다 무게가 다른 쪽으로 기우는 모습이 드러납니다.",
+    file: "fonts/pyeonsim/Pyeonsim.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/pyeonsim/Pyeonsim.ttf", web: "fonts/pyeonsim/Pyeonsim.woff2" },
+    ],
+    extras: [{ name: "Regular OTF", file: "fonts/pyeonsim/Pyeonsim.otf" }],
+  },
+  {
     id: "onmaru-beonjim",
     name: "온마루 번짐",
     type: "붓글씨",
