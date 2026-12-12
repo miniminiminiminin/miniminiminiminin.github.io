@@ -276,6 +276,20 @@ function details(font) {
   $("#font-title").textContent = font.name;
   const box = $("#description");
   box.replaceChildren(el("p", "", font.about));
+  const portfolio = photos.get(font.id);
+  if (portfolio.length) {
+    const strip = el("div", "proofs");
+    portfolio.forEach((item, i) => {
+      const open = action("", () => show(portfolio, i));
+      const image = new Image();
+      image.src = item.src;
+      image.alt = item.title + " 크게 보기";
+      image.loading = "lazy";
+      open.append(image);
+      strip.append(open);
+    });
+    box.append(el("h3", "", "사용 시안"), strip);
+  }
   const links = el("div", "files");
   for (const face of font.faces) {
     for (const path of [face.file, face.web].filter(Boolean)) {

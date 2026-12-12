@@ -1039,3 +1039,21 @@ dialog a {
     padding: 0 9px;
   }
 }
+.proofs {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 6px;
+  margin: 0 -6px;
+}
+.proofs button {
+  flex: 0 0 calc((100% - 20px) / 3);
+  border-radius: 8px;
+  background: var(--light);
+}
+.proofs img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  border-radius: inherit;
+}
