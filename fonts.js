@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-press",
+    name: "신문 본문체",
+    type: "명조",
+    tags: ["Read Press", "읽는 글자", "본문", "한글", "영문", "OFL", "뉴스·시사", "20"],
+    about: "좁은 신문 단에 맞춘 명조입니다. 세로로 긴 글자에 굵은 기둥과 짧은 부리를 붙이고 ㄹ과 ㅌ의 가로획 사이를 벌렸습니다.",
+    file: "fonts/read-press/ReadPress.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-press/ReadPress-Regular.ttf", web: "fonts/read-press/ReadPress-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-press/ReadPress.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-press/OFL.txt" },
+  },
+  {
     id: "read-primer",
     name: "아동 독서체",
     type: "고딕",
