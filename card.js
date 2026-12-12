@@ -74,7 +74,10 @@ async function makeCard(font) {
       pen.quadraticCurveTo(x, y, x, y - r);
       pen.fill();
     }
+    pen.save();
+    if (font.darkInk && theme === 3) pen.filter = "invert(1)";
     lines.forEach((line, i) => pen.fillText(line, 720, 330 + leading * (i - (lines.length - 1) / 2)));
+    pen.restore();
   }
   draw();
   canvas.setAttribute("aria-label", font.name + " · " + text);

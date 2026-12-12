@@ -496,6 +496,9 @@ form button {
   border-radius: 11px;
   white-space: nowrap;
 }
+.night .dark-ink:not(.loading) {
+  filter: invert(1);
+}
 .night .card {
   background: #24252a;
   color: #f7f7f9;

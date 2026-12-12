@@ -22,6 +22,14 @@ for (const font of fonts) {
     assert(face.name, font.name);
     file(face.file);
     if (face.web) file(face.web);
+    if (face.previewFamily) {
+      const base = "fonts/" + font.id + "/";
+      const css = readFileSync(base + "preview.css", "utf8");
+      assert(css.includes('font-family: "' + face.previewFamily + '"'));
+      const urls = [...css.matchAll(/url\("([^"]+)"\)/g)];
+      assert(urls.length > 0, font.name);
+      for (const [, part] of urls) file(base + part);
+    }
   }
   if (font.specimen) file(font.specimen);
   if (font.preview) file(font.preview);

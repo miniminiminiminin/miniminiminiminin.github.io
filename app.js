@@ -150,6 +150,12 @@ function getFace(font) {
   const index = weights.get(font.id) || 0;
   const face = font.faces[index],
     src = face.web || face.file;
+  // CSS unicode ranges load only the glyph groups needed for this sentence.
+  if (face.previewFamily) {
+    const key = face.previewFamily;
+    const text = (copy.value.trim() || copy.defaultValue).normalize("NFC");
+    return { key, ready: document.fonts.load('48px "' + key + '"', text) };
+  }
   const key = "preview-" + font.id + "-" + index;
   if (!loads.has(key)) {
     const resource = new FontFace(key, 'url("' + encodeURI(src) + '")');
@@ -245,6 +251,7 @@ function fontCard(font) {
   head.append(title, el("span", "type", font.type), heart);
   const p = el("p", "sentence loading");
   p.dataset.id = font.id;
+  if (font.darkInk) p.classList.add("dark-ink");
   body.append(p);
   observer.observe(p);
   if (font.faces.length > 1) {

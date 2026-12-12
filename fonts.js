@@ -1,6 +1,33 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "onmaru-beonjim",
+    name: "온마루 번짐",
+    type: "붓글씨",
+    tags: ["온마루", "붓", "먹", "한식당", "간판", "서예", "한글", "캘리그래피", "Onmaru Beonjim"],
+    about:
+      "붓을 꾹 누른 자리에 먹이 번지고, 붓을 들어 올린 자리에는 종이의 흰 결이 남습니다. 한식당의 간판이나 큰 제목에 어울립니다. 컬러 글꼴을 지원하는 앱에서 먹의 농담까지 볼 수 있습니다.",
+    file: "fonts/onmaru-beonjim/Onmaru-Beonjim.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/onmaru-beonjim/Onmaru-Beonjim.ttf", previewFamily: "Onmaru-Beonjim" },
+    ],
+    darkInk: true,
+    license: { name: "상업적 이용 가능 · 폰트 파일 자체의 재배포만 자제해 주세요", url: "fonts/onmaru-beonjim/LICENSE.txt" },
+  },
+  {
+    id: "onmaru-galpil",
+    name: "온마루 갈필",
+    type: "붓글씨",
+    tags: ["온마루", "붓", "마른 붓", "갈필", "간판", "포스터", "메뉴판", "서예", "캘리그래피", "Onmaru Galpil"],
+    about:
+      "먹이 마른 붓을 한 번에 긋듯, 획 끝이 가느다란 여러 갈래로 갈라집니다. 글자색을 자유롭게 바꿀 수 있어 짙은 바탕의 간판과 포스터에도 잘 어울립니다.",
+    file: "fonts/onmaru-galpil/Onmaru-Galpil.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/onmaru-galpil/Onmaru-Galpil.ttf", previewFamily: "Onmaru-Galpil" },
+    ],
+    license: { name: "상업적 이용 가능 · 폰트 파일 자체의 재배포만 자제해 주세요", url: "fonts/onmaru-galpil/LICENSE.txt" },
+  },
+  {
     id: "danrak",
     name: "단락",
     type: "제목용",
