@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "율도", "title": "밤새 내린 눈, 첫차보다 빨랐던 빗자루", "src": "samples/yul-do.webp"},
   {"font": "리플렉스", "title": "가볍게, 신호에 맞춰 지금 시작", "src": "samples/reflex.webp"},
   {font:"중립 고딕",title:"가까운 정류장",src:"samples/ReadNeutral.webp"},
   {"font": "평형", "title": "사이문화재단 한영 로고", "src": "samples/equilibrium.webp"},

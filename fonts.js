@@ -1,6 +1,40 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "yul-do",
+    "name": "율도",
+    "type": "고딕",
+    "tags": [
+      "Yul-Do",
+      "뉴스",
+      "신문",
+      "기사",
+      "본문",
+      "속보",
+      "사선",
+      "OFL"
+    ],
+    "about": "‘아침’의 세로획 끝을 오른쪽으로 깎고, ‘길’의 ㄱ은 아래로 갈수록 안쪽으로 휘게 그렸습니다. 제목에서 본문으로 크기가 바뀌어도 눈이 가로로 흐르도록 가로획을 살짝 올렸습니다.",
+    "file": "fonts/yul-do/YulDo.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/yul-do/YulDo-Regular.ttf",
+        "web": "fonts/yul-do/YulDo-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "율도 글꼴 묶음 ZIP",
+        "file": "fonts/yul-do/YulDo.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/yul-do/OFL.txt"
+    }
+  },
+  {
     "id": "reflex",
     "name": "리플렉스",
     "type": "고딕",
