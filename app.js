@@ -276,6 +276,7 @@ function details(font) {
   $("#font-title").textContent = font.name;
   const box = $("#description");
   box.replaceChildren(el("p", "", font.about));
+  if (font.preview) box.append(link("픽셀 크기별로 써 보기 →", font.preview));
   const portfolio = photos.get(font.id);
   if (portfolio.length) {
     const strip = el("div", "proofs");
@@ -296,6 +297,7 @@ function details(font) {
       links.append(link(face.name + " " + path.split(".").pop().toUpperCase() + " ↓", path, true));
     }
   }
+  for (const extra of font.extras || []) links.append(link(extra.name + " ↓", extra.file, true));
   if (font.specimen) links.append(link("견본 PDF ↗", font.specimen));
   box.append(el("h3", "", "파일별 다운로드"), links, el("h3", "", "사용 조건"));
   box.append(

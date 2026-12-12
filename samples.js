@@ -1,4 +1,5 @@
 const samples = [
+  {font:"별빛 16",title:"별을 줍는 밤",src:"samples/Byeolbit16.png"},
   {font:"방긋체",title:"딸기 한 입, 봄 한 입!",src:"samples/berry.png"},
   {font:"온마루 본문",title:"달은 왜 날마다 다를까?",src:"samples/moon.png"},
   {font:"온마루 본문",title:"물총새가 사는 연못",src:"samples/Onmaru-Intro.png"},

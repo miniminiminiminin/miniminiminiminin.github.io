@@ -24,6 +24,12 @@ for (const font of fonts) {
     if (face.web) file(face.web);
   }
   if (font.specimen) file(font.specimen);
+  if (font.preview) file(font.preview);
+  if (font.pixelSize != null) assert(Number.isInteger(font.pixelSize) && font.pixelSize >= 1 && font.pixelSize <= 128);
+  for (const extra of font.extras || []) {
+    assert(extra.name, font.name);
+    file(extra.file);
+  }
   if (font.license) {
     assert(font.license.name);
     file(font.license.url);

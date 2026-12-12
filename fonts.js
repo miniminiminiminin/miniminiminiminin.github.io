@@ -1,6 +1,25 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "byeolbit16",
+    name: "별빛 16",
+    type: "픽셀",
+    tags: ["별빛", "Byeolbit 16", "한글", "레트로", "게임", "도트", "비트맵", "Pixel", "Bitmap", "RPG"],
+    about:
+      "레트로 게임의 대화창과 메뉴를 위해 한 픽셀씩 그린 글꼴입니다. 한글 한 칸에 영문 두 글자가 딱 맞아요. 16·32·48px에서 획이 또렷합니다.",
+    file: "fonts/byeolbit16/Byeolbit16.ttf",
+    faces: [
+      {
+        name: "Regular",
+        file: "fonts/byeolbit16/Byeolbit16.ttf",
+        web: "fonts/byeolbit16/Byeolbit16.woff2",
+      },
+    ],
+    preview: "fonts/byeolbit16/preview.html",
+    extras: [{ name: "게임용 비트맵 ZIP", file: "fonts/byeolbit16/Byeolbit16-Bitmap.zip" }],
+    pixelSize: 16,
+  },
+  {
     id: "onmaru",
     name: "온마루 본문",
     type: "고딕",

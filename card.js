@@ -22,7 +22,8 @@ async function makeCard(font) {
     ["#fbe7ef", "#572343"],
     ["#252635", "#fffbed"],
   ];
-  let theme = night ? 3 : 0;
+  if (font.pixelSize) palettes.push(["#0e1127", "#fff3cd"]);
+  let theme = night ? 3 : font.pixelSize ? palettes.length - 1 : 0;
   const chars =
     typeof Intl.Segmenter === "function"
       ? [...new Intl.Segmenter("ko").segment(text)].map((v) => v.segment)
@@ -36,10 +37,11 @@ async function makeCard(font) {
     pen.textBaseline = "middle";
     let lines, leading;
     // Keep short phrases on one line, then wrap on word boundaries.
-    const start = chars.length <= 14 ? 126 : 144;
-    for (let px = start; px >= 16; px -= 2) {
+    const max = chars.length <= 14 ? (font.pixelSize ? 128 : 126) : 144;
+    const step = font.pixelSize || 2;
+    for (let px = max - (max % step); px >= 16; px -= step) {
       pen.font = px + 'px "' + key + '"';
-      leading = px * 1.42;
+      leading = font.pixelSize ? px * 1.5 : px * 1.42;
       lines = [];
       let line = "";
       for (const char of chars) {
