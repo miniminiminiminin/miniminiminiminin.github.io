@@ -1,5 +1,6 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {"id": "velodrome", "name": "한 바퀴", "type": "제목용", "tags": ["Velodrome", "스포츠", "자전거", "경주", "기울임", "OFL"], "about": "트랙을 도는 자전거처럼 세로획을 앞으로 눕혔습니다. 가로획 뒤로 짧은 꼬리가 남고, ㅇ과 숫자 0은 긴 경기장을 닮았습니다.", "file": "fonts/velodrome/Velodrome.zip", "faces": [{"name": "Regular", "file": "fonts/velodrome/Velodrome.ttf", "web": "fonts/velodrome/Velodrome.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/velodrome/Velodrome.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/velodrome/OFL.txt"}},
   {
     "id": "stack-index",
     "name": "서가색인",
