@@ -1,6 +1,7 @@
 "use strict";
 const $ = (selector) => document.querySelector(selector);
 const icons = {
+  pin: "M6 3h12a1 1 0 0 1 1 1v18l-7-5-7 5V4a1 1 0 0 1 1-1Z",
   heart: "M20 5c-2-2-6-2-8 1C10 3 6 3 4 5c-3 3-2 7 1 10l7 6 7-6c3-3 4-7 1-10Z",
   search: "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6",
   pen: "m4 15 12-12q1-1 2 0l3 3q1 1 0 2L9 20l-6 1Zm10-10 5 5M4 15l5 5",
@@ -311,7 +312,7 @@ function details(font) {
     portfolio.forEach((item, i) => {
       const open = action("", () => show(portfolio, i));
       const image = new Image();
-      image.src = item.src;
+      image.src = wall.thumbnail(item);
       image.alt = item.title + " 크게 보기";
       image.loading = "lazy";
       open.append(image);
@@ -347,23 +348,8 @@ function details(font) {
   $("#detail").showModal();
   makeCard(font);
 }
-let album = [],
-  current = 0;
-function show(items, index) {
-  album = items;
-  current = (index + items.length) % items.length;
-  const item = items[current];
-  $("#viewer img").src = $("#viewer a").href = item.src;
-  $("#viewer img").alt = $("#caption").textContent = item.title;
-  $("#prev").hidden = $("#next").hidden = items.length === 1;
-  if (!$("#viewer").open) $("#viewer").showModal();
-}
-$("#prev").onclick = () => show(album, current - 1);
-$("#next").onclick = () => show(album, current + 1);
-$("#viewer").onkeydown = (e) => {
-  if (e.key === "ArrowLeft") show(album, current - 1);
-  if (e.key === "ArrowRight") show(album, current + 1);
-};
+const wall = createGallery();
+const show = wall.show;
 $("#help").onclick = () => $("#guide").showModal();
 document.querySelectorAll("dialog").forEach(
   (d) =>
@@ -376,23 +362,6 @@ document.querySelectorAll("dialog").forEach(
         d.close();
     }),
 );
-function sampleCard(item, index, items) {
-  const article = el("article", "poster");
-  const button = action("", () => show(items, index));
-  const image = new Image();
-  image.loading = "lazy";
-  image.alt = item.title + " 크게 보기";
-  image.src = item.src;
-  button.append(image);
-  const row = el("div", "head");
-  row.append(
-    el("h2", "", item.title),
-    action(item.font.name, () => details(item.font), "name"),
-  );
-  article.append(button, row);
-  return article;
-}
-
 const clean = (s) => s.toLowerCase().replace(/\s+/g, "");
 const initials = (s) =>
   s.replace(
@@ -450,13 +419,14 @@ function render() {
   const items = (gallery ? pictures : fonts).filter((item) => {
     const font = getFont(item);
     if (section === "saved" && !saved.has(font.id)) return false;
+    if (gallery && !wall.include(item)) return false;
     if (category && font.type !== category) return false;
     const haystack = index.get(font.id) + (gallery ? "|" + clean(item.title) : "");
     return words.every((w) => haystack.includes(w));
   });
   if ($("#order").value === "name")
     items.sort((a, b) => getFont(a).name.localeCompare(getFont(b).name, "ko"));
-  const total = Math.ceil(items.length / pageSize);
+  const total = gallery ? 0 : Math.ceil(items.length / pageSize);
   page = Math.min(page, total || 1);
   $("#status").textContent =
     "검색 결과 " + items.length + "개" + (total ? " · " + page + " / " + total + "페이지" : "");
@@ -464,15 +434,20 @@ function render() {
   $("#title").append(el("span", "count", String(items.length)));
   $("#number").textContent = saved.size;
   for (const b of $("#filters").children) toggle(b, b.dataset.type === category);
-  results.classList.toggle("lines", layout === "lines");
+  results.classList.toggle("lines", !gallery && layout === "lines");
   results.classList.toggle("gallery", gallery);
   toggle($("#grid"), layout !== "lines");
   toggle($("#lines"), layout === "lines");
+  if (gallery) {
+    wall.draw(items);
+    return;
+  }
+  wall.stop();
   const offset = (page - 1) * pageSize;
   results.replaceChildren(
     ...items
       .slice(offset, offset + pageSize)
-      .map((v, i) => (gallery ? sampleCard(v, i + offset, items) : fontCard(v))),
+      .map(fontCard),
   );
   if (!items.length) results.append(empty());
   updateCopy();
@@ -492,6 +467,7 @@ function route() {
   });
   hero.classList.remove("docked");
   hero.hidden = section === "gallery";
+  wall.mode(hero.hidden);
   query.placeholder = section === "gallery" ? "견본 제목, 글꼴 검색" : "글꼴 이름, 용도, 초성 검색";
   const types = new Set(
     (section === "gallery" ? pictures.map((p) => p.font) : fonts).map((f) => f.type),
@@ -535,6 +511,7 @@ window.addEventListener("hashchange", () => {
   route();
 });
 window.addEventListener("storage", (e) => {
+  if (e.key === "bang:pins") wall.sync();
   if (e.key === "bang:saved") {
     saved.clear();
     for (const id of [].concat(read("saved", []))) if (byId.has(id)) saved.add(id);

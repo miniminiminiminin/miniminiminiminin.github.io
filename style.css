@@ -554,46 +554,6 @@ footer {
 footer button {
   min-height: 44px;
 }
-#results.gallery:not(.lines) {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-.poster > button {
-  width: 100%;
-}
-.poster img {
-  width: 100%;
-  aspect-ratio: 4/5;
-  object-fit: contain;
-  background: #f5f5f5;
-  border-radius: var(--radius);
-}
-.poster .head {
-  justify-content: space-between;
-  margin-top: 12px;
-}
-.poster h2 {
-  font-size: 17px;
-}
-.poster .name {
-  font-size: 14px;
-  color: var(--muted);
-  flex-shrink: 0;
-  min-height: 44px;
-}
-.lines .poster {
-  display: flex;
-  gap: 24px;
-}
-.lines .poster > button {
-  width: 160px;
-  flex-shrink: 0;
-}
-.lines .poster .head {
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 0;
-}
 dialog {
   color: var(--ink);
   border: 0;
@@ -647,23 +607,6 @@ dialog a {
   background: var(--light);
   padding: 11px;
   text-decoration: none;
-}
-#viewer {
-  max-width: 95vw;
-  padding: 12px 20px;
-}
-#viewer img {
-  display: block;
-  max-width: 100%;
-  max-height: 70dvh;
-  margin: 12px auto;
-}
-.controls {
-  justify-content: space-around;
-  font-size: 14px;
-}
-.controls > * {
-  min-height: 44px;
 }
 #toast:not(:empty) {
   position: fixed;
@@ -736,10 +679,6 @@ dialog a {
   }
   #results {
     gap: 16px;
-  }
-  .poster .head {
-    flex-wrap: wrap;
-    gap: 0 8px;
   }
 }
 @media (max-width: 760px) {
@@ -830,8 +769,7 @@ dialog a {
     padding: 0 15px;
     min-height: 44px;
   }
-  #results,
-  #results.gallery:not(.lines) {
+  #results {
     grid-template-columns: minmax(0, 1fr);
   }
   .body {
@@ -846,12 +784,6 @@ dialog a {
   }
   .foot {
     padding-top: 12px;
-  }
-  .poster .head {
-    margin-top: 4px;
-  }
-  .poster img {
-    max-height: 64vh;
   }
 }
 @media (max-width: 560px) {
@@ -918,9 +850,6 @@ dialog a {
   }
   .lines .foot {
     padding-top: 4px;
-  }
-  .lines .poster > button {
-    width: 36%;
   }
   dialog {
     padding: 16px 20px 22px;
