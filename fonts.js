@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "mass-dot",
+    "name": "계량점",
+    "type": "픽셀",
+    "tags": [
+      "Mass Dot",
+      "저울",
+      "계량",
+      "단위",
+      "LED",
+      "수치",
+      "OFL"
+    ],
+    "about": "계량 표시창을 위한 점행렬 서체입니다. 소수점과 쉼표의 위치를 달리하고, 숫자와 영문을 동일한 칸에 배열했습니다. kg, g, mL를 한글 품목명과 나란히 쓸 수 있습니다.",
+    "file": "fonts/mass-dot/MassDot.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/mass-dot/MassDot-Regular.ttf",
+        "web": "fonts/mass-dot/MassDot-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/mass-dot/MassDot.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/mass-dot/OFL.txt"
+    }
+  },
+  {
     id: "read-novel",
     name: "장문 독서 명조",
     type: "명조",
