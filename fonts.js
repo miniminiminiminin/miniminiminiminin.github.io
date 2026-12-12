@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-precision",
+    name: "정밀 고딕",
+    type: "고딕",
+    tags: ["Read Precision", "읽는 글자", "본문", "한글", "영문", "OFL", "기술 문서", "04"],
+    about: "가로획과 세로획의 기준 두께를 같게 하고 자소 위치를 4단위 격자에 맞췄습니다. 숫자 0에는 점을 넣어 영문 O와 구분했습니다.",
+    file: "fonts/read-precision/ReadPrecision.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-precision/ReadPrecision-Regular.ttf", web: "fonts/read-precision/ReadPrecision-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-precision/ReadPrecision.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-precision/OFL.txt" },
+  },
+  {
     "id": "neo-mono",
     "name": "네오모노",
     "type": "고딕",
