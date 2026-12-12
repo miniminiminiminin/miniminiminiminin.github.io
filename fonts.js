@@ -1,6 +1,21 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "sigma",
+    name: "시그마",
+    type: "고딕",
+    tags: ["Sigma", "핀테크", "데이터", "대시보드", "숫자", "고정폭 숫자", "금융", "UI", "OFL"],
+    about:
+      "잔액이 바뀌어도 소수점이 같은 자리에 머뭅니다. 두 굵기에서 숫자 열 자와 더하기·빼기 기호의 폭을 같게 맞췄습니다. 한글 ㅇ의 안쪽은 모서리를 둥글린 네모로 다듬고, 숫자 0에는 영문 O와 구별되는 짧은 사선을 넣었습니다. Noto Sans KR을 바탕으로 한글 폭을 약 5.4% 줄이고 숫자를 새로 그렸습니다.",
+    file: "fonts/sigma/Sigma.zip",
+    faces: [
+      { name: "Regular", file: "fonts/sigma/Sigma-Regular.ttf", web: "fonts/sigma/Sigma-Regular.woff2" },
+      { name: "Bold", file: "fonts/sigma/Sigma-Bold.ttf", web: "fonts/sigma/Sigma-Bold.woff2" },
+    ],
+    extras: [{ name: "시그마 글꼴 묶음 ZIP", file: "fonts/sigma/Sigma.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/sigma/OFL.txt" },
+  },
+  {
     id: "softframe",
     name: "소프트프레임",
     type: "고딕",

@@ -1,4 +1,6 @@
 const samples = [
+  {font:"시그마",title:"11월 자산 보고서",src:"samples/Sigma-Balance.webp"},
+  {font:"시그마",title:"송금 시각과 숫자 두 굵기",src:"samples/Sigma-Numbers.webp"},
   {font:"소프트프레임",title:"오늘도 한 걸음",src:"samples/SoftFrame.webp"},
   {font:"에테르 고딕",title:"궤도에 진입",src:"samples/Aether.webp"},
   {font:"도트리스",title:"오후 운동",src:"samples/Dotless.webp"},
