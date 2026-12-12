@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},
   {font:"소프트 고딕",title:"빨래가 다 됐어요",src:"samples/ReadSoft.webp"},
   {"font": "미디엄스케일", "title": "한 해의 기록 · 도서관 연간 보고서", "src": "samples/medium-scale.webp"},
   {font:"휴머니스트 고딕",title:"걷는 사람의 속도",src:"samples/ReadHumanist.webp"},

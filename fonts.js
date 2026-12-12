@@ -1,6 +1,40 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "neo-mono",
+    "name": "네오모노",
+    "type": "고딕",
+    "tags": [
+      "Neo-Mono",
+      "개발",
+      "코딩",
+      "등폭",
+      "코드",
+      "모노스페이스",
+      "터미널",
+      "OFL"
+    ],
+    "about": "한글 한 글자와 영문 두 글자가 같은 너비를 차지합니다. 격자에 맞춘 획은 끝을 둥글게 마감했습니다. 숫자 0에는 사선을 긋고, 대문자 I와 소문자 l은 발 모양을 달리했습니다.",
+    "file": "fonts/neo-mono/NeoMono.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/neo-mono/NeoMono-Regular.ttf",
+        "web": "fonts/neo-mono/NeoMono-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "네오모노 글꼴 묶음 ZIP",
+        "file": "fonts/neo-mono/NeoMono.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/neo-mono/OFL.txt"
+    }
+  },
+  {
     id: "read-soft",
     name: "소프트 고딕",
     type: "고딕",
