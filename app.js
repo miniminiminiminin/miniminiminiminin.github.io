@@ -1,46 +1,505 @@
-const $ = s => document.querySelector(s);
-const copy = $('#copy'), face = $('#face'), size = $('#size');
-if (matchMedia('(max-width:760px)').matches) size.value=26;
-function preview(){
-  copy.style.fontFamily = face.value==='bang'?'Bang, sans-serif':'"Onmaru Text", sans-serif';
-  copy.style.fontWeight = face.value==='bold'?700:400;
-  copy.style.fontSize = $('output').textContent = size.value+'px';
-}
-face.onchange = size.oninput = preview;
-preview();
-$('#reset').onclick=()=>{copy.value=copy.defaultValue;preview()};
-$('#dark').onclick=()=>$('#dark').setAttribute('aria-pressed',copy.classList.toggle('night'));
-document.querySelectorAll('[data-font]').forEach(link=>link.onclick=()=>{
-  face.value=link.dataset.font;preview();copy.focus({preventScroll:true});
-});
-const modal=$('dialog'), filter=$('#filter');
-let visible=[], current=0;
-function show(i){
-  current=(i+visible.length)%visible.length;
-  const item=visible[current];
-  $('dialog img').src=$('dialog a').href=item.src;
-  $('dialog img').alt=$('dialog strong').textContent=item.title;
-  $('#prev').hidden=$('#next').hidden=visible.length<2;
-  if(!modal.open) modal.showModal();
-}
-function render(){
-  visible=samples.filter(s=>!filter.value||filter.value===s.font);
-  $('#count').textContent=String(visible.length).padStart(2,'0');
-  $('#list').replaceChildren(...visible.map((item,i)=>{
-    const button=document.createElement('button'),img=new Image(),label=document.createElement('small');
-    img.loading='lazy';img.alt='';img.src=item.src;
-    label.textContent=item.font;
-    button.append(img,item.title,label);
-    button.onclick=()=>show(i);
-    return button;
-  }));
-}
-filter.onchange=render;
-$('#prev').onclick=()=>show(current-1);
-$('#next').onclick=()=>show(current+1);
-modal.onkeydown=e=>{
-  if(e.key==='ArrowRight')show(current+1);
-  if(e.key==='ArrowLeft')show(current-1);
+"use strict";
+const $ = (selector) => document.querySelector(selector);
+const icons = {
+  heart: "M20 5c-2-2-6-2-8 1C10 3 6 3 4 5c-3 3-2 7 1 10l7 6 7-6c3-3 4-7 1-10Z",
+  search: "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6",
+  pen: "m4 15 12-12q1-1 2 0l3 3q1 1 0 2L9 20l-6 1Zm10-10 5 5M4 15l5 5",
+  shuffle: "M3 6h2q3 0 7 6t7 6h2m-3-3 3 3-3 3M3 18h2q2 0 4-3M15 8q2-2 4-2h2m-3-3 3 3-3 3",
+  reset: "M4 10a8 8 0 1 1 1 7M4 4v6h6",
+  moon: "M20.5 14a9 9 0 1 1-11-11 9 9 0 0 0 11 11Z",
+  down: "m6 9 6 6 6-6",
+  close: "m5 5 14 14M5 19 19 5",
+  grid: "M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z",
+  rows: "M3 5h18M3 12h18M3 19h18",
+  save: "M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4",
+  photo:
+    "M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2Zm-2 14 5-5 4 4 4-5 5 6M11 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0Z",
+  arrow: "m9 6 6 6-6 6",
 };
-modal.onclick=e=>{if(e.target===modal)modal.close()};
-render();
+function icon(key) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  svg.innerHTML = '<path d="' + icons[key] + '"/>';
+  return svg;
+}
+document.querySelectorAll("[data-icon]").forEach((el) => el.replaceWith(icon(el.dataset.icon)));
+function el(tag, cls = "", text = "") {
+  const node = document.createElement(tag);
+  node.className = cls;
+  node.textContent = text;
+  return node;
+}
+function action(text, handler, cls = "", symbol = "") {
+  const node = el("button", cls, text);
+  if (symbol) node.prepend(icon(symbol));
+  node.onclick = handler;
+  return node;
+}
+function link(text, path, download = false) {
+  const a = el("a", "", text);
+  a.href = path;
+  if (download) a.download = "";
+  return a;
+}
+function toggle(node, value) {
+  node.setAttribute("aria-pressed", String(value));
+}
+let noticeTimer;
+function notify(text) {
+  clearTimeout(noticeTimer);
+  $("#toast").textContent = text;
+  noticeTimer = setTimeout(() => ($("#toast").textContent = ""), 2800);
+}
+function read(key, initial) {
+  try {
+    return JSON.parse(localStorage.getItem("bang:" + key)) ?? initial;
+  } catch {
+    return initial;
+  }
+}
+function storeValue(key, value) {
+  try {
+    localStorage.setItem("bang:" + key, JSON.stringify(value));
+  } catch {
+    notify("브라우저 저장이 꺼져 있어 이 창에서만 유지됩니다.");
+  }
+}
+const byName = new Map(fonts.map((f) => [f.name, f]));
+const byId = new Map(fonts.map((f) => [f.id, f]));
+const pictures = samples
+  .map((sample) => ({ ...sample, font: byName.get(sample.font) }))
+  .filter((item) => item.font);
+const photos = new Map(fonts.map((f) => [f.id, []]));
+pictures.forEach((item) => photos.get(item.font.id).push(item));
+const saved = new Set([].concat(read("saved", [])).filter((id) => byId.has(id)));
+const weights = new Map();
+const query = $("#query"),
+  copy = $("#copy"),
+  size = $("#size"),
+  results = $("#results");
+const pageSize = 12;
+let section,
+  category = "",
+  page = 1,
+  layout = read("layout", "grid"),
+  night = false;
+const initialSize = innerWidth < 350 ? 25 : innerWidth <= 760 ? 28 : innerWidth < 980 ? 30 : 38;
+size.value = initialSize;
+const phrases = [
+  copy.defaultValue,
+  "마음에 쏙 드는 글씨",
+  "작은 꽃이 피었습니다.",
+  "숲길을 걷는 고양이",
+  "반가워, Hello! 123",
+  "흙과 빛, 그리고 바람",
+  "오늘의 나에게 보내는 편지",
+];
+let phrase = 0;
+function updateCopy() {
+  document
+    .querySelectorAll(".sentence")
+    .forEach((p) => (p.textContent = copy.value.trim() ? copy.value : copy.defaultValue));
+}
+function updateSize() {
+  results.style.setProperty("--size", size.value + "px");
+  $("output").textContent = size.value + "px";
+}
+function setNight(value) {
+  night = value;
+  results.classList.toggle("night", night);
+  toggle($("#dark"), night);
+}
+let draft = "";
+copy.oninput = () => {
+  draft = copy.value;
+  $("#shuffle").lastChild.textContent = "다른 문장";
+  updateCopy();
+};
+copy.onfocus = () => {
+  if (phrases.includes(copy.value)) copy.select();
+};
+size.oninput = updateSize;
+$("#dark").onclick = () => setNight(!night);
+$("#shuffle").onclick = () => {
+  const returnToDraft = draft && copy.value !== draft;
+  if (returnToDraft) copy.value = draft;
+  else {
+    phrase = (phrase + 1) % phrases.length;
+    copy.value = phrases[phrase];
+  }
+  $("#shuffle").lastChild.textContent = draft && !returnToDraft ? "내 문장" : "다른 문장";
+  copy.scrollLeft = 0;
+  updateCopy();
+};
+$("#reset").onclick = () => {
+  copy.value = copy.defaultValue;
+  phrase = 0;
+  $("#shuffle").lastChild.textContent = draft ? "내 문장" : "다른 문장";
+  size.value = initialSize;
+  weights.clear();
+  setNight(false);
+  updateSize();
+  render();
+};
+updateSize();
+
+// Load only the requested cut when its preview approaches the screen.
+const loads = new Map();
+function getFace(font) {
+  const index = weights.get(font.id) || 0;
+  const face = font.faces[index],
+    src = face.web || face.file;
+  const key = "preview-" + font.id + "-" + index;
+  if (!loads.has(key)) {
+    const resource = new FontFace(key, 'url("' + encodeURI(src) + '")');
+    loads.set(
+      key,
+      resource.load().then((loaded) => {
+        document.fonts.add(loaded);
+        return loaded;
+      }),
+    );
+  }
+  // Keep the active page and recent previews, not every font ever visited.
+  const ready = loads.get(key);
+  loads.delete(key);
+  loads.set(key, ready);
+  if (loads.size > pageSize * 2) {
+    const visible = new Set(Array.from(document.querySelectorAll(".sentence"), (n) => n.dataset.key));
+    const old = [...loads.keys()].find((k) => !visible.has(k) && k !== key);
+    if (old) {
+      loads.get(old).then(
+        (face) => document.fonts.delete(face),
+        () => {},
+      );
+      loads.delete(old);
+    }
+  }
+  return { key, ready };
+}
+function loadFace(node) {
+  const { key, ready } = getFace(byId.get(node.dataset.id));
+  node.dataset.key = key;
+  node.classList.add("loading");
+  node.parentNode.querySelector(".retry")?.remove();
+  ready
+    .then(() => {
+      if (node.dataset.key !== key) return;
+      node.style.fontFamily = '"' + key + '",sans-serif';
+      node.classList.remove("loading");
+    })
+    .catch(() => {
+      loads.delete(key);
+      if (node.dataset.key !== key) return;
+      node.after(action("글꼴을 불러오지 못했어요. 다시 시도", () => loadFace(node), "retry"));
+    });
+}
+const observer = new IntersectionObserver(
+  (entries) =>
+    entries.forEach(({ target, isIntersecting }) => {
+      if (isIntersecting && target.isConnected) {
+        observer.unobserve(target);
+        loadFace(target);
+      }
+    }),
+  { rootMargin: "180px" },
+);
+function favorite(font, button) {
+  if (saved.has(font.id)) saved.delete(font.id);
+  else saved.add(font.id);
+  storeValue("saved", [...saved]);
+  toggle(button, saved.has(font.id));
+  $("#number").textContent = saved.size;
+  if (section === "saved") {
+    clearTimeout(noticeTimer);
+    const undo = action("되돌리기", () => {
+      saved.add(font.id);
+      storeValue("saved", [...saved]);
+      $("#toast").replaceChildren();
+      render();
+    });
+    $("#toast").replaceChildren(font.name + " 보관함에서 뺐어요. ", undo);
+    noticeTimer = setTimeout(() => $("#toast").replaceChildren(), 5000);
+    const index = [...results.querySelectorAll(".heart")].indexOf(button);
+    render();
+    const buttons = results.querySelectorAll(".heart");
+    (
+      buttons[Math.min(index, buttons.length - 1)] ||
+      results.querySelector("a,button") ||
+      results
+    ).focus({ preventScroll: true });
+  }
+}
+function fontCard(font) {
+  const article = el("article", "card");
+  const head = el("div", "head"),
+    body = el("div", "body"),
+    foot = el("div", "foot");
+  const title = action(font.name, () => details(font), "name");
+  title.append(icon("arrow"));
+  const heart = action("", () => favorite(font, heart), "heart", "heart");
+  heart.setAttribute("aria-label", font.name + " 보관함에 담기");
+  heart.title = "보관함에 담기 또는 빼기";
+  toggle(heart, saved.has(font.id));
+  head.append(title, el("span", "type", font.type), heart);
+  const p = el("p", "sentence loading");
+  p.dataset.id = font.id;
+  body.append(p);
+  observer.observe(p);
+  if (font.faces.length > 1) {
+    const style = el("select");
+    style.setAttribute("aria-label", font.name + " 굵기");
+    font.faces.forEach((face) => style.add(new Option(face.name)));
+    style.selectedIndex = weights.get(font.id) || 0;
+    style.onchange = () => {
+      weights.set(font.id, style.selectedIndex);
+      observer.unobserve(p);
+      loadFace(p);
+    };
+    foot.append(style);
+  } else foot.append(el("span", "cut", font.faces[0].name));
+  const portfolio = photos.get(font.id);
+  if (portfolio.length) foot.append(action("견본", () => show(portfolio, 0), "sample", "photo"));
+  const download = link("다운로드", font.file, true);
+  download.prepend(icon("save"));
+  download.className = "download";
+  download.setAttribute(
+    "aria-label",
+    font.name + " 다운로드 " + font.file.split(".").pop().toUpperCase(),
+  );
+  foot.append(download);
+  article.append(head, body, foot);
+  return article;
+}
+function details(font) {
+  $("#font-title").textContent = font.name;
+  const box = $("#description");
+  box.replaceChildren(el("p", "", font.about));
+  const links = el("div", "files");
+  for (const face of font.faces) {
+    for (const path of [face.file, face.web].filter(Boolean)) {
+      links.append(link(face.name + " " + path.split(".").pop().toUpperCase() + " ↓", path, true));
+    }
+  }
+  if (font.specimen) links.append(link("견본 PDF ↗", font.specimen));
+  box.append(el("h3", "", "파일별 다운로드"), links, el("h3", "", "사용 조건"));
+  box.append(
+    font.license
+      ? link(font.license.name + " ↗", font.license.url)
+      : el("p", "", "이 글꼴의 이용 조건은 아직 등록되지 않았습니다."),
+  );
+  $("#shared").textContent = "";
+  const url = new URL(location.pathname, location.href);
+  url.hash = "font/" + font.id;
+  $("#share").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(url.href);
+      $("#shared").textContent = "링크를 복사했어요.";
+    } catch {
+      $("#shared").replaceChildren(link(url.href, url.href));
+    }
+  };
+  $("#detail").showModal();
+  makeCard(font);
+}
+let album = [],
+  current = 0;
+function show(items, index) {
+  album = items;
+  current = (index + items.length) % items.length;
+  const item = items[current];
+  $("#viewer img").src = $("#viewer a").href = item.src;
+  $("#viewer img").alt = $("#caption").textContent = item.title;
+  $("#prev").hidden = $("#next").hidden = items.length === 1;
+  if (!$("#viewer").open) $("#viewer").showModal();
+}
+$("#prev").onclick = () => show(album, current - 1);
+$("#next").onclick = () => show(album, current + 1);
+$("#viewer").onkeydown = (e) => {
+  if (e.key === "ArrowLeft") show(album, current - 1);
+  if (e.key === "ArrowRight") show(album, current + 1);
+};
+$("#help").onclick = () => $("#guide").showModal();
+document.querySelectorAll("dialog").forEach(
+  (d) =>
+    (d.onclick = (e) => {
+      const r = d.getBoundingClientRect();
+      if (
+        e.target === d &&
+        (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
+      )
+        d.close();
+    }),
+);
+function sampleCard(item, index, items) {
+  const article = el("article", "poster");
+  const button = action("", () => show(items, index));
+  const image = new Image();
+  image.loading = "lazy";
+  image.alt = item.title + " 크게 보기";
+  image.src = item.src;
+  button.append(image);
+  const row = el("div", "head");
+  row.append(
+    el("h2", "", item.title),
+    action(item.font.name, () => details(item.font), "name"),
+  );
+  article.append(button, row);
+  return article;
+}
+
+const clean = (s) => s.toLowerCase().replace(/\s+/g, "");
+const initials = (s) =>
+  s.replace(
+    /[가-힣]/g,
+    (c) => "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"[Math.floor((c.charCodeAt(0) - 44032) / 588)],
+  );
+const index = new Map(
+  fonts.map((f) => [
+    f.id,
+    clean([f.name, f.type, ...f.tags, initials(f.name), f.id, ...f.faces.map((v) => v.name)].join("|")),
+  ]),
+);
+function empty() {
+  const none = section === "saved" && !saved.size;
+  const box = el("div", "empty");
+  box.append(el("h2", "", none ? "보관함이 비어 있어요" : "일치하는 결과가 없어요"));
+  box.append(
+    el(
+      "p",
+      "",
+      none ? "글꼴 옆 하트를 눌러 여기에 담아 보세요." : "검색어를 줄이거나 다른 분류를 선택해 보세요.",
+    ),
+  );
+  box.append(none ? link("글꼴 둘러보기", "#fonts") : action("검색 조건 지우기", resetFilter));
+  return box;
+}
+function paginate(total) {
+  const bar = $("#pages");
+  bar.replaceChildren();
+  if (total <= 1) return;
+  function turn(n) {
+    page = n;
+    render();
+    $(".toolbar").scrollIntoView();
+    results.focus({ preventScroll: true });
+  }
+  const prev = action("이전", () => turn(page - 1)),
+    next = action("다음", () => turn(page + 1));
+  prev.disabled = page === 1;
+  next.disabled = page === total;
+  bar.append(prev);
+  const start = Math.max(1, Math.min(page - 2, total - 4));
+  for (let n = start; n <= Math.min(total, start + 4); n++) {
+    const b = action(String(n), () => turn(n));
+    if (n === page) b.setAttribute("aria-current", "page");
+    bar.append(b);
+  }
+  bar.append(next);
+}
+function render() {
+  observer.disconnect();
+  const gallery = section === "gallery";
+  const words = query.value.trim().toLowerCase().split(/\s+/);
+  const getFont = (item) => (gallery ? item.font : item);
+  const items = (gallery ? pictures : fonts).filter((item) => {
+    const font = getFont(item);
+    if (section === "saved" && !saved.has(font.id)) return false;
+    if (category && font.type !== category) return false;
+    const haystack = index.get(font.id) + (gallery ? "|" + clean(item.title) : "");
+    return words.every((w) => haystack.includes(w));
+  });
+  if ($("#order").value === "name")
+    items.sort((a, b) => getFont(a).name.localeCompare(getFont(b).name, "ko"));
+  const total = Math.ceil(items.length / pageSize);
+  page = Math.min(page, total || 1);
+  $("#status").textContent =
+    "검색 결과 " + items.length + "개" + (total ? " · " + page + " / " + total + "페이지" : "");
+  $("#title").textContent = { fonts: "글꼴 찾기", saved: "보관함", gallery: "견본 모음" }[section];
+  $("#title").append(el("span", "count", String(items.length)));
+  $("#number").textContent = saved.size;
+  for (const b of $("#filters").children) toggle(b, b.dataset.type === category);
+  results.classList.toggle("lines", layout === "lines");
+  results.classList.toggle("gallery", gallery);
+  toggle($("#grid"), layout !== "lines");
+  toggle($("#lines"), layout === "lines");
+  const offset = (page - 1) * pageSize;
+  results.replaceChildren(
+    ...items
+      .slice(offset, offset + pageSize)
+      .map((v, i) => (gallery ? sampleCard(v, i + offset, items) : fontCard(v))),
+  );
+  if (!items.length) results.append(empty());
+  updateCopy();
+  paginate(total);
+}
+function resetFilter() {
+  category = "";
+  query.value = "";
+  page = 1;
+  render();
+}
+function route() {
+  section = { "#gallery": "gallery", "#saved": "saved" }[location.hash] || "fonts";
+  document.querySelectorAll("header a:not(.brand)").forEach((a) => {
+    if (a.hash === "#" + section) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  $("#try").hidden = section === "gallery";
+  query.placeholder = section === "gallery" ? "견본 제목, 글꼴 검색" : "글꼴 이름, 용도, 초성 검색";
+  const types = new Set(
+    (section === "gallery" ? pictures.map((p) => p.font) : fonts).map((f) => f.type),
+  );
+  $("#filters").replaceChildren(
+    ...["", ...types].map((type) => {
+      const button = action(type || "전체", () => {
+        category = type;
+        page = 1;
+        render();
+      });
+      button.dataset.type = type;
+      return button;
+    }),
+  );
+  resetFilter();
+  if (location.hash === "#try") copy.focus();
+  else window.scrollTo(0, 0);
+  const font = location.hash.startsWith("#font/") && byId.get(location.hash.slice(6));
+  if (font) details(font);
+}
+query.oninput = $("#order").onchange = () => {
+  page = 1;
+  render();
+};
+for (const mode of ["grid", "lines"])
+  $("#" + mode).onclick = () => {
+    layout = mode;
+    storeValue("layout", mode);
+    render();
+  };
+$("#top").onclick = () => {
+  window.scrollTo(0, 0);
+  $(".brand").focus({ preventScroll: true });
+};
+$("#detail").onclose = () => {
+  if (location.hash.startsWith("#font/")) history.replaceState(null, "", "#fonts");
+};
+window.addEventListener("hashchange", () => {
+  document.querySelectorAll("dialog[open]").forEach((d) => d.close());
+  route();
+});
+window.addEventListener("storage", (e) => {
+  if (e.key === "bang:saved") {
+    saved.clear();
+    for (const id of [].concat(read("saved", []))) if (byId.has(id)) saved.add(id);
+    render();
+  }
+});
+document.querySelectorAll("header a").forEach(
+  (a) =>
+    (a.onclick = () => {
+      if (location.hash === a.hash) route();
+    }),
+);
+route();
