@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-light",
+    name: "잉크 절약체",
+    type: "고딕",
+    tags: ["Read Light", "읽는 글자", "본문", "한글", "영문", "OFL", "대량 인쇄", "17"],
+    about: "세로획을 45단위, 가로획을 42단위로 가늘게 잡았습니다. 획이 겹치는 ㅅ과 ㅈ도 더 가볍게 그려 종이에 찍히는 면적을 줄였습니다.",
+    file: "fonts/read-light/ReadLight.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-light/ReadLight-Regular.ttf", web: "fonts/read-light/ReadLight-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-light/ReadLight.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-light/OFL.txt" },
+  },
+  {
     "id": "cue-caption",
     "name": "화자막",
     "type": "고딕",
