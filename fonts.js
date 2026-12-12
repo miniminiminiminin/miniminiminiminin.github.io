@@ -1,6 +1,21 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "cheolgak02",
+    name: "철각 02",
+    type: "고딕",
+    tags: ["철각", "Cheolgak", "산업", "군용", "장비", "명판", "안내판", "표지판", "등폭 숫자", "한영", "제목용"],
+    about:
+      "철판 모서리를 깎듯 ㅇ의 오른쪽 위와 왼쪽 아래에 빗면을 냈습니다. 장비 번호를 한눈에 읽을 수 있도록 숫자 폭을 맞추고 0에 사선을 그었습니다. 큰 표지에는 Bold를, 작은 명판에는 Regular를 써 보세요.",
+    file: "fonts/cheolgak02/Cheolgak02.zip",
+    faces: [
+      { name: "Bold", file: "fonts/cheolgak02/Cheolgak02-Bold.ttf", web: "fonts/cheolgak02/Cheolgak02-Bold.woff2" },
+      { name: "Regular", file: "fonts/cheolgak02/Cheolgak02-Regular.ttf", web: "fonts/cheolgak02/Cheolgak02-Regular.woff2" },
+    ],
+    extras: [{ name: "두 굵기 묶음 ZIP", file: "fonts/cheolgak02/Cheolgak02.zip" }],
+    license: { name: "개인과 기업 모두 상업적 용도를 포함해 자유롭게 사용할 수 있습니다. 폰트 파일 자체의 재배포만 자제해 주세요.", url: "fonts/cheolgak02/LICENSE.txt" },
+  },
+  {
     id: "yeoun",
     name: "여운 디스플레이",
     type: "제목용",

@@ -1,4 +1,6 @@
 const samples = [
+  {font:"철각 02",title:"제7부두",src:"samples/Cheolgak02-Pier07.webp"},
+  {font:"철각 02",title:"야전정비함",src:"samples/Cheolgak02-Field.webp"},
   {font:"여운 디스플레이",title:"여운 오 드 퍼퓸",src:"samples/Yeoun-Parfum.png"},
   {font:"여운 디스플레이",title:"달항아리 · 백자의 곡선과 여백",src:"samples/Yeoun-MoonJar.png"},
   {font:"편심",title:"잔상",src:"samples/Pyeonsim-Afterimage.png"},
