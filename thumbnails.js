@@ -11,7 +11,7 @@ const thumbnails = {
     "height": 448
   },
   "samples/ReadNeutral.webp": {
-    "file": "thumbs/022499a076bec382.webp",
+    "file": "thumbs/d9f45c38d98b6584.webp",
     "width": 640,
     "height": 424
   },
