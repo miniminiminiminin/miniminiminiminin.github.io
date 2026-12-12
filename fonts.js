@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-primer",
+    name: "아동 독서체",
+    type: "고딕",
+    tags: ["Read Primer", "읽는 글자", "본문", "한글", "영문", "OFL", "어린이 교재", "19"],
+    about: "초성·중성·받침 사이에 여유를 두고 쌍자음의 두 낱자를 떨어뜨렸습니다. ㅇ과 ㅎ은 키를 늘리고 획 끝을 둥글게 그렸습니다.",
+    file: "fonts/read-primer/ReadPrimer.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-primer/ReadPrimer-Regular.ttf", web: "fonts/read-primer/ReadPrimer-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-primer/ReadPrimer.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-primer/OFL.txt" },
+  },
+  {
     id: "read-clarity",
     name: "고대비 접근성체",
     type: "고딕",
