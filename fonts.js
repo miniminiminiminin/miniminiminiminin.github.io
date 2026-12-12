@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-humanist",
+    name: "휴머니스트 고딕",
+    type: "고딕",
+    tags: ["Read Humanist", "읽는 글자", "본문", "한글", "영문", "OFL", "장문 콘텐츠", "02"],
+    about: "세로획보다 가로획을 가늘게 긋고 ㅅ과 ㅈ의 왼쪽 끝을 좁혔습니다. 겹모음과 쌍자음이 든 글자에는 자리를 조금 더 내줬습니다.",
+    file: "fonts/read-humanist/ReadHumanist.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-humanist/ReadHumanist-Regular.ttf", web: "fonts/read-humanist/ReadHumanist-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-humanist/ReadHumanist.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-humanist/OFL.txt" },
+  },
+  {
     "id": "planit",
     "name": "플래닛",
     "type": "고딕",

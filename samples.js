@@ -1,4 +1,5 @@
 const samples = [
+  {font:"휴머니스트 고딕",title:"걷는 사람의 속도",src:"samples/ReadHumanist.webp"},
   {"font": "플래닛", "title": "호수공원 도착 안내", "src": "samples/planit.webp"},
   {"font": "율도", "title": "밤새 내린 눈, 첫차보다 빨랐던 빗자루", "src": "samples/yul-do.webp"},
   {"font": "리플렉스", "title": "가볍게, 신호에 맞춰 지금 시작", "src": "samples/reflex.webp"},
