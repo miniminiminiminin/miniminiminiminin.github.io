@@ -1,6 +1,40 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "planit",
+    "name": "플래닛",
+    "type": "고딕",
+    "tags": [
+      "Planit",
+      "스마트시티",
+      "IoT",
+      "안내",
+      "교통",
+      "원형",
+      "디지털",
+      "OFL"
+    ],
+    "about": "‘공원’의 초성과 받침에 원을 담고 ㄹ의 꺾임은 한 줄로 이어 그렸습니다. 획이 만나는 곳을 가늘게 다듬고 영문 n과 u에는 반원형 아치를 넣었습니다.",
+    "file": "fonts/planit/Planit.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/planit/Planit-Regular.ttf",
+        "web": "fonts/planit/Planit-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "플래닛 글꼴 묶음 ZIP",
+        "file": "fonts/planit/Planit.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/planit/OFL.txt"
+    }
+  },
+  {
     "id": "yul-do",
     "name": "율도",
     "type": "고딕",
