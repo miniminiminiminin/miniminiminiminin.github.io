@@ -1,6 +1,20 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "hexa-lattice",
+    name: "육각 격자체",
+    type: "제목용",
+    tags: ["Hexa Lattice", "육각형", "결정", "과학", "소재공학", "재료공학", "그래핀", "한글", "영문", "OFL"],
+    about:
+      "‘원자’의 ㅇ은 양옆이 뾰족하고 ‘아’의 ㅇ은 위아래가 뾰족합니다. 자리에 따라 육각형을 돌려 글자 안의 여백을 살렸습니다. 영문 O와 숫자 0에도 같은 각도를 쓰고 0에는 작은 점을 찍었습니다. 과학 잡지 표지와 재료공학 발표 제목에 어울립니다.",
+    file: "fonts/hexa-lattice/HexaLattice-Regular.ttf",
+    faces: [
+      { name: "Regular", file: "fonts/hexa-lattice/HexaLattice-Regular.ttf", web: "fonts/hexa-lattice/HexaLattice-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/hexa-lattice/HexaLattice.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/hexa-lattice/OFL.txt" },
+  },
+  {
     id: "padonal",
     name: "파도날",
     type: "제목용",

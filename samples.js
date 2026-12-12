@@ -1,4 +1,6 @@
 const samples = [
+  {font:"육각 격자체",title:"결정의 질서",src:"samples/HexaLattice-Order.webp"},
+  {font:"육각 격자체",title:"비틀린 원자층",src:"samples/HexaLattice-Twist.webp"},
   {font:"파도날",title:"부서져도 다시 파도",src:"samples/Padonal-Poster.webp"},
   {font:"파도날",title:"밤의 주파수",src:"samples/Padonal-Radio.webp"},
   {font:"여울편지 이음",title:"우리의 여름",src:"samples/YeoulLetterFlow-Summer.webp"},
