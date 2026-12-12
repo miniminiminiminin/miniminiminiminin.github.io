@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "yeoun",
+    name: "여운 디스플레이",
+    type: "제목용",
+    tags: ["여운", "Yeoun Display", "명조", "부리", "세리프", "로고", "브랜드", "향수", "패키지", "가는 획", "한글", "영문"],
+    about:
+      "가는 가로획 끝을 살짝 들어 올리고, ㅇ은 곁에 오는 모음과 받침에 맞춰 폭과 높이를 다듬었습니다. 한글과 영문을 함께 쓰는 로고나 향수 라벨에 어울립니다. 글자 사이를 조금 띄워 보세요.",
+    file: "fonts/yeoun/YeounDisplay-Regular.otf",
+    faces: [
+      { name: "Regular", file: "fonts/yeoun/YeounDisplay-Regular.otf", web: "fonts/yeoun/YeounDisplay-Regular.woff2" },
+    ],
+    license: { name: "개인과 기업 모두 상업적 용도를 포함해 자유롭게 사용할 수 있습니다. 폰트 파일 자체의 재배포만 자제해 주세요.", url: "fonts/yeoun/LICENSE.txt" },
+  },
+  {
     id: "pyeonsim",
     name: "편심",
     type: "제목용",
