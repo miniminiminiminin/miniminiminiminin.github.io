@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-neutral",
+    name: "중립 고딕",
+    type: "고딕",
+    tags: ["Read Neutral", "읽는 글자", "본문", "한글", "영문", "OFL", "앱·웹 본문", "01"],
+    about: "앱과 웹의 본문에 쓰도록 모음의 세로획을 곧게 세웠습니다. 한글 한 칸을 947단위로 맞추고 ㅇ의 양옆을 살짝 두껍게 그렸습니다.",
+    file: "fonts/read-neutral/ReadNeutral.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-neutral/ReadNeutral-Regular.ttf", web: "fonts/read-neutral/ReadNeutral-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-neutral/ReadNeutral.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-neutral/OFL.txt" },
+  },
+  {
     "id": "equilibrium",
     "name": "평형",
     "type": "고딕",

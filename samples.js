@@ -1,4 +1,5 @@
 const samples = [
+  {font:"중립 고딕",title:"가까운 정류장",src:"samples/ReadNeutral.webp"},
   {"font": "평형", "title": "사이문화재단 한영 로고", "src": "samples/equilibrium.webp"},
   {font:"시그마",title:"11월 자산 보고서",src:"samples/Sigma-Balance.webp"},
   {font:"시그마",title:"송금 시각과 숫자 두 굵기",src:"samples/Sigma-Numbers.webp"},
