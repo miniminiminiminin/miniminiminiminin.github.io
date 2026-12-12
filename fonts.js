@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-ground",
+    name: "저중심 고딕",
+    type: "고딕",
+    tags: ["Read Ground", "읽는 글자", "본문", "한글", "영문", "OFL", "공공 안내", "13"],
+    about: "모음의 짧은 획을 아래로 내리고 받침을 굵게 그렸습니다. ㄴ과 ㄷ의 아래쪽 획에 무게를 더해 안내 문구의 밑선을 잡았습니다.",
+    file: "fonts/read-ground/ReadGround.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-ground/ReadGround-Regular.ttf", web: "fonts/read-ground/ReadGround-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-ground/ReadGround.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-ground/OFL.txt" },
+  },
   {"id": "keepsake", "name": "제비 수놓기", "type": "장식용", "tags": ["Keepsake", "자수", "십자수", "공예", "선물", "OFL"], "about": "작은 십자 땀을 이어 한글과 영문을 수놓았습니다. 직선 길이에 따라 땀 수를 고르고 사선은 실이 겹치지 않게 간격을 조절했습니다.", "file": "fonts/keepsake/Keepsake.zip", "faces": [{"name": "Regular", "file": "fonts/keepsake/Keepsake.ttf", "web": "fonts/keepsake/Keepsake.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/keepsake/Keepsake.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/keepsake/OFL.txt"}},
   {
     "id": "park-deck",
