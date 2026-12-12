@@ -1,6 +1,39 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    "id": "trace-line",
+    "name": "따라선",
+    "type": "학습용",
+    "tags": [
+      "Trace Line",
+      "연습장",
+      "한글",
+      "수업",
+      "따라쓰기",
+      "점선",
+      "OFL"
+    ],
+    "about": "연필로 이어 쓸 수 있게 획을 짧은 선으로 나눴습니다. 곡선과 직선의 끝은 둥글고, 소문자 a와 g는 한 층입니다. 48px 이상에서 점선이 분명하게 보입니다.",
+    "file": "fonts/trace-line/TraceLine.zip",
+    "faces": [
+      {
+        "name": "Regular",
+        "file": "fonts/trace-line/TraceLine-Regular.ttf",
+        "web": "fonts/trace-line/TraceLine-Regular.woff2"
+      }
+    ],
+    "extras": [
+      {
+        "name": "설치용·웹폰트·라이선스 ZIP",
+        "file": "fonts/trace-line/TraceLine.zip"
+      }
+    ],
+    "license": {
+      "name": "SIL Open Font License 1.1",
+      "url": "fonts/trace-line/OFL.txt"
+    }
+  },
+  {
     id: "read-semi-serif",
     name: "반명조 고딕",
     type: "고딕",
