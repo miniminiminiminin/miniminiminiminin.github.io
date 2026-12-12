@@ -1,4 +1,5 @@
 const samples = [
+  {font:"고중심 고딕",title:"물방울의 여행",src:"samples/ReadLift.webp"},
   {font:"저중심 고딕",title:"광장으로 가는 길",src:"samples/ReadGround.webp"},
   {"font": "제비 수놓기", "title": "봄을 수놓다", "src": "samples/Keepsake.webp"},
   {"font": "주차층", "title": "주차 위치 안내", "src": "samples/park-deck.webp"},

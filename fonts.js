@@ -1,6 +1,19 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
   {
+    id: "read-lift",
+    name: "고중심 고딕",
+    type: "고딕",
+    tags: ["Read Lift", "읽는 글자", "본문", "한글", "영문", "OFL", "교육 콘텐츠", "14"],
+    about: "모음의 짧은 획을 위로 올리고 초성을 받침보다 굵게 그렸습니다. 교재의 짧은 질문과 설명을 나란히 놓고 읽어 보세요.",
+    file: "fonts/read-lift/ReadLift.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-lift/ReadLift-Regular.ttf", web: "fonts/read-lift/ReadLift-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-lift/ReadLift.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-lift/OFL.txt" },
+  },
+  {
     id: "read-ground",
     name: "저중심 고딕",
     type: "고딕",
