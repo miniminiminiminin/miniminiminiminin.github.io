@@ -1,5 +1,18 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {
+    id: "read-rhythm",
+    name: "자연 비례체",
+    type: "고딕",
+    tags: ["Read Rhythm", "읽는 글자", "본문", "한글", "영문", "OFL", "개인 블로그", "15"],
+    about: "‘기’처럼 세로 모음 하나가 선 글자는 좁게, ‘괜’처럼 자소가 많은 글자는 넓게 짰습니다. 쌍자음과 겹받침도 자폭에 반영했습니다.",
+    file: "fonts/read-rhythm/ReadRhythm.zip",
+    faces: [
+      { name: "Regular", file: "fonts/read-rhythm/ReadRhythm-Regular.ttf", web: "fonts/read-rhythm/ReadRhythm-Regular.woff2" },
+    ],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-rhythm/ReadRhythm.zip" }],
+    license: { name: "SIL Open Font License 1.1", url: "fonts/read-rhythm/OFL.txt" },
+  },
   {"id": "trailmark", "name": "산행 표식", "type": "장식용", "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
   {
     "id": "dim-note",
