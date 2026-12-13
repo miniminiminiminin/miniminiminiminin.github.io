@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "갈림별", "title": "북쪽 하늘", "src": "samples/StarSplit.webp"},
+  {"font": "갈림별", "title": "지금 몇 시야?", "src": "samples/StarSplit-proof.webp"},
   {"font": "소리딱", "title": "마지막 한 알까지 팡!", "src": "samples/SoriSnap.webp"},
   {"font": "소리딱", "title": "쿵! 팡! 와르르…", "src": "samples/SoriSnap-proof.webp"},
   {"font": "나란장", "title": "이달의 잔액", "src": "samples/LedgerPair.webp"},
