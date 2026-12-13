@@ -207,7 +207,7 @@ const fonts = [
     name: "저중심 고딕",
     type: "고딕",
     tags: ["Read Ground", "읽는 글자", "본문", "한글", "영문", "OFL", "공공 안내", "13"],
-    about: "모음의 짧은 획을 아래로 내리고 받침을 굵게 그렸습니다. ㄴ과 ㄷ의 아래쪽 획에 무게를 더해 안내 문구의 밑선을 잡았습니다.",
+    about: "아래로 무게를 두고 ㄴ의 바닥을 단단하게 그렸습니다. 받침 ㄹ과 ㅂ은 안쪽 획을 덜어 긴 안내문에서도 글줄 아래가 지나치게 짙어지지 않도록 했습니다.",
     file: "fonts/read-ground/ReadGround.zip",
     faces: [
       { name: "Regular", file: "fonts/read-ground/ReadGround-Regular.ttf", web: "fonts/read-ground/ReadGround-Regular.woff2" },
