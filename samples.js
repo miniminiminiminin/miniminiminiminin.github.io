@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "얇은얼음", "title": "찬 공기의 결", "src": "samples/ClearIce.webp"},
+  {"font": "얇은얼음", "title": "유리병에 새긴 작은 글씨", "src": "samples/ClearIce-proof.webp"},
   {"font": "돌림판", "title": "소리를 맞춰요", "src": "samples/DialTurn.webp"},
   {"font": "돌림판", "title": "왼쪽 끝부터 오른쪽 끝까지", "src": "samples/DialTurn-proof.webp"},
   {"font": "빗장코드", "title": "보관함을 열어요", "src": "samples/LatchCode.webp"},
