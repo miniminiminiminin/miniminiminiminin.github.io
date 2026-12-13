@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "풀끝펜", "title": "싹이 둘 더 났다", "src": "samples/GrassTip.webp"},
+  {"font": "풀끝펜", "title": "잎과 싹을 세는 날", "src": "samples/GrassTip-proof.webp"},
   {"font": "파열음", "title": "뻥 하고 톡!", "src": "samples/PopPanel.webp"},
   {"font": "파열음", "title": "팡·빵·빡", "src": "samples/PopPanel-proof.webp"},
   {"font": "중계석", "title": "동점까지 한 점", "src": "samples/LiveCall.webp"},
