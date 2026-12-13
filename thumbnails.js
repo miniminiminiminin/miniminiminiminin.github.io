@@ -161,12 +161,12 @@ const thumbnails = {
     "height": 297
   },
   "samples/ToeTap.webp": {
-    "file": "thumbs/a4b68150ae9015d7.webp",
+    "file": "thumbs/24588fd6a4f64cce.webp",
     "width": 640,
     "height": 930
   },
   "samples/ToeTap-proof.webp": {
-    "file": "thumbs/5071939a264aa231.webp",
+    "file": "thumbs/73413eaebf4f0eea.webp",
     "width": 640,
     "height": 335
   },
