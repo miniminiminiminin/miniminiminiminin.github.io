@@ -558,7 +558,7 @@ const fonts = [
     name: "정밀 고딕",
     type: "고딕",
     tags: ["Read Precision", "읽는 글자", "본문", "한글", "영문", "OFL", "기술 문서", "04"],
-    about: "가로획과 세로획의 기준 두께를 같게 하고 자소 위치를 4단위 격자에 맞췄습니다. 숫자 0에는 점을 넣어 영문 O와 구분했습니다.",
+    about: "네모에 가까운 ㅇ과 수평으로 맺는 ㅌ, 작은 네모로 마친 영문 i를 조합했습니다. 기술 문서의 수식에 필요한 ≤ ≥ ≠ √ ∞를 더했습니다.",
     file: "fonts/read-precision/ReadPrecision.zip",
     faces: [
       { name: "Regular", file: "fonts/read-precision/ReadPrecision-Regular.ttf", web: "fonts/read-precision/ReadPrecision-Regular.woff2" },
