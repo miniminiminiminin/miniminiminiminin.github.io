@@ -61,12 +61,12 @@ const thumbnails = {
     "height": 360
   },
   "samples/SoriSnap.webp": {
-    "file": "thumbs/096aa7b7f45a1789.webp",
+    "file": "thumbs/a55fdd3f88ab3315.webp",
     "width": 640,
     "height": 360
   },
   "samples/SoriSnap-proof.webp": {
-    "file": "thumbs/8537bdc80edc2761.webp",
+    "file": "thumbs/09c4e8532cebbe9c.webp",
     "width": 640,
     "height": 360
   },
