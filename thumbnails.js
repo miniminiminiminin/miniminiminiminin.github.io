@@ -51,12 +51,12 @@ const thumbnails = {
     "height": 351
   },
   "samples/NameBeside.webp": {
-    "file": "thumbs/a3d6d432a1643061.webp",
+    "file": "thumbs/316b80b6094c64b1.webp",
     "width": 640,
     "height": 360
   },
   "samples/NameBeside-proof.webp": {
-    "file": "thumbs/637ba43062d89fe1.webp",
+    "file": "thumbs/fa648ab7c3fca2f6.webp",
     "width": 640,
     "height": 360
   },
