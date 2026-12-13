@@ -281,7 +281,7 @@ const thumbnails = {
     "height": 446
   },
   "samples/ReadSemiSerif.webp": {
-    "file": "thumbs/6c8467065018c984.webp",
+    "file": "thumbs/0e3dfdbd04de57e8.webp",
     "width": 640,
     "height": 427
   },
