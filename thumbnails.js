@@ -431,7 +431,7 @@ const thumbnails = {
     "height": 427
   },
   "samples/Edition-bumper.webp": {
-    "file": "thumbs/32e17e1efa2a9359.webp",
+    "file": "thumbs/6fc9d5301768f3ec.webp",
     "width": 640,
     "height": 427
   },
