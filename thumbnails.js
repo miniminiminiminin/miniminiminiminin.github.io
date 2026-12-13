@@ -495,8 +495,13 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-planit.webp": {
+    "file": "thumbs/8f6617899ca8551f.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/planit.webp": {
-    "file": "thumbs/d6a56ea5b9ea9542.webp",
+    "file": "thumbs/b019049500ab9fea.webp",
     "width": 640,
     "height": 370
   },
