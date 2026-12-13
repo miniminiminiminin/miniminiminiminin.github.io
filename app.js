@@ -298,7 +298,30 @@ function fontCard(font) {
     font.name + " 다운로드 " + font.file.split(".").pop().toUpperCase(),
   );
   foot.append(download);
-  article.append(head, body, foot);
+  article.append(head);
+  if (portfolio.length && layout !== "lines") {
+    const cover = portfolio[0];
+    const open = action("", () => show(portfolio, 0), "specimen-cover");
+    open.setAttribute("aria-label", font.name + " · " + cover.title + " 크게 보기");
+    const image = new Image();
+    image.alt = cover.title;
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.onload = () => {
+      if (image.naturalWidth / image.naturalHeight < 1.32) {
+        open.classList.add("portrait");
+        open.style.setProperty("--artwork", 'url("' + encodeURI(image.src) + '")');
+      }
+    };
+    image.onerror = () => {
+      if (image.getAttribute("src") === cover.src) open.remove();
+      else image.src = cover.src;
+    };
+    image.src = wall.thumbnail(cover);
+    open.append(image);
+    article.append(open);
+  }
+  article.append(body, foot);
   return article;
 }
 function details(font) {

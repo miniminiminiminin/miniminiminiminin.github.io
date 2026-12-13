@@ -769,7 +769,7 @@ const fonts = [
     name: "중립 고딕",
     type: "고딕",
     tags: ["Read Neutral", "읽는 글자", "본문", "한글", "영문", "OFL", "앱·웹 본문", "01"],
-    about: "앱과 웹의 본문에 쓰도록 모음의 세로획을 곧게 세웠습니다. 한글 한 칸을 947단위로 맞추고 ㅇ의 양옆을 살짝 두껍게 그렸습니다.",
+    about: "앱과 웹의 안내 문장에 쓰는 고딕입니다. ㄱ의 굽음과 ㅏ 앞 여백을 조정하고 소문자 a를 두 층으로 그려 한영이 섞인 정류장 이름도 또렷이 읽히도록 했습니다.",
     file: "fonts/read-neutral/ReadNeutral.zip",
     faces: [
       { name: "Regular", file: "fonts/read-neutral/ReadNeutral-Regular.ttf", web: "fonts/read-neutral/ReadNeutral-Regular.woff2" },
