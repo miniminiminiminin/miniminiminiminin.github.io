@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "작별붓", "title": "다시 만날 봄", "src": "samples/LastStroke.webp"},
+  {"font": "작별붓", "title": "봄·빛·곁", "src": "samples/LastStroke-proof.webp"},
   {"font": "눈밭연필", "title": "발이 쏙 빠졌어!", "src": "samples/PowderPencil.webp"},
   {"font": "눈밭연필", "title": "쏙, 쪽, 꼭", "src": "samples/PowderPencil-proof.webp"},
   {"font": "맞이편지", "title": "문 옆에 두세요", "src": "samples/DoorNote.webp"},
