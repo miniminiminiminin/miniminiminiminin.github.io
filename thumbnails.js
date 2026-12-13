@@ -101,12 +101,12 @@ const thumbnails = {
     "height": 430
   },
   "samples/PowderPencil.webp": {
-    "file": "thumbs/fa4f8434796f981a.webp",
+    "file": "thumbs/d014127e4a0ce0fb.webp",
     "width": 640,
     "height": 385
   },
   "samples/PowderPencil-proof.webp": {
-    "file": "thumbs/20d33a6fb63d4512.webp",
+    "file": "thumbs/04ba29c668a26e60.webp",
     "width": 640,
     "height": 370
   },
