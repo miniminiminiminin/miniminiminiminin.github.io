@@ -450,8 +450,13 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-neo-mono.webp": {
+    "file": "thumbs/accdfbaf6dcea717.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/neo-mono.webp": {
-    "file": "thumbs/8bafdd0969d4fd01.webp",
+    "file": "thumbs/712f9271a02c399a.webp",
     "width": 640,
     "height": 435
   },

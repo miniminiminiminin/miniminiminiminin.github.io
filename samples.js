@@ -89,6 +89,7 @@ const samples = [
   {font:"개방형 고딕",title:"열람실로 가는 길",src:"samples/ReadOpen.webp"},
   {"font": "막간 활자", "title": "마지막 상영", "src": "samples/Interlude.webp"},
   {font:"정밀 고딕",title:"정밀한 차이",src:"samples/ReadPrecision.webp"},
+  {"font": "네오모노", "title": "새싹을 띄우는 첫 코드", "src": "samples/Edition-neo-mono.webp"},
   {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},
   {font:"소프트 고딕",title:"보송보송",src:"samples/ReadSoft.webp"},
   {"font": "미디엄스케일", "title": "한 해의 기록 · 도서관 연간 보고서", "src": "samples/medium-scale.webp"},
