@@ -250,6 +250,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-park-deck.webp": {
+    "file": "thumbs/0b5d09e0e5c0dd5d.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/park-deck.webp": {
     "file": "thumbs/c071d5b0552fc486.webp",
     "width": 640,
