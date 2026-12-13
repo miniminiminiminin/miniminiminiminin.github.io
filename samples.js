@@ -93,6 +93,7 @@ const samples = [
   {"font": "네오모노", "title": "새싹을 띄우는 첫 코드", "src": "samples/Edition-neo-mono.webp"},
   {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},
   {font:"소프트 고딕",title:"보송보송",src:"samples/ReadSoft.webp"},
+  {"font": "미디엄스케일", "title": "토요일의 그림책 낭독회", "src": "samples/Edition-medium-scale.webp"},
   {"font": "미디엄스케일", "title": "한 해의 기록 · 도서관 연간 보고서", "src": "samples/medium-scale.webp"},
   {font:"휴머니스트 고딕",title:"나무 그늘을 따라",src:"samples/ReadHumanist.webp"},
   {"font": "플래닛", "title": "호수공원 도착 안내", "src": "samples/planit.webp"},

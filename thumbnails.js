@@ -470,8 +470,13 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-medium-scale.webp": {
+    "file": "thumbs/51dc8b54660abbc8.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/medium-scale.webp": {
-    "file": "thumbs/39ea88f985a1f97f.webp",
+    "file": "thumbs/5823367922c6891d.webp",
     "width": 640,
     "height": 680
   },
