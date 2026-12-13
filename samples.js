@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "첫물레", "title": "흙을 빚는 아침", "src": "samples/SoftTurn.webp"},
+  {"font": "첫물레", "title": "공방의 낙관", "src": "samples/SoftTurn-proof.webp"},
   {"font": "실매듭", "title": "두 땀 건너", "src": "samples/ThreadEnd.webp"},
   {"font": "실매듭", "title": "앞면과 뒷면", "src": "samples/ThreadEnd-proof.webp"},
   {"font": "양면활자", "title": "처음 들은 말", "src": "samples/FacingVoices.webp"},
