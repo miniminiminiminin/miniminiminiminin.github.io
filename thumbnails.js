@@ -111,12 +111,12 @@ const thumbnails = {
     "height": 370
   },
   "samples/DoorNote.webp": {
-    "file": "thumbs/411e24968ef5e6d3.webp",
+    "file": "thumbs/acd6a88e8d30a3eb.webp",
     "width": 640,
     "height": 726
   },
   "samples/DoorNote-proof.webp": {
-    "file": "thumbs/293c6f02c62621f7.webp",
+    "file": "thumbs/bd9c51b57cfd2a20.webp",
     "width": 640,
     "height": 297
   },
