@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "둥근숨", "title": "바람 따라 가요", "src": "samples/BreathMark.webp"},
+  {"font": "둥근숨", "title": "꽃잎과 연장선", "src": "samples/BreathMark-proof.webp"},
   {"font": "등잔심", "title": "밤 열한 시의 책", "src": "samples/Wicklight.webp"},
   {"font": "등잔심", "title": "심야 낭독회", "src": "samples/Wicklight-proof.webp"},
   {"font": "모래톱", "title": "물이 빠진 자리", "src": "samples/MoraetopInlet.webp"},
