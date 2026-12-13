@@ -147,7 +147,7 @@ const fonts = [
     name: "자연 비례체",
     type: "고딕",
     tags: ["Read Rhythm", "읽는 글자", "본문", "한글", "영문", "OFL", "개인 블로그", "15"],
-    about: "‘기’처럼 세로 모음 하나가 선 글자는 좁게, ‘괜’처럼 자소가 많은 글자는 넓게 짰습니다. 쌍자음과 겹받침도 자폭에 반영했습니다.",
+    about: "ㅣ 하나로 끝나는 글자와 그 아래 받침이 놓이는 글자의 폭을 달리했습니다. ㅘ·ㅙ·ㅚ도 각각 다른 너비로 그려 짧은 문장에 말의 리듬을 담았습니다.",
     file: "fonts/read-rhythm/ReadRhythm.zip",
     faces: [
       { name: "Regular", file: "fonts/read-rhythm/ReadRhythm-Regular.ttf", web: "fonts/read-rhythm/ReadRhythm-Regular.woff2" },

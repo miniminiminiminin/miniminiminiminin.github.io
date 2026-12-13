@@ -111,9 +111,9 @@ const thumbnails = {
     "height": 471
   },
   "samples/ReadRhythm.webp": {
-    "file": "thumbs/a28e157d55ea84fc.webp",
+    "file": "thumbs/1ad9a4bbe6786256.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/Trailmark.webp": {
     "file": "thumbs/17ba015f92032dfc.webp",
