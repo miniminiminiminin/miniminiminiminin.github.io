@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "돌림판", "title": "소리를 맞춰요", "src": "samples/DialTurn.webp"},
+  {"font": "돌림판", "title": "왼쪽 끝부터 오른쪽 끝까지", "src": "samples/DialTurn-proof.webp"},
   {"font": "빗장코드", "title": "보관함을 열어요", "src": "samples/LatchCode.webp"},
   {"font": "빗장코드", "title": "코드 두 줄 대조표", "src": "samples/LatchCode-proof.webp"},
   {"font": "말차례", "title": "— 오늘도 걸어갈까?", "src": "samples/TalkTurn.webp"},
