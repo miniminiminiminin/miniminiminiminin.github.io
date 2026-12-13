@@ -295,6 +295,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-bluehour.webp": {
+    "file": "thumbs/23a1e3dd79fc29c7.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/BlueHour.webp": {
     "file": "thumbs/01c863ca3841c2f9.webp",
     "width": 640,

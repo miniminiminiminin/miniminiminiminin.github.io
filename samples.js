@@ -58,6 +58,7 @@ const samples = [
   {"font": "주차층", "title": "여기는 지하 8층", "src": "samples/Edition-park-deck.webp"},
   {"font": "주차층", "title": "주차 위치 안내", "src": "samples/park-deck.webp"},
   {font:"여백 본문체",title:"고요가 번진다",src:"samples/ReadAir.webp"},
+  {"font": "새벽관", "title": "목요일 음악회", "src": "samples/Edition-bluehour.webp"},
   {"font": "새벽관", "title": "푸른 밤의 재즈", "src": "samples/BlueHour.webp"},
   {"font": "랩타임", "title": "수영 결승 기록", "src": "samples/lap-time.webp"},
   {font:"고밀도 본문체",title:"낱말을 찾다",src:"samples/ReadCompact.webp"},
