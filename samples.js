@@ -47,6 +47,7 @@ const samples = [
   {"font": "치수선", "title": "판재 치수와 구멍 간격", "src": "samples/dim-note.webp"},
   {font:"고중심 고딕",title:"구름은 어디서 올까?",src:"samples/ReadLift.webp"},
   {font:"저중심 고딕",title:"광장으로 가는 길",src:"samples/ReadGround.webp"},
+  {"font": "제비 수놓기", "title": "내 짝은 어디에", "src": "samples/Edition-keepsake.webp"},
   {"font": "제비 수놓기", "title": "봄을 수놓다", "src": "samples/Keepsake.webp"},
   {"font": "주차층", "title": "주차 위치 안내", "src": "samples/park-deck.webp"},
   {font:"여백 본문체",title:"고요가 번진다",src:"samples/ReadAir.webp"},

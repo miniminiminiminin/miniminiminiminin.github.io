@@ -240,6 +240,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-keepsake.webp": {
+    "file": "thumbs/96bff4a0b616d89c.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/Keepsake.webp": {
     "file": "thumbs/9946ef6535c7080c.webp",
     "width": 640,
