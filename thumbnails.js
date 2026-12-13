@@ -155,6 +155,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-homeward.webp": {
+    "file": "thumbs/b04133b10c4f1406.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/Homeward.webp": {
     "file": "thumbs/c9d5d27688af69c1.webp",
     "width": 640,
