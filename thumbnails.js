@@ -51,12 +51,12 @@ const thumbnails = {
     "height": 386
   },
   "samples/SheetEcho.webp": {
-    "file": "thumbs/d2c35785a163c7ab.webp",
+    "file": "thumbs/373b1afdd000ea74.webp",
     "width": 640,
     "height": 414
   },
   "samples/SheetEcho-proof.webp": {
-    "file": "thumbs/1012a995ba2857a7.webp",
+    "file": "thumbs/725cc6bbf047ed89.webp",
     "width": 640,
     "height": 358
   },
