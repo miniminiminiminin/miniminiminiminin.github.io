@@ -515,6 +515,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-seat-mark.webp": {
+    "file": "thumbs/bdd93591716e6dd5.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/seat-mark.webp": {
     "file": "thumbs/5c64a38902e44ae3.webp",
     "width": 640,
