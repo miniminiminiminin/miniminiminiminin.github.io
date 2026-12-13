@@ -28,7 +28,7 @@ const fonts = [
     faces: [
       { name: "Regular", file: "fonts/read-press/ReadPress-Regular.ttf", web: "fonts/read-press/ReadPress-Regular.woff2" },
     ],
-    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-press/ReadPress.zip" }],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-press/ReadPress.zip" }, { name: "두 본문체의 A4 교정지 PDF", file: "samples/Reading-A4.pdf" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-press/OFL.txt" },
   },
   {
@@ -318,7 +318,7 @@ const fonts = [
     faces: [
       { name: "Regular", file: "fonts/read-compact/ReadCompact-Regular.ttf", web: "fonts/read-compact/ReadCompact-Regular.woff2" },
     ],
-    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-compact/ReadCompact.zip" }],
+    extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-compact/ReadCompact.zip" }, { name: "두 본문체의 A4 교정지 PDF", file: "samples/Reading-A4.pdf" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-compact/OFL.txt" },
   },
   {"id": "bumper", "name": "풍년 목판", "type": "제목용", "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
