@@ -465,6 +465,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-crate-cut.webp": {
+    "file": "thumbs/0896f557ffad81d0.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/crate-cut.webp": {
     "file": "thumbs/a8197cf1a00c824b.webp",
     "width": 640,
