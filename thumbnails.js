@@ -261,12 +261,12 @@ const thumbnails = {
     "height": 327
   },
   "samples/MarginVoice.webp": {
-    "file": "thumbs/ba1e926a6e7e6e70.webp",
+    "file": "thumbs/580a9be9bc524369.webp",
     "width": 640,
     "height": 464
   },
   "samples/MarginVoice-proof.webp": {
-    "file": "thumbs/ab4f494148c14cb4.webp",
+    "file": "thumbs/8f0ef2b666384a80.webp",
     "width": 640,
     "height": 377
   },
