@@ -201,9 +201,9 @@ const thumbnails = {
     "height": 680
   },
   "samples/ReadHumanist.webp": {
-    "file": "thumbs/77f62b1ce2503473.webp",
+    "file": "thumbs/79e467badc530537.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/planit.webp": {
     "file": "thumbs/d6a56ea5b9ea9542.webp",

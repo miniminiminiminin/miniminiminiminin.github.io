@@ -650,7 +650,7 @@ const fonts = [
     name: "휴머니스트 고딕",
     type: "고딕",
     tags: ["Read Humanist", "읽는 글자", "본문", "한글", "영문", "OFL", "장문 콘텐츠", "02"],
-    about: "세로획보다 가로획을 가늘게 긋고 ㅅ과 ㅈ의 왼쪽 끝을 좁혔습니다. 겹모음과 쌍자음이 든 글자에는 자리를 조금 더 내줬습니다.",
+    about: "걸음을 옮기듯 가볍게 뻗는 ㅅ과 기울어진 영문 e가 글줄에 리듬을 줍니다. 겹받침 사이는 더 벌렸습니다.",
     file: "fonts/read-humanist/ReadHumanist.zip",
     faces: [
       { name: "Regular", file: "fonts/read-humanist/ReadHumanist-Regular.ttf", web: "fonts/read-humanist/ReadHumanist-Regular.woff2" },

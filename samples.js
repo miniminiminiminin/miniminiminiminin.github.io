@@ -39,7 +39,7 @@ const samples = [
   {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},
   {font:"소프트 고딕",title:"빨래가 다 됐어요",src:"samples/ReadSoft.webp"},
   {"font": "미디엄스케일", "title": "한 해의 기록 · 도서관 연간 보고서", "src": "samples/medium-scale.webp"},
-  {font:"휴머니스트 고딕",title:"걷는 사람의 속도",src:"samples/ReadHumanist.webp"},
+  {font:"휴머니스트 고딕",title:"나무 그늘을 따라",src:"samples/ReadHumanist.webp"},
   {"font": "플래닛", "title": "호수공원 도착 안내", "src": "samples/planit.webp"},
   {"font": "율도", "title": "밤새 내린 눈, 첫차보다 빨랐던 빗자루", "src": "samples/yul-do.webp"},
   {"font": "리플렉스", "title": "가볍게, 신호에 맞춰 지금 시작", "src": "samples/reflex.webp"},
