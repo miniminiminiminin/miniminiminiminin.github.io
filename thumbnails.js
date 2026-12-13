@@ -416,7 +416,7 @@ const thumbnails = {
     "height": 800
   },
   "samples/Edition-lap-time.webp": {
-    "file": "thumbs/648397ed0879ad70.webp",
+    "file": "thumbs/6bb43fab51101634.webp",
     "width": 640,
     "height": 427
   },
