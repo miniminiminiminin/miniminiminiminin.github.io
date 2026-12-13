@@ -326,7 +326,7 @@ const thumbnails = {
     "height": 800
   },
   "samples/Edition-lot-price.webp": {
-    "file": "thumbs/5958897ee0b4d4e5.webp",
+    "file": "thumbs/60932d3eae6ac88c.webp",
     "width": 640,
     "height": 427
   },
