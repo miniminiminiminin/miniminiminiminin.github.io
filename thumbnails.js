@@ -211,7 +211,7 @@ const thumbnails = {
     "height": 360
   },
   "samples/ReadGrid.webp": {
-    "file": "thumbs/da7747953672e96e.webp",
+    "file": "thumbs/43e5551e9fbba026.webp",
     "width": 640,
     "height": 427
   },
