@@ -28,7 +28,7 @@ const fonts = [
     name: "아동 독서체",
     type: "고딕",
     tags: ["Read Primer", "읽는 글자", "본문", "한글", "영문", "OFL", "어린이 교재", "19"],
-    about: "초성·중성·받침 사이에 여유를 두고 쌍자음의 두 낱자를 떨어뜨렸습니다. ㅇ과 ㅎ은 키를 늘리고 획 끝을 둥글게 그렸습니다.",
+    about: "쌍자음 사이를 벌리고 받침 위에 여백을 두었습니다. 낱자와 숫자를 동그라미 안에 넣은 학습용 기호 23자를 담았습니다.",
     file: "fonts/read-primer/ReadPrimer.zip",
     faces: [
       { name: "Regular", file: "fonts/read-primer/ReadPrimer-Regular.ttf", web: "fonts/read-primer/ReadPrimer-Regular.woff2" },
