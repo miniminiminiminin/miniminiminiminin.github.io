@@ -131,12 +131,12 @@ const thumbnails = {
     "height": 304
   },
   "samples/PopPanel.webp": {
-    "file": "thumbs/4b9453e189fa0570.webp",
+    "file": "thumbs/66b6c49c7d7ab141.webp",
     "width": 640,
     "height": 424
   },
   "samples/PopPanel-proof.webp": {
-    "file": "thumbs/437c9b6403645106.webp",
+    "file": "thumbs/5a8332dfe8d16b69.webp",
     "width": 640,
     "height": 365
   },
