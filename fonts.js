@@ -22,7 +22,7 @@ const fonts = [
     name: "신문 본문체",
     type: "명조",
     tags: ["Read Press", "읽는 글자", "본문", "한글", "영문", "OFL", "뉴스·시사", "20"],
-    about: "좁은 신문 단에 맞춘 부리 글꼴입니다. 받침 ㄹ의 두 칸을 고르게 나누고 숫자와 쉼표, 퍼센트 기호 양옆에는 여유를 더했습니다.",
+    about: "두 단으로 나눈 기사와 짧은 지역 소식에 맞춘 글꼴입니다. 가로획을 도톰하게 하고 부리를 짧게 다듬었습니다. ㅣ가 든 글자의 오른쪽 여백을 줄이고, 인용부호와 수치 앞뒤에는 여유를 두었습니다.",
     file: "fonts/read-press/ReadPress.zip",
     faces: [
       { name: "Regular", file: "fonts/read-press/ReadPress-Regular.ttf", web: "fonts/read-press/ReadPress-Regular.woff2" },
