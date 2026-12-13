@@ -605,7 +605,7 @@ const fonts = [
     name: "소프트 고딕",
     type: "고딕",
     tags: ["Read Soft", "읽는 글자", "본문", "한글", "영문", "OFL", "일상 서비스", "03"],
-    about: "ㅁ의 바깥 모서리와 속 모서리에 서로 다른 둥글기를 줬습니다. 알림 한 줄과 짧은 대화에 쓸 수 있도록 획 끝도 둥글게 마쳤습니다.",
+    about: "둥근 ㅁ 안팎과 살짝 휘어진 ㅅ에서 부드러운 촉감이 느껴집니다. 수건을 꺼낼 때 읽는 한 줄 알림처럼 가벼운 문장에 어울립니다.",
     file: "fonts/read-soft/ReadSoft.zip",
     faces: [
       { name: "Regular", file: "fonts/read-soft/ReadSoft-Regular.ttf", web: "fonts/read-soft/ReadSoft-Regular.woff2" },
