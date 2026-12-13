@@ -346,7 +346,7 @@ const fonts = [
     name: "반명조 고딕",
     type: "고딕",
     tags: ["Read Semi Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "전문 출판", "10"],
-    about: "고딕의 단단한 몸통에 짧은 부리를 붙였습니다. ㅇ은 위아래를 조금 펴고 ㄱ과 ㅋ은 끝으로 갈수록 가늘게 그렸습니다.",
+    about: "ㄱ과 ㅋ은 굽는 지점에서 끝으로 갈수록 가늘어집니다. 영문 n과 h에는 작은 받침선을 두어 도록의 한글 제목과 영문 표기가 이어지도록 했습니다.",
     file: "fonts/read-semi-serif/ReadSemiSerif.zip",
     faces: [
       { name: "Regular", file: "fonts/read-semi-serif/ReadSemiSerif-Regular.ttf", web: "fonts/read-semi-serif/ReadSemiSerif-Regular.woff2" },

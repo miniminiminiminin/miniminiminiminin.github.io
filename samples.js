@@ -28,7 +28,7 @@ const samples = [
   {font:"고밀도 본문체",title:"말의 쓰임",src:"samples/ReadCompact.webp"},
   {"font": "풍년 목판", "title": "제주 햇감귤", "src": "samples/Bumper.webp"},
   {"font": "따라선", "title": "한글과 수 쓰기 연습", "src": "samples/trace-line.webp"},
-  {font:"반명조 고딕",title:"사물의 분류",src:"samples/ReadSemiSerif.webp"},
+  {font:"반명조 고딕",title:"나선의 기록",src:"samples/ReadSemiSerif.webp"},
   {"font": "밤배 도트", "title": "섬으로 가는 밤배", "src": "samples/Harbor.webp"},
   {"font": "상자판", "title": "부품 상자 적재 표기", "src": "samples/crate-cut.webp"},
   {font:"저대비 명조",title:"밤의 독서실",src:"samples/ReadEvenSerif.webp"},
