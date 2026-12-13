@@ -53,7 +53,7 @@ const fonts = [
     name: "잉크 절약체",
     type: "고딕",
     tags: ["Read Light", "읽는 글자", "본문", "한글", "영문", "OFL", "대량 인쇄", "17"],
-    about: "세로획을 45단위, 가로획을 42단위로 가늘게 잡았습니다. 획이 겹치는 ㅅ과 ㅈ도 더 가볍게 그려 종이에 찍히는 면적을 줄였습니다.",
+    about: "얇은 획으로 인쇄물의 여백을 살렸습니다. ㄹ 가운데 획과 ㅊ의 짧은 꼭지는 주변보다 도톰하게 그렸습니다.",
     file: "fonts/read-light/ReadLight.zip",
     faces: [
       { name: "Regular", file: "fonts/read-light/ReadLight-Regular.ttf", web: "fonts/read-light/ReadLight-Regular.woff2" },
