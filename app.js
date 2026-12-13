@@ -109,7 +109,15 @@ let section,
 const initialSize = innerWidth < 350 ? 25 : innerWidth <= 760 ? 28 : innerWidth < 980 || innerWidth >= 1200 ? 30 : 38;
 size.value = initialSize;
 const phrases = [
-  copy.defaultValue,
+  "",
+  "오늘도 기분 좋은 하루!",
+  "봄비 3.8 mm, 오후에 갬",
+  "우리, 여기서 한 장 찍자!",
+  "책갈피 사이에 차표가 있었다.",
+  "출발 08:10 / B열 12번",
+  "살금살금, 첨벙!",
+  "Aa Bb  0123456789",
+  "흙을 밟고 맑은 물을 건너",
   "마음에 쏙 드는 글씨",
   "작은 꽃이 피었습니다.",
   "숲길을 걷는 고양이",
@@ -117,11 +125,83 @@ const phrases = [
   "흙과 빛, 그리고 바람",
   "오늘의 나에게 보내는 편지",
 ];
+const specimenCopy = {
+  "read-neutral": "오늘 배송은 여기까지예요.",
+  "read-humanist": "숲에서 길을 물었다.",
+  "read-soft": "앗, 양말 한 짝이 없다!",
+  "read-precision": "입력 전압 12.0 V",
+  "read-open": "2층으로 올라오세요",
+  "read-micro": "산책 08:42",
+  "read-novel": "아무도 섬을 떠나지 않았다.",
+  "read-essay": "나를 닮은 의자에 앉아",
+  "read-even-serif": "젖은 돌은 빛을 오래 품는다.",
+  "read-semi-serif": "기록을 읽는 세 가지 방법",
+  "read-compact": "제9조 적용 범위",
+  "read-air": "가만히, 숨을 들이쉽니다.",
+  "read-ground": "북문에서 만나요",
+  "read-lift": "왜 낮에도 달이 보일까?",
+  "read-rhythm": "그릇 둘, 숟가락 셋",
+  "read-grid": "반납일 03.08 금요일",
+  "read-light": "첫 장은 비워 두세요.",
+  "read-clarity": "B동 108호",
+  "read-primer": "꼭꼭 숨어라, 꼬리 보인다!",
+  "read-press": "마을 극장, 8년 만에 불 켜",
+  "cue-caption": "[빗소리] 잠깐, 들려?",
+  "homeward": "나 이제 골목 어귀야.",
+  "lot-price": "세 봉지에 오천 원!",
+  "trailmark": "능선까지 1.8 km",
+  "dim-note": "조립 전 간격 3 mm",
+  "keepsake": "네 소매에 봄을 달았다",
+  "park-deck": "지하 2층 C구역",
+  "bluehour": "마지막 곡은 당신에게",
+  "lap-time": "결승선 00:48.36",
+  "bumper": "햇감자 한 소쿠리",
+  "trace-line": "또박또박 가나다",
+  "harbor": "배가 들어온다",
+  "crate-cut": "위로 두세요",
+  "velodrome": "한 바퀴만 더!",
+  "stack-index": "반납은 이쪽입니다",
+  "calyx": "지기 전날의 모란",
+  "mass-dot": "순중량 0.825 kg",
+  "puddle": "물웅덩이야, 비켜!",
+  "seat-mark": "나열 7번",
+  "interlude": "곧 2막이 시작됩니다",
+  "neo-mono": "print(\"안녕\")",
+  "medium-scale": "괄호 안의 작은 역사",
+  "planit": "이번 역은 솔바람",
+  "yul-do": "밤을 건너온 편지",
+  "reflex": "소리보다 한발 먼저",
+  "equilibrium": "점과 선 사이",
+  "sigma": "이번 달 잔액 38,500원",
+  "softframe": "포근한 오후 세 시",
+  "aether": "고도 380 km",
+  "dotless": "오늘도 만 보 달성",
+  "steelcore": "들보를 올리는 날",
+  "centric": "잔을 고르는 기준",
+  "nouvelle": "낯선 취향의 수집가",
+  "hexa-lattice": "벌집 속의 우주",
+  "padonal": "여름을 가르는 파도",
+  "yeoul-letter-flow": "추신, 바다는 아직 파래.",
+  "cheolgak02": "첫차는 새벽 다섯 시",
+  "yeoun": "향이 머문 방",
+  "pyeonsim": "기울어진 오후",
+  "onmaru-beonjim": "장독대에 봄비",
+  "onmaru-galpil": "바람을 가르다",
+  "danrak": "서두르지 않는 여행",
+  "byeolbit16": "별을 주웠다!",
+  "onmaru": "문득 고향 냄새가 났다.",
+  "banggeut": "너 오면 딸기 먹자!"
+};
+function sampleText(font) {
+  if (copy.value.trim()) return copy.value;
+  if (layout === "lines") return phrases[1];
+  return specimenCopy[font.id] || photos.get(font.id)?.[0]?.title || phrases[1];
+}
 let phrase = 0;
 function updateCopy() {
   document
     .querySelectorAll(".sentence")
-    .forEach((p) => (p.textContent = copy.value.trim() ? copy.value : copy.defaultValue));
+    .forEach((p) => (p.textContent = sampleText(byId.get(p.dataset.id))));
 }
 function updateSize() {
   results.style.setProperty("--size", size.value + "px");
@@ -175,7 +255,7 @@ function getFace(font) {
   // CSS unicode ranges load only the glyph groups needed for this sentence.
   if (face.previewFamily) {
     const key = face.previewFamily;
-    const text = (copy.value.trim() || copy.defaultValue).normalize("NFC");
+    const text = sampleText(font).normalize("NFC");
     return { key, ready: document.fonts.load('48px "' + key + '"', text) };
   }
   const key = "preview-" + font.id + "-" + index;

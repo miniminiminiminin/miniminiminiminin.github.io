@@ -211,8 +211,8 @@ function createGallery() {
     $("#prev").hidden = $("#next").hidden = items.length === 1;
     setPinState($("#pin"), item.src);
     $("#pin").onclick = () => save(item);
-    if (!viewer.open) {
-      trial.value = copy.value.trim() || copy.defaultValue;
+    if (!viewer.open || !typed) {
+      trial.value = sampleText(font);
       typed = false;
     }
     const id = ++version;

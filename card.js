@@ -15,7 +15,7 @@ async function makeCard(font) {
   if (version !== cardVersion) return;
   area.hidden = false;
   const pen = canvas.getContext("2d");
-  const text = copy.value.trim() || copy.defaultValue;
+  const text = sampleText(font);
   const palettes = [
     ["#fff2b5", "#24231f"],
     ["#deeee7", "#12443b"],
