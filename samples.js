@@ -98,6 +98,7 @@ const samples = [
   {"font": "한 바퀴", "title": "한 바퀴 더", "src": "samples/Velodrome.webp"},
   {"font": "서가색인", "title": "분류번호와 서명", "src": "samples/stack-index.webp"},
   {font:"현대 본문 명조",title:"연필의 말투",src:"samples/ReadEssay.webp"},
+  {"font": "꽃받침", "title": "꽃이 지는 순서", "src": "samples/Edition-calyx.webp"},
   {"font": "꽃받침", "title": "꽃이 지는 순서", "src": "samples/Calyx.webp"},
   {"font": "계량점", "title": "햇감자 한 봉지", "src": "samples/Edition-mass-dot.webp"},
   {"font": "계량점", "title": "계량대 순중량과 용기 중량", "src": "samples/mass-dot.webp"},

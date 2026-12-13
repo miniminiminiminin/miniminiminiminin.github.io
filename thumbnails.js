@@ -495,6 +495,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-calyx.webp": {
+    "file": "thumbs/1ffad44a6ba49557.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/Calyx.webp": {
     "file": "thumbs/1710e709b226b62b.webp",
     "width": 640,
