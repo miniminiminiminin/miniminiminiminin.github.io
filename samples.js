@@ -27,7 +27,7 @@ const samples = [
   {font:"여백 본문체",title:"숨이 머무는 곳",src:"samples/ReadAir.webp"},
   {"font": "새벽관", "title": "푸른 밤의 재즈", "src": "samples/BlueHour.webp"},
   {"font": "랩타임", "title": "수영 결승 기록", "src": "samples/lap-time.webp"},
-  {font:"고밀도 본문체",title:"말의 쓰임",src:"samples/ReadCompact.webp"},
+  {font:"고밀도 본문체",title:"낱말을 찾다",src:"samples/ReadCompact.webp"},
   {"font": "풍년 목판", "title": "제주 햇감귤", "src": "samples/Bumper.webp"},
   {"font": "따라선", "title": "한글과 수 쓰기 연습", "src": "samples/trace-line.webp"},
   {font:"반명조 고딕",title:"나선의 기록",src:"samples/ReadSemiSerif.webp"},
