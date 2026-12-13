@@ -175,6 +175,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-lot-price.webp": {
+    "file": "thumbs/5958897ee0b4d4e5.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/lot-price.webp": {
     "file": "thumbs/01a63d7a03743ee3.webp",
     "width": 640,
