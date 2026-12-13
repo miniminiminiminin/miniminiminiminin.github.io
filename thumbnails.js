@@ -151,12 +151,12 @@ const thumbnails = {
     "height": 365
   },
   "samples/LiveCall.webp": {
-    "file": "thumbs/d98f4f6d44e0e4f9.webp",
+    "file": "thumbs/69145b49c6f6c100.webp",
     "width": 640,
     "height": 360
   },
   "samples/LiveCall-proof.webp": {
-    "file": "thumbs/e1f025b970167c79.webp",
+    "file": "thumbs/0c093aabb9301806.webp",
     "width": 640,
     "height": 297
   },
