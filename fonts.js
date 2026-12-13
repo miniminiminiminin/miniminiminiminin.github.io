@@ -393,7 +393,7 @@ const fonts = [
     name: "저대비 명조",
     type: "명조",
     tags: ["Read Even Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "디지털 본문", "09"],
-    about: "명조의 부리를 살리고 가로획과 세로획의 굵기 차이를 줄였습니다. ㄹ과 ㅋ에서는 가로획에 두께를 조금 더 보탰습니다.",
+    about: "가는 가로획에도 힘이 남는 화면용 명조입니다. ㄹ의 세 가로획 간격을 맞추고 ㅌ의 중간 획은 짧은 부리로 맺었습니다.",
     file: "fonts/read-even-serif/ReadEvenSerif.zip",
     faces: [
       { name: "Regular", file: "fonts/read-even-serif/ReadEvenSerif-Regular.ttf", web: "fonts/read-even-serif/ReadEvenSerif-Regular.woff2" },
