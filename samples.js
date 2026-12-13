@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "빗장코드", "title": "보관함을 열어요", "src": "samples/LatchCode.webp"},
+  {"font": "빗장코드", "title": "코드 두 줄 대조표", "src": "samples/LatchCode-proof.webp"},
   {"font": "말차례", "title": "— 오늘도 걸어갈까?", "src": "samples/TalkTurn.webp"},
   {"font": "말차례", "title": "— 오늘도 걸어갈까?", "src": "samples/TalkTurn-proof.webp"},
   {"font": "갈림별", "title": "북쪽 하늘", "src": "samples/StarSplit.webp"},
