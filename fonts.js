@@ -253,7 +253,7 @@ const fonts = [
     name: "여백 본문체",
     type: "고딕",
     tags: ["Read Air", "읽는 글자", "본문", "한글", "영문", "OFL", "명상·인문학", "12"],
-    about: "얇은 획을 넓은 글자 칸에 얹었습니다. ㅇ의 기둥은 한 번 더 가늘게 깎고 받침 위의 여백을 넓혔습니다.",
+    about: "한글의 넓은 여백을 지키며 ㅇ의 양쪽을 받쳐 주고 겹받침이 모인 부분의 먹을 덜었습니다. 영문 e의 열린 부분도 넓어졌습니다.",
     file: "fonts/read-air/ReadAir.zip",
     faces: [
       { name: "Regular", file: "fonts/read-air/ReadAir-Regular.ttf", web: "fonts/read-air/ReadAir-Regular.woff2" },

@@ -126,9 +126,9 @@ const thumbnails = {
     "height": 396
   },
   "samples/ReadAir.webp": {
-    "file": "thumbs/6bcbb0e560223521.webp",
+    "file": "thumbs/a126cea3131f9aee.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/BlueHour.webp": {
     "file": "thumbs/01c863ca3841c2f9.webp",
