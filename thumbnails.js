@@ -130,6 +130,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-cue-caption.webp": {
+    "file": "thumbs/51db59d215b0e669.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/cue-caption.webp": {
     "file": "thumbs/3e443db54f8bbd03.webp",
     "width": 640,
