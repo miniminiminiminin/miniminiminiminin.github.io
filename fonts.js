@@ -311,7 +311,7 @@ const fonts = [
     name: "고밀도 본문체",
     type: "고딕",
     tags: ["Read Compact", "읽는 글자", "본문", "한글", "영문", "OFL", "사전·법전", "11"],
-    about: "사전과 법전의 좁은 단을 위해 한글 자폭은 805단위로 유지하고, ㅔ와 ㅐ가 겹모음에 쓰일 때 확보하는 공간을 넓혔습니다. ㄹ 안쪽 두 통로의 높이도 맞췄습니다.",
+    about: "좁은 단에 싣는 사전 풀이와 조문을 위한 글꼴입니다. 한글 한 칸을 0.905em으로 넓히고 단어 사이를 띄웠습니다. ①부터 ⑳까지 원문자를 담았습니다.",
     file: "fonts/read-compact/ReadCompact.zip",
     faces: [
       { name: "Regular", file: "fonts/read-compact/ReadCompact-Regular.ttf", web: "fonts/read-compact/ReadCompact-Regular.woff2" },
