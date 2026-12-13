@@ -231,12 +231,12 @@ const thumbnails = {
     "height": 358
   },
   "samples/SoftTurn.webp": {
-    "file": "thumbs/c69e7023d3e2bb28.webp",
+    "file": "thumbs/37d03425b5736ea6.webp",
     "width": 640,
     "height": 432
   },
   "samples/SoftTurn-proof.webp": {
-    "file": "thumbs/40ed36894221868c.webp",
+    "file": "thumbs/782e54dd15efaba2.webp",
     "width": 640,
     "height": 386
   },
