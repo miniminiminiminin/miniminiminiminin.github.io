@@ -413,7 +413,63 @@ function fontCard(font) {
   article.append(body, foot);
   return article;
 }
+// A paragraph at reading size comes first for the text families.
+function readingProof(font) {
+  $("#reading-proof")?.remove();
+  const art = $("#art");
+  art.classList.remove("folded");
+  if (!font.id.startsWith("read-")) return;
+  const dictionary = "갈피 [명사] 겹쳐 놓은 종이나 책장 사이. 책갈피에 붉은 단풍잎을 끼워 두었다.\n\n갈피를 잡다　일의 흐름이나 사정을 알아차리다. 처음에는 막막했지만 기록을 날짜별로 늘어놓으니 조금씩 갈피가 잡혔다.";
+  const article = "동네 극장이 8년 만에 문을 열었다. 첫 상영은 오전 10시였지만, 매표소 앞에는 이른 아침부터 줄이 늘어섰다.\n\n골목 건너편에서 빵집을 하는 주인은 “영화가 끝나면 다들 이쪽으로 오거든요. 오늘은 반죽을 두 번 더 했어요”라며 웃었다.";
+  const prose = "새벽에 비가 그쳤다. 마당에 나가 보니 밤새 떨어진 살구가 돌계단 아래에 수북했다. 그중에 가장 노란 것을 하나 집어 소매에 문질렀다.\n\n옆집 대문이 열렸다. 바구니를 든 아이가 고개를 내밀었다. “우리 집 나무에서도 이쪽으로 떨어졌을까요?”";
+  const notice = "도서관은 매주 월요일에 쉽니다. 빌린 책은 정문 옆 반납함에 넣어 주세요.\n\n108번 버스는 오전 8시 30분부터 15분 간격으로 출발합니다. 다음 정류장은 시청 앞입니다.";
+  const clause = "제12조(열람 신청) ① 신청인은 열람하려는 자료의 이름과 범위를 적어 낸다.\n② 담당자는 신청을 받은 날부터 7일 이내에 열람 가능 여부를 알린다. 다만, 원본이 훼손될 우려가 있으면 사본을 제공할 수 있다.";
+  const types = { 사전: dictionary, "조문 예시": clause, 기사: article, 산문: prose, 안내문: notice };
+  const defaults = { compact: "사전", press: "기사", grid: "조문 예시", neutral: "안내문", clarity: "안내문", open: "안내문", ground: "안내문", micro: "안내문" };
+  const panel = el("section"), bar = el("div", "reading-bar"), kind = el("select");
+  panel.id = "reading-proof";
+  panel.setAttribute("aria-label", "본문 크기로 읽어 보기");
+  for (const id of Object.keys(types)) kind.add(new Option(id, id));
+  kind.value = defaults[font.id.slice(5)] || "산문";
+  if (font.id !== "read-compact") types["조문 예시"] = clause.replace("①", "(1)").replace("②", "(2)");
+  kind.setAttribute("aria-label", "본문 종류");
+  const text = el("div", "reading-text", types[kind.value]);
+  text.setAttribute("role", "textbox");
+  text.setAttribute("aria-label", "본문을 직접 바꿔 보세요");
+  text.setAttribute("aria-multiline", "true");
+  text.contentEditable = "plaintext-only";
+  text.spellcheck = false;
+  text.hidden = true;
+  kind.onchange = () => { text.textContent = types[kind.value]; };
+  bar.append(kind);
+  const sizes = [12, 14, 16, 18].map(n => {
+    const btn = action(n + "px", () => {
+      text.style.fontSize = n + "px";
+      sizes.forEach(el => toggle(el, el === btn));
+    });
+    bar.append(btn);
+    return btn;
+  });
+  sizes[2].click();
+  const msg = el("small", "", "글꼴을 불러오고 있어요.");
+  art.classList.add("folded");
+  const reveal = action("문장 카드 펼치기", () => {
+    const folded = art.classList.toggle("folded");
+    reveal.textContent = folded ? "문장 카드 펼치기" : "문장 카드 접기";
+    reveal.setAttribute("aria-expanded", String(!folded));
+  }, "reading-art");
+  reveal.setAttribute("aria-expanded", "false");
+  panel.append(bar, text, msg, reveal);
+  art.before(panel);
+  const { key, ready } = getFace(font);
+  ready.then(() => {
+    text.style.fontFamily = '"' + key + '",sans-serif';
+    text.hidden = false;
+    msg.textContent = "본문을 눌러 직접 고쳐 보세요.";
+  }).catch(() => { msg.textContent = "본문 글꼴을 불러오지 못했습니다."; });
+}
 function details(font) {
+  readingProof(font);
   $("#font-title").textContent = font.name;
   const box = $("#description");
   box.replaceChildren(el("p", "", font.about));
