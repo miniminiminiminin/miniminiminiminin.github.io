@@ -111,6 +111,7 @@ const samples = [
   {"font": "리플렉스", "title": "처음 달린 5 km", "src": "samples/Edition-reflex.webp"},
   {"font": "리플렉스", "title": "가볍게, 신호에 맞춰 지금 시작", "src": "samples/reflex.webp"},
   {font:"중립 고딕",title:"한강을 건너요",src:"samples/ReadNeutral.webp"},
+  {"font": "평형", "title": "건축 기획전 · 열린 문", "src": "samples/Edition-equilibrium.webp"},
   {"font": "평형", "title": "사이문화재단 한영 로고", "src": "samples/equilibrium.webp"},
   {font:"시그마",title:"11월 자산 보고서",src:"samples/Sigma-Balance.webp"},
   {font:"시그마",title:"송금 시각과 숫자 두 굵기",src:"samples/Sigma-Numbers.webp"},

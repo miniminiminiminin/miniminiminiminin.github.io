@@ -560,8 +560,13 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-equilibrium.webp": {
+    "file": "thumbs/6f69b8a1ad0b886e.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/equilibrium.webp": {
-    "file": "thumbs/d97c6e52a038170f.webp",
+    "file": "thumbs/63071d91b66ad7b2.webp",
     "width": 640,
     "height": 480
   },
