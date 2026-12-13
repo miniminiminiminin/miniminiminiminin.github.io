@@ -495,6 +495,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-mass-dot.webp": {
+    "file": "thumbs/0aae309e4ac44ad9.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/mass-dot.webp": {
     "file": "thumbs/22a6c812b7325154.webp",
     "width": 640,
