@@ -978,6 +978,6 @@ const fonts = [
     about:
       "웃는 입꼬리처럼 획이 살짝 휘어지는 손글씨입니다. 짧은 인사말이나 카드에 따뜻한 표정을 더해 보세요.",
     file: "fonts/banggeut/Banggeut-Regular.ttf",
-    faces: [{ name: "Regular", file: "fonts/banggeut/Banggeut-Regular.ttf" }],
+    faces: [{ name: "Regular", file: "fonts/banggeut/Banggeut-Regular.ttf", web: "fonts/banggeut/Banggeut-Regular.woff2" }],
   },
 ];
