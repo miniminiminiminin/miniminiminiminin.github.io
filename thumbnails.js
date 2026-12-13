@@ -351,7 +351,7 @@ const thumbnails = {
     "height": 427
   },
   "samples/Edition-trailmark.webp": {
-    "file": "thumbs/a8414c0a37324c22.webp",
+    "file": "thumbs/e48871a29426937c.webp",
     "width": 640,
     "height": 427
   },
