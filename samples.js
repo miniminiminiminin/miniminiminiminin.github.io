@@ -102,6 +102,7 @@ const samples = [
   {font:"휴머니스트 고딕",title:"나무 그늘을 따라",src:"samples/ReadHumanist.webp"},
   {"font": "플래닛", "title": "호수공원 밤마실 버스", "src": "samples/Edition-planit.webp"},
   {"font": "플래닛", "title": "호수공원 도착 안내", "src": "samples/planit.webp"},
+  {"font": "율도", "title": "첫차가 오기 전, 빵집 앞 눈길", "src": "samples/Edition-yul-do.webp"},
   {"font": "율도", "title": "밤새 내린 눈, 첫차보다 빨랐던 빗자루", "src": "samples/yul-do.webp"},
   {"font": "리플렉스", "title": "가볍게, 신호에 맞춰 지금 시작", "src": "samples/reflex.webp"},
   {font:"중립 고딕",title:"한강을 건너요",src:"samples/ReadNeutral.webp"},

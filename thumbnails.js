@@ -515,8 +515,13 @@ const thumbnails = {
     "width": 640,
     "height": 370
   },
+  "samples/Edition-yul-do.webp": {
+    "file": "thumbs/1765818fb44338a5.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/yul-do.webp": {
-    "file": "thumbs/e01bb03884075521.webp",
+    "file": "thumbs/66536135b6588d69.webp",
     "width": 640,
     "height": 492
   },
