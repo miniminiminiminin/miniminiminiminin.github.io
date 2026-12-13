@@ -438,6 +438,35 @@ form button {
   width: 16px;
   color: #838389;
 }
+.name.in-face {
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: 23px;
+  letter-spacing: 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1200px) {
+  #results:not(.lines, .gallery) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  #results:not(.lines) .card {
+    padding: 11px 16px 14px;
+  }
+  .specimen-cover {
+    margin-top: 8px;
+  }
+  #results:not(.lines) .foot {
+    gap: 12px;
+    padding-top: 10px;
+  }
+}
+@media (max-width: 560px) {
+  .name.in-face {
+    font-size: 20px;
+  }
+}
 .type {
   font-size: 13px;
   color: var(--muted);

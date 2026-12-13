@@ -106,7 +106,7 @@ let section,
   page = 1,
   layout = read("layout", "grid"),
   night = false;
-const initialSize = innerWidth < 350 ? 25 : innerWidth <= 760 ? 28 : innerWidth < 980 ? 30 : 38;
+const initialSize = innerWidth < 350 ? 25 : innerWidth <= 760 ? 28 : innerWidth < 980 || innerWidth >= 1200 ? 30 : 38;
 size.value = initialSize;
 const phrases = [
   copy.defaultValue,
@@ -215,6 +215,11 @@ function loadFace(node) {
     .then(() => {
       if (node.dataset.key !== key) return;
       node.style.fontFamily = '"' + key + '",sans-serif';
+      const heading = node.closest(".card")?.querySelector(".name");
+      if (heading && !byId.get(node.dataset.id).darkInk) {
+        heading.style.fontFamily = node.style.fontFamily;
+        heading.classList.add("in-face");
+      }
       node.classList.remove("loading");
     })
     .catch(() => {
