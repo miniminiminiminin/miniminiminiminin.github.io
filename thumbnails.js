@@ -681,12 +681,12 @@ const thumbnails = {
     "height": 800
   },
   "samples/Padonal-Poster.webp": {
-    "file": "thumbs/5dc776eaa0e6e1d5.webp",
+    "file": "thumbs/477e86702fdd661f.webp",
     "width": 640,
     "height": 800
   },
   "samples/Padonal-Radio.webp": {
-    "file": "thumbs/947c17f9e2cde951.webp",
+    "file": "thumbs/4e53dbb6b2a09244.webp",
     "width": 640,
     "height": 800
   },
