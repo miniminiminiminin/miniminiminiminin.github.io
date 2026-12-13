@@ -1,33 +1,33 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
-  {"id": "sori-snap", "name": "소리딱", "type": "자막용", "tags": ["Sori Snap", "자막", "한글", "영문", "OFL", "유튜브", "쇼츠", "효과음", "의성어", "의태어", "예능", "경쾌한", "역동적인", "두꺼운", "사선", "또렷한"], "about": "한 박자 늦게 튀어 오르는 쌍자음과 짧게 꺾이는 느낌표로 효과음을 찍습니다. 긴 소리 설명에는 기본 굵기를, 한두 음절의 외침에는 굵은 글씨를 써 보세요.", "file": "fonts/sori-snap/SoriSnap.zip", "faces": [{"name": "Regular", "file": "fonts/sori-snap/SoriSnap-Regular.ttf", "web": "fonts/sori-snap/SoriSnap-Regular.woff2"}, {"name": "Bold", "file": "fonts/sori-snap/SoriSnap-Bold.ttf", "web": "fonts/sori-snap/SoriSnap-Bold.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/sori-snap/SoriSnap.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/sori-snap/OFL.txt"}},
-  {"id": "ledger-pair", "name": "나란장", "type": "명조", "tags": ["Ledger Pair", "장부", "정산", "표 숫자", "한글", "영문", "OFL"], "about": "차변과 대변을 한 줄씩 맞춰 읽는 장부용 글씨입니다. 표 숫자 기능을 켜면 숫자와 통화 기호, 퍼센트가 같은 폭을 씁니다. 음수 앞의 빼기 부호는 하이픈보다 깁니다.", "file": "fonts/ledger-pair/LedgerPair.zip", "faces": [{"name": "Regular", "file": "fonts/ledger-pair/LedgerPair-Regular.ttf", "web": "fonts/ledger-pair/LedgerPair-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/ledger-pair/LedgerPair.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/ledger-pair/OFL.txt"}},
-  {"id": "measure-cup", "name": "눈금컵", "type": "고딕", "tags": ["Measure Cup", "실험", "계량", "단위", "한글", "영문", "OFL"], "about": "0.05 mL와 0.5 mL 사이에는 숫자 한 자리의 차이가 있습니다. 소수점은 둥글게 찍고 쉼표는 아래로 길게 내렸습니다. ㅁ과 ㅂ의 밑변에는 컵 속 물처럼 얕은 곡선을 그렸습니다.", "file": "fonts/measure-cup/MeasureCup.zip", "faces": [{"name": "Regular", "file": "fonts/measure-cup/MeasureCup-Regular.ttf", "web": "fonts/measure-cup/MeasureCup-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/measure-cup/MeasureCup.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/measure-cup/OFL.txt"}},
-  {"id": "last-stroke", "name": "작별붓", "type": "붓글씨", "tags": ["Last Stroke", "속표지", "작별 인사", "기록", "한글", "영문", "OFL"], "about": "그리운 이름 아래 짧은 인사를 남깁니다. 가로획은 가늘게 열고 받침의 마지막 획을 길게 보냈습니다. 두 해를 잇는 긴 줄표 양옆에 여백이 있습니다.", "file": "fonts/last-stroke/LastStroke.zip", "faces": [{"name": "Regular", "file": "fonts/last-stroke/LastStroke-Regular.ttf", "web": "fonts/last-stroke/LastStroke-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/last-stroke/LastStroke.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/last-stroke/OFL.txt"}},
-  {"id": "powder-pencil", "name": "눈밭연필", "type": "손글씨", "tags": ["Powder Pencil", "동화", "대사", "겨울", "한글", "영문", "OFL"], "about": "발이 쏙 빠졌어. 네 발자국도 이렇게 깊어? 나란한 두 자음은 먼저 딛는 쪽과 뒤따르는 쪽의 높이가 다릅니다. 물음표는 잠시 쉬었다 점을 찍습니다.", "file": "fonts/powder-pencil/PowderPencil.zip", "faces": [{"name": "Regular", "file": "fonts/powder-pencil/PowderPencil-Regular.ttf", "web": "fonts/powder-pencil/PowderPencil-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/powder-pencil/PowderPencil.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/powder-pencil/OFL.txt"}},
-  {"id": "door-note", "name": "맞이편지", "type": "손글씨", "tags": ["Door Note", "이웃", "택배", "안내 쪽지", "한글", "영문", "OFL"], "about": "안녕하세요. 벨 누르지 말고 문 옆에 두세요. 고맙습니다! 서서 볼펜을 눌러 쓰듯 첫머리를 굵게, 그다음 획은 가볍게 뺐습니다.", "file": "fonts/door-note/DoorNote.zip", "faces": [{"name": "Regular", "file": "fonts/door-note/DoorNote-Regular.ttf", "web": "fonts/door-note/DoorNote-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/door-note/DoorNote.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/door-note/OFL.txt"}},
-  {"id": "ladle-note", "name": "국자끝", "type": "손글씨", "tags": ["Ladle Note", "부엌", "조리법", "가족 메모", "한글", "영문", "OFL"], "about": "한 술만 더 떠 줄까? ㄴ과 ㄷ이 국자처럼 끝에서 올라갑니다. 재료의 양을 나란히 적을 때는 폭을 맞춘 숫자와 반듯한 단위를 써 보세요.", "file": "fonts/ladle-note/LadleNote.zip", "faces": [{"name": "Regular", "file": "fonts/ladle-note/LadleNote-Regular.ttf", "web": "fonts/ladle-note/LadleNote-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/ladle-note/LadleNote.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/ladle-note/OFL.txt"}},
-  {"id": "grass-tip", "name": "풀끝펜", "type": "손글씨", "tags": ["Grass Tip", "식물", "관찰 일지", "채집", "한글", "영문", "OFL"], "about": "5월 6일, 떡잎 사이에 작은 잎이 하나 더 났다. 연필을 살짝 들어 올리듯 획을 마쳤습니다. 날짜를 가르는 빗금 양옆에는 여백을 두었습니다.", "file": "fonts/grass-tip/GrassTip.zip", "faces": [{"name": "Regular", "file": "fonts/grass-tip/GrassTip-Regular.ttf", "web": "fonts/grass-tip/GrassTip-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/grass-tip/GrassTip.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/grass-tip/OFL.txt"}},
-  {"id": "pop-panel", "name": "파열음", "type": "제목", "tags": ["Pop Panel", "효과음", "만화", "의성어", "한글", "영문", "OFL"], "about": "혹시 풍선 터지는 소리 들었어요? ㅋㅋ, 팡! 앞의 자음은 작게 웅크리고 뒤의 자음은 부풀어 오릅니다. P와 9가 한껏 볼을 부풀리는 사이 느낌표는 작은 점을 찍습니다.", "file": "fonts/pop-panel/PopPanel.zip", "faces": [{"name": "Regular", "file": "fonts/pop-panel/PopPanel-Regular.ttf", "web": "fonts/pop-panel/PopPanel-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/pop-panel/PopPanel.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/pop-panel/OFL.txt"}},
-  {"id": "live-call", "name": "중계석", "type": "제목", "tags": ["Live Call", "스포츠", "교체 알림", "생중계", "한글", "영문", "OFL"], "about": "동점입니다! 다음 선수는 누구죠? 앞에 모인 첫 자음과 오른쪽으로 물러선 받침이 짧은 해설에 속도를 냅니다. 점수는 숫자가 바뀌어도 같은 자리를 지킵니다.", "file": "fonts/live-call/LiveCall.zip", "faces": [{"name": "Regular", "file": "fonts/live-call/LiveCall-Regular.ttf", "web": "fonts/live-call/LiveCall-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/live-call/LiveCall.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/live-call/OFL.txt"}},
-  {"id": "toe-tap", "name": "첫발끝", "type": "손글씨", "tags": ["Toe Tap", "무용", "동작 카드", "구령", "한글", "영문", "OFL"], "about": "하나, 둘, 살짝! 모음 끝은 가볍게 들어 올리고 받침은 발끝처럼 좁게 딛습니다. p와 y는 깊게 내려오고 구령을 세는 숫자는 같은 선에 발을 맞춥니다.", "file": "fonts/toe-tap/ToeTap.zip", "faces": [{"name": "Regular", "file": "fonts/toe-tap/ToeTap-Regular.ttf", "web": "fonts/toe-tap/ToeTap-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/toe-tap/ToeTap.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/toe-tap/OFL.txt"}},
-  {"id": "tteollim-set", "name": "떨림판", "type": "제목", "tags": ["Tteollim Set", "재즈", "공연", "곡목표", "한글", "영문", "OFL"], "about": "여덟 마디를 쉬고 다시 들어오는 순간. ㅅ과 ㅈ의 오른쪽 획은 소리가 잦아들듯 끝으로 갈수록 가늘어집니다. 길게 감기는 J와 일찍 멎는 7도 함께 읽어 보세요.", "file": "fonts/tteollim-set/TteollimSet.zip", "faces": [{"name": "Regular", "file": "fonts/tteollim-set/TteollimSet-Regular.ttf", "web": "fonts/tteollim-set/TteollimSet-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/tteollim-set/TteollimSet.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/tteollim-set/OFL.txt"}},
-  {"id": "breath-mark", "name": "둥근숨", "type": "고딕", "tags": ["Breath Mark", "악보", "노랫말", "합창", "한글", "영문", "OFL"], "about": "합창단이 함께 숨을 들이쉬는 순간을 닮은 둥근 글씨입니다. 첫 자음의 높이를 맞추고 받침은 아래로 내려앉혔습니다. 소절 번호의 너비를 통일하고 하이픈과 가사 연장선의 자리를 구분했습니다.", "file": "fonts/breath-mark/BreathMark.zip", "faces": [{"name": "Regular", "file": "fonts/breath-mark/BreathMark-Regular.ttf", "web": "fonts/breath-mark/BreathMark-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/breath-mark/BreathMark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/breath-mark/OFL.txt"}},
-  {"id": "wicklight", "name": "등잔심", "type": "명조", "tags": ["Wicklight", "책방", "낭독회", "야간", "한글", "영문", "OFL"], "about": "조용한 밤에 책 한 권을 비추는 등잔을 떠올렸습니다. ㅈ과 ㅊ의 윗획을 띄우고 세로획 아래에 먹을 모았습니다. 시간을 나타내는 콜론은 작은 불씨 모양입니다.", "file": "fonts/wicklight/Wicklight.zip", "faces": [{"name": "Regular", "file": "fonts/wicklight/Wicklight-Regular.ttf", "web": "fonts/wicklight/Wicklight-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/wicklight/Wicklight.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/wicklight/OFL.txt"}},
-  {"id": "moraetop-inlet", "name": "모래톱", "type": "제목", "tags": ["Moraetop Inlet", "축제", "바다", "포스터", "한글", "영문", "OFL"], "about": "썰물 뒤로 드러난 모래섬처럼 글자를 옆으로 넓게 펼쳤습니다. ㄷ과 ㅌ에는 물길을 내고 ㅇ은 납작하게 눕혔습니다. 영문 S는 가운데를 비우고 숫자 2의 끝을 길게 흘렸습니다.", "file": "fonts/moraetop-inlet/MoraetopInlet.zip", "faces": [{"name": "Regular", "file": "fonts/moraetop-inlet/MoraetopInlet-Regular.ttf", "web": "fonts/moraetop-inlet/MoraetopInlet-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/moraetop-inlet/MoraetopInlet.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/moraetop-inlet/OFL.txt"}},
-  {"id": "shade-cloth", "name": "차광막", "type": "제목", "tags": ["Shade Cloth", "시장", "간판", "가격표", "한글", "영문", "OFL"], "about": "한낮 과일 가게의 차양처럼 ㅗ와 ㅜ의 가로획이 가운데에서 살짝 내려옵니다. U의 깊은 밑단과 u의 얕은 밑단에 서로 다른 곡선을 그렸습니다.", "file": "fonts/shade-cloth/ShadeCloth.zip", "faces": [{"name": "Regular", "file": "fonts/shade-cloth/ShadeCloth-Regular.ttf", "web": "fonts/shade-cloth/ShadeCloth-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/shade-cloth/ShadeCloth.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/shade-cloth/OFL.txt"}},
-  {"id": "sheet-echo", "name": "철판소리", "type": "제목", "tags": ["Sheet Echo", "공연", "포스터", "음반", "한글", "영문", "OFL"], "about": "철판을 두드리는 순간을 굵고 각진 획에 담았습니다. ㅂ 안의 두 칸을 엇갈리게 열고 ㅅ이 바닥을 딛는 자리를 넓혔습니다.", "file": "fonts/sheet-echo/SheetEcho.zip", "faces": [{"name": "Regular", "file": "fonts/sheet-echo/SheetEcho-Regular.ttf", "web": "fonts/sheet-echo/SheetEcho-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/sheet-echo/SheetEcho.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/sheet-echo/OFL.txt"}},
-  {"id": "soft-turn", "name": "첫물레", "type": "제목", "tags": ["Soft Turn", "도예", "공방", "낙관", "한글", "영문", "OFL"], "about": "물레 위에서 손으로 다듬은 그릇의 테두리를 글자로 옮겼습니다. ㅇ은 아래가 넓고 받침은 접시 굽처럼 낮습니다. 영문 O와 달리 숫자 0은 양옆을 똑바로 세웠습니다.", "file": "fonts/soft-turn/SoftTurn.zip", "faces": [{"name": "Regular", "file": "fonts/soft-turn/SoftTurn-Regular.ttf", "web": "fonts/soft-turn/SoftTurn-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/soft-turn/SoftTurn.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/soft-turn/OFL.txt"}},
-  {"id": "thread-end", "name": "실매듭", "type": "손글씨", "tags": ["Thread End", "수선", "공예", "도안", "한글", "영문", "OFL"], "about": "천 안쪽에서 한 땀 되돌아오는 실의 모양을 ㄴ과 ㅌ에 넣었습니다. 실 번호를 찾을 때 구별하기 쉽도록 6과 9를 살짝 열어 놓았습니다.", "file": "fonts/thread-end/ThreadEnd.zip", "faces": [{"name": "Regular", "file": "fonts/thread-end/ThreadEnd-Regular.ttf", "web": "fonts/thread-end/ThreadEnd-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/thread-end/ThreadEnd.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/thread-end/OFL.txt"}},
-  {"id": "facing-voices", "name": "양면활자", "type": "고딕", "tags": ["Facing Voices", "대담집", "질문", "답변", "한글", "영문", "OFL"], "about": "두 사람이 마주 앉아 대화하는 대담지용 글꼴입니다. 화자명은 짧고 단단한 Bold로, 긴 답변은 가로획을 내민 Regular로 조판할 수 있습니다.", "file": "fonts/facing-voices/FacingVoices.zip", "faces": [{"name": "Regular", "file": "fonts/facing-voices/FacingVoices-Regular.ttf", "web": "fonts/facing-voices/FacingVoices-Regular.woff2"}, {"name": "Bold", "file": "fonts/facing-voices/FacingVoices-Bold.ttf", "web": "fonts/facing-voices/FacingVoices-Bold.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/facing-voices/FacingVoices.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/facing-voices/OFL.txt"}},
-  {"id": "margin-voice", "name": "덧말", "type": "명조", "tags": ["Margin Voice", "각주", "주석", "윗첨자", "한글", "영문", "OFL"], "about": "책 가장자리에 눌러 쓴 메모를 떠올리며 그렸습니다. ㄹ의 가로획과 ㅔ의 기둥 사이를 열고 짧은 부리를 바깥으로 뺐습니다. 윗첨자 숫자와 괄호 안에 놓이는 본문 숫자의 높이를 달리했습니다.", "file": "fonts/margin-voice/MarginVoice.zip", "faces": [{"name": "Regular", "file": "fonts/margin-voice/MarginVoice-Regular.ttf", "web": "fonts/margin-voice/MarginVoice-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/margin-voice/MarginVoice.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/margin-voice/OFL.txt"}},
-  {"id": "fold-register", "name": "접지선", "type": "제목", "tags": ["Fold Register", "지도", "방향", "산책", "한글", "영문", "OFL"], "about": "접힌 종이처럼 모퉁이를 비스듬히 자른 지도용 글꼴입니다. ㄱ과 ㄴ은 돌아서는 안쪽을 열고, N과 W에는 방향이 바뀌는 자리에 짧은 평면을 남겼습니다.", "file": "fonts/fold-register/FoldRegister.zip", "faces": [{"name": "Regular", "file": "fonts/fold-register/FoldRegister-Regular.ttf", "web": "fonts/fold-register/FoldRegister-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/fold-register/FoldRegister.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/fold-register/OFL.txt"}},
-  {"id": "rain-column", "name": "세로비", "type": "본문", "tags": ["Rain Column", "세로쓰기", "시집", "책등", "한글", "영문", "OFL"], "about": "빗물이 유리를 따라 흐르는 모양을 세로획에 담았습니다. 살짝 들린 가로획과 물방울이 맺힌 기둥이 한 줄로 이어집니다. 세로 조판에서 두 자리 숫자는 가로 묶음으로 설정해 보세요.", "file": "fonts/rain-column/RainColumn.zip", "faces": [{"name": "Regular", "file": "fonts/rain-column/RainColumn-Regular.ttf", "web": "fonts/rain-column/RainColumn-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/rain-column/RainColumn.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/rain-column/OFL.txt"}},
+  {"id": "sori-snap", "name": "소리딱", "type": "자막용", "moods": ["경쾌한", "역동적인"], "features": ["둥근끝", "기울임"], "tags": ["Sori Snap", "자막", "한글", "영문", "OFL", "유튜브", "쇼츠", "효과음", "의성어", "의태어", "예능", "경쾌한", "역동적인", "두꺼운", "사선", "또렷한", "둥근끝", "기울임"], "about": "한 박자 늦게 튀어 오르는 쌍자음과 짧게 꺾이는 느낌표로 효과음을 찍습니다. 긴 소리 설명에는 기본 굵기를, 한두 음절의 외침에는 굵은 글씨를 써 보세요.", "file": "fonts/sori-snap/SoriSnap.zip", "faces": [{"name": "Regular", "file": "fonts/sori-snap/SoriSnap-Regular.ttf", "web": "fonts/sori-snap/SoriSnap-Regular.woff2"}, {"name": "Bold", "file": "fonts/sori-snap/SoriSnap-Bold.ttf", "web": "fonts/sori-snap/SoriSnap-Bold.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/sori-snap/SoriSnap.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/sori-snap/OFL.txt"}},
+  {"id": "ledger-pair", "name": "나란장", "type": "명조", "moods": ["단정한", "차분한"], "features": ["세로획이굵은", "균형잡힌"], "tags": ["Ledger Pair", "장부", "정산", "표 숫자", "한글", "영문", "OFL", "단정한", "차분한", "세로획이굵은", "균형잡힌", "회계"], "about": "차변과 대변을 한 줄씩 맞춰 읽는 장부용 글씨입니다. 표 숫자 기능을 켜면 숫자와 통화 기호, 퍼센트가 같은 폭을 씁니다. 음수 앞의 빼기 부호는 하이픈보다 깁니다.", "file": "fonts/ledger-pair/LedgerPair.zip", "faces": [{"name": "Regular", "file": "fonts/ledger-pair/LedgerPair-Regular.ttf", "web": "fonts/ledger-pair/LedgerPair-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/ledger-pair/LedgerPair.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/ledger-pair/OFL.txt"}},
+  {"id": "measure-cup", "name": "눈금컵", "type": "고딕", "moods": ["정밀한", "단정한"], "features": ["둥근소수점", "숫자"], "tags": ["Measure Cup", "실험", "계량", "단위", "한글", "영문", "OFL", "정밀한", "단정한", "둥근소수점", "숫자", "조리법"], "about": "0.05 mL와 0.5 mL 사이에는 숫자 한 자리의 차이가 있습니다. 소수점은 둥글게 찍고 쉼표는 아래로 길게 내렸습니다. ㅁ과 ㅂ의 밑변에는 컵 속 물처럼 얕은 곡선을 그렸습니다.", "file": "fonts/measure-cup/MeasureCup.zip", "faces": [{"name": "Regular", "file": "fonts/measure-cup/MeasureCup-Regular.ttf", "web": "fonts/measure-cup/MeasureCup-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/measure-cup/MeasureCup.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/measure-cup/OFL.txt"}},
+  {"id": "last-stroke", "name": "작별붓", "type": "붓글씨", "moods": ["서정적인", "차분한"], "features": ["긴받침", "가는가로획"], "tags": ["Last Stroke", "속표지", "작별 인사", "기록", "한글", "영문", "OFL", "서정적인", "차분한", "긴받침", "가는가로획", "작별인사", "추모"], "about": "그리운 이름 아래 짧은 인사를 남깁니다. 가로획은 가늘게 열고 받침의 마지막 획을 길게 보냈습니다. 두 해를 잇는 긴 줄표 양옆에 여백이 있습니다.", "file": "fonts/last-stroke/LastStroke.zip", "faces": [{"name": "Regular", "file": "fonts/last-stroke/LastStroke-Regular.ttf", "web": "fonts/last-stroke/LastStroke-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/last-stroke/LastStroke.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/last-stroke/OFL.txt"}},
+  {"id": "powder-pencil", "name": "눈밭연필", "type": "손글씨", "moods": ["귀여운", "포근한"], "features": ["쌍자음", "연필"], "tags": ["Powder Pencil", "동화", "대사", "겨울", "한글", "영문", "OFL", "귀여운", "포근한", "쌍자음", "연필", "그림일기"], "about": "발이 쏙 빠졌어. 네 발자국도 이렇게 깊어? 나란한 두 자음은 먼저 딛는 쪽과 뒤따르는 쪽의 높이가 다릅니다. 물음표는 잠시 쉬었다 점을 찍습니다.", "file": "fonts/powder-pencil/PowderPencil.zip", "faces": [{"name": "Regular", "file": "fonts/powder-pencil/PowderPencil-Regular.ttf", "web": "fonts/powder-pencil/PowderPencil-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/powder-pencil/PowderPencil.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/powder-pencil/OFL.txt"}},
+  {"id": "door-note", "name": "맞이편지", "type": "손글씨", "moods": ["친근한", "담백한"], "features": ["볼펜", "손편지"], "tags": ["Door Note", "이웃", "택배", "안내 쪽지", "한글", "영문", "OFL", "친근한", "담백한", "볼펜", "손편지", "쪽지", "생활안내"], "about": "안녕하세요. 벨 누르지 말고 문 옆에 두세요. 고맙습니다! 서서 볼펜을 눌러 쓰듯 첫머리를 굵게, 그다음 획은 가볍게 뺐습니다.", "file": "fonts/door-note/DoorNote.zip", "faces": [{"name": "Regular", "file": "fonts/door-note/DoorNote-Regular.ttf", "web": "fonts/door-note/DoorNote-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/door-note/DoorNote.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/door-note/OFL.txt"}},
+  {"id": "ladle-note", "name": "국자끝", "type": "손글씨", "moods": ["따뜻한", "친근한"], "features": ["들린획끝", "고정폭숫자"], "tags": ["Ladle Note", "부엌", "조리법", "가족 메모", "한글", "영문", "OFL", "따뜻한", "친근한", "들린획끝", "고정폭숫자"], "about": "한 술만 더 떠 줄까? ㄴ과 ㄷ이 국자처럼 끝에서 올라갑니다. 재료의 양을 나란히 적을 때는 폭을 맞춘 숫자와 반듯한 단위를 써 보세요.", "file": "fonts/ladle-note/LadleNote.zip", "faces": [{"name": "Regular", "file": "fonts/ladle-note/LadleNote-Regular.ttf", "web": "fonts/ladle-note/LadleNote-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/ladle-note/LadleNote.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/ladle-note/OFL.txt"}},
+  {"id": "grass-tip", "name": "풀끝펜", "type": "손글씨", "moods": ["섬세한", "담백한"], "features": ["가는획", "연필"], "tags": ["Grass Tip", "식물", "관찰 일지", "채집", "한글", "영문", "OFL", "섬세한", "담백한", "가는획", "연필", "식물일지", "관찰기록"], "about": "5월 6일, 떡잎 사이에 작은 잎이 하나 더 났다. 연필을 살짝 들어 올리듯 획을 마쳤습니다. 날짜를 가르는 빗금 양옆에는 여백을 두었습니다.", "file": "fonts/grass-tip/GrassTip.zip", "faces": [{"name": "Regular", "file": "fonts/grass-tip/GrassTip-Regular.ttf", "web": "fonts/grass-tip/GrassTip-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/grass-tip/GrassTip.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/grass-tip/OFL.txt"}},
+  {"id": "pop-panel", "name": "파열음", "type": "제목", "moods": ["발랄한", "강렬한"], "features": ["부푼곡선", "쌍자음"], "tags": ["Pop Panel", "효과음", "만화", "의성어", "한글", "영문", "OFL", "발랄한", "강렬한", "부푼곡선", "쌍자음", "웹툰"], "about": "혹시 풍선 터지는 소리 들었어요? ㅋㅋ, 팡! 앞의 자음은 작게 웅크리고 뒤의 자음은 부풀어 오릅니다. P와 9가 한껏 볼을 부풀리는 사이 느낌표는 작은 점을 찍습니다.", "file": "fonts/pop-panel/PopPanel.zip", "faces": [{"name": "Regular", "file": "fonts/pop-panel/PopPanel-Regular.ttf", "web": "fonts/pop-panel/PopPanel-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/pop-panel/PopPanel.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/pop-panel/OFL.txt"}},
+  {"id": "live-call", "name": "중계석", "type": "제목", "moods": ["역동적인", "선명한"], "features": ["무거운초성", "고정폭숫자"], "tags": ["Live Call", "스포츠", "교체 알림", "생중계", "한글", "영문", "OFL", "역동적인", "선명한", "무거운초성", "고정폭숫자", "중계", "해설"], "about": "동점입니다! 다음 선수는 누구죠? 앞에 모인 첫 자음과 오른쪽으로 물러선 받침이 짧은 해설에 속도를 냅니다. 점수는 숫자가 바뀌어도 같은 자리를 지킵니다.", "file": "fonts/live-call/LiveCall.zip", "faces": [{"name": "Regular", "file": "fonts/live-call/LiveCall-Regular.ttf", "web": "fonts/live-call/LiveCall-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/live-call/LiveCall.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/live-call/OFL.txt"}},
+  {"id": "toe-tap", "name": "첫발끝", "type": "손글씨", "moods": ["경쾌한", "섬세한"], "features": ["짧은받침", "가벼운획"], "tags": ["Toe Tap", "무용", "동작 카드", "구령", "한글", "영문", "OFL", "경쾌한", "섬세한", "짧은받침", "가벼운획", "동작"], "about": "하나, 둘, 살짝! 모음 끝은 가볍게 들어 올리고 받침은 발끝처럼 좁게 딛습니다. p와 y는 깊게 내려오고 구령을 세는 숫자는 같은 선에 발을 맞춥니다.", "file": "fonts/toe-tap/ToeTap.zip", "faces": [{"name": "Regular", "file": "fonts/toe-tap/ToeTap-Regular.ttf", "web": "fonts/toe-tap/ToeTap-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/toe-tap/ToeTap.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/toe-tap/OFL.txt"}},
+  {"id": "tteollim-set", "name": "떨림판", "type": "제목", "moods": ["리드미컬한", "세련된"], "features": ["가는끝", "사선"], "tags": ["Tteollim Set", "재즈", "공연", "곡목표", "한글", "영문", "OFL", "리드미컬한", "세련된", "가는끝", "사선"], "about": "여덟 마디를 쉬고 다시 들어오는 순간. ㅅ과 ㅈ의 오른쪽 획은 소리가 잦아들듯 끝으로 갈수록 가늘어집니다. 길게 감기는 J와 일찍 멎는 7도 함께 읽어 보세요.", "file": "fonts/tteollim-set/TteollimSet.zip", "faces": [{"name": "Regular", "file": "fonts/tteollim-set/TteollimSet-Regular.ttf", "web": "fonts/tteollim-set/TteollimSet-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/tteollim-set/TteollimSet.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/tteollim-set/OFL.txt"}},
+  {"id": "breath-mark", "name": "둥근숨", "type": "고딕", "moods": ["부드러운", "차분한"], "features": ["둥근모서리", "낮은받침"], "tags": ["Breath Mark", "악보", "노랫말", "합창", "한글", "영문", "OFL", "부드러운", "차분한", "둥근모서리", "낮은받침", "자막"], "about": "합창단이 함께 숨을 들이쉬는 순간을 닮은 둥근 글씨입니다. 첫 자음의 높이를 맞추고 받침은 아래로 내려앉혔습니다. 소절 번호의 너비를 통일하고 하이픈과 가사 연장선의 자리를 구분했습니다.", "file": "fonts/breath-mark/BreathMark.zip", "faces": [{"name": "Regular", "file": "fonts/breath-mark/BreathMark-Regular.ttf", "web": "fonts/breath-mark/BreathMark-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/breath-mark/BreathMark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/breath-mark/OFL.txt"}},
+  {"id": "wicklight", "name": "등잔심", "type": "명조", "moods": ["고전적인", "따뜻한"], "features": ["세로강조", "부리"], "tags": ["Wicklight", "책방", "낭독회", "야간", "한글", "영문", "OFL", "고전적인", "따뜻한", "세로강조", "부리", "낭독"], "about": "조용한 밤에 책 한 권을 비추는 등잔을 떠올렸습니다. ㅈ과 ㅊ의 윗획을 띄우고 세로획 아래에 먹을 모았습니다. 시간을 나타내는 콜론은 작은 불씨 모양입니다.", "file": "fonts/wicklight/Wicklight.zip", "faces": [{"name": "Regular", "file": "fonts/wicklight/Wicklight-Regular.ttf", "web": "fonts/wicklight/Wicklight-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/wicklight/Wicklight.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/wicklight/OFL.txt"}},
+  {"id": "moraetop-inlet", "name": "모래톱", "type": "제목", "moods": ["시원한", "경쾌한"], "features": ["넓은폭", "납작한원"], "tags": ["Moraetop Inlet", "축제", "바다", "포스터", "한글", "영문", "OFL", "시원한", "경쾌한", "넓은폭", "납작한원"], "about": "썰물 뒤로 드러난 모래섬처럼 글자를 옆으로 넓게 펼쳤습니다. ㄷ과 ㅌ에는 물길을 내고 ㅇ은 납작하게 눕혔습니다. 영문 S는 가운데를 비우고 숫자 2의 끝을 길게 흘렸습니다.", "file": "fonts/moraetop-inlet/MoraetopInlet.zip", "faces": [{"name": "Regular", "file": "fonts/moraetop-inlet/MoraetopInlet-Regular.ttf", "web": "fonts/moraetop-inlet/MoraetopInlet-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/moraetop-inlet/MoraetopInlet.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/moraetop-inlet/OFL.txt"}},
+  {"id": "shade-cloth", "name": "차광막", "type": "제목", "moods": ["친근한", "복고풍"], "features": ["휜가로획", "깊은곡선"], "tags": ["Shade Cloth", "시장", "간판", "가격표", "한글", "영문", "OFL", "친근한", "복고풍", "휜가로획", "깊은곡선"], "about": "한낮 과일 가게의 차양처럼 ㅗ와 ㅜ의 가로획이 가운데에서 살짝 내려옵니다. U의 깊은 밑단과 u의 얕은 밑단에 서로 다른 곡선을 그렸습니다.", "file": "fonts/shade-cloth/ShadeCloth.zip", "faces": [{"name": "Regular", "file": "fonts/shade-cloth/ShadeCloth-Regular.ttf", "web": "fonts/shade-cloth/ShadeCloth-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/shade-cloth/ShadeCloth.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/shade-cloth/OFL.txt"}},
+  {"id": "sheet-echo", "name": "철판소리", "type": "제목", "moods": ["강렬한", "산업적인"], "features": ["각진획", "굵은획"], "tags": ["Sheet Echo", "공연", "포스터", "음반", "한글", "영문", "OFL", "강렬한", "산업적인", "각진획", "굵은획", "금속", "타이틀"], "about": "철판을 두드리는 순간을 굵고 각진 획에 담았습니다. ㅂ 안의 두 칸을 엇갈리게 열고 ㅅ이 바닥을 딛는 자리를 넓혔습니다.", "file": "fonts/sheet-echo/SheetEcho.zip", "faces": [{"name": "Regular", "file": "fonts/sheet-echo/SheetEcho-Regular.ttf", "web": "fonts/sheet-echo/SheetEcho-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/sheet-echo/SheetEcho.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/sheet-echo/OFL.txt"}},
+  {"id": "soft-turn", "name": "첫물레", "type": "제목", "moods": ["포근한", "부드러운"], "features": ["둥근하단", "곡선"], "tags": ["Soft Turn", "도예", "공방", "낙관", "한글", "영문", "OFL", "포근한", "부드러운", "둥근하단", "곡선", "공예"], "about": "물레 위에서 손으로 다듬은 그릇의 테두리를 글자로 옮겼습니다. ㅇ은 아래가 넓고 받침은 접시 굽처럼 낮습니다. 영문 O와 달리 숫자 0은 양옆을 똑바로 세웠습니다.", "file": "fonts/soft-turn/SoftTurn.zip", "faces": [{"name": "Regular", "file": "fonts/soft-turn/SoftTurn-Regular.ttf", "web": "fonts/soft-turn/SoftTurn-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/soft-turn/SoftTurn.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/soft-turn/OFL.txt"}},
+  {"id": "thread-end", "name": "실매듭", "type": "손글씨", "moods": ["섬세한", "정겨운"], "features": ["매듭", "바늘땀"], "tags": ["Thread End", "수선", "공예", "도안", "한글", "영문", "OFL", "섬세한", "정겨운", "매듭", "바늘땀", "자수", "수예"], "about": "천 안쪽에서 한 땀 되돌아오는 실의 모양을 ㄴ과 ㅌ에 넣었습니다. 실 번호를 찾을 때 구별하기 쉽도록 6과 9를 살짝 열어 놓았습니다.", "file": "fonts/thread-end/ThreadEnd.zip", "faces": [{"name": "Regular", "file": "fonts/thread-end/ThreadEnd-Regular.ttf", "web": "fonts/thread-end/ThreadEnd-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/thread-end/ThreadEnd.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/thread-end/OFL.txt"}},
+  {"id": "facing-voices", "name": "양면활자", "type": "고딕", "moods": ["단정한", "지적인"], "features": ["굵기대비", "글줄"], "tags": ["Facing Voices", "대담집", "질문", "답변", "한글", "영문", "OFL", "단정한", "지적인", "굵기대비", "글줄", "대담", "인터뷰"], "about": "두 사람이 마주 앉아 대화하는 대담지용 글꼴입니다. 화자명은 짧고 단단한 Bold로, 긴 답변은 가로획을 내민 Regular로 조판할 수 있습니다.", "file": "fonts/facing-voices/FacingVoices.zip", "faces": [{"name": "Regular", "file": "fonts/facing-voices/FacingVoices-Regular.ttf", "web": "fonts/facing-voices/FacingVoices-Regular.woff2"}, {"name": "Bold", "file": "fonts/facing-voices/FacingVoices-Bold.ttf", "web": "fonts/facing-voices/FacingVoices-Bold.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/facing-voices/FacingVoices.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/facing-voices/OFL.txt"}},
+  {"id": "margin-voice", "name": "덧말", "type": "명조", "moods": ["친근한", "정겨운"], "features": ["눌러쓴", "좁은폭"], "tags": ["Margin Voice", "각주", "주석", "윗첨자", "한글", "영문", "OFL", "친근한", "정겨운", "눌러쓴", "좁은폭", "여백메모"], "about": "책 가장자리에 눌러 쓴 메모를 떠올리며 그렸습니다. ㄹ의 가로획과 ㅔ의 기둥 사이를 열고 짧은 부리를 바깥으로 뺐습니다. 윗첨자 숫자와 괄호 안에 놓이는 본문 숫자의 높이를 달리했습니다.", "file": "fonts/margin-voice/MarginVoice.zip", "faces": [{"name": "Regular", "file": "fonts/margin-voice/MarginVoice-Regular.ttf", "web": "fonts/margin-voice/MarginVoice-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/margin-voice/MarginVoice.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/margin-voice/OFL.txt"}},
+  {"id": "fold-register", "name": "접지선", "type": "제목", "moods": ["정밀한", "담백한"], "features": ["빗면", "꺾임"], "tags": ["Fold Register", "지도", "방향", "산책", "한글", "영문", "OFL", "정밀한", "담백한", "빗면", "꺾임", "길찾기"], "about": "접힌 종이처럼 모퉁이를 비스듬히 자른 지도용 글꼴입니다. ㄱ과 ㄴ은 돌아서는 안쪽을 열고, N과 W에는 방향이 바뀌는 자리에 짧은 평면을 남겼습니다.", "file": "fonts/fold-register/FoldRegister.zip", "faces": [{"name": "Regular", "file": "fonts/fold-register/FoldRegister-Regular.ttf", "web": "fonts/fold-register/FoldRegister-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/fold-register/FoldRegister.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/fold-register/OFL.txt"}},
+  {"id": "rain-column", "name": "세로비", "type": "본문", "moods": ["서정적인", "고요한"], "features": ["긴세로획", "기운가로획"], "tags": ["Rain Column", "세로쓰기", "시집", "책등", "한글", "영문", "OFL", "서정적인", "고요한", "긴세로획", "기운가로획", "비"], "about": "빗물이 유리를 따라 흐르는 모양을 세로획에 담았습니다. 살짝 들린 가로획과 물방울이 맺힌 기둥이 한 줄로 이어집니다. 세로 조판에서 두 자리 숫자는 가로 묶음으로 설정해 보세요.", "file": "fonts/rain-column/RainColumn.zip", "faces": [{"name": "Regular", "file": "fonts/rain-column/RainColumn-Regular.ttf", "web": "fonts/rain-column/RainColumn-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/rain-column/RainColumn.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/rain-column/OFL.txt"}},
   {
     id: "read-press",
     name: "신문 본문체",
     type: "명조",
-    tags: ["Read Press", "읽는 글자", "본문", "한글", "영문", "OFL", "뉴스·시사", "20"],
+    "moods": ["객관적인", "단정한"], "features": ["짧은부리", "두꺼운가로획"], tags: ["Read Press", "읽는 글자", "본문", "한글", "영문", "OFL", "뉴스·시사", "20", "객관적인", "단정한", "짧은부리", "두꺼운가로획", "신문", "기사", "다단편집"],
     about: "두 단으로 나눈 기사와 짧은 지역 소식에 맞춘 글꼴입니다. 가로획을 도톰하게 하고 부리를 짧게 다듬었습니다. ㅣ가 든 글자의 오른쪽 여백을 줄이고, 인용부호와 수치 앞뒤에는 여유를 두었습니다.",
     file: "fonts/read-press/ReadPress.zip",
     faces: [
@@ -40,7 +40,7 @@ const fonts = [
     id: "read-primer",
     name: "아동 독서체",
     type: "고딕",
-    tags: ["Read Primer", "읽는 글자", "본문", "한글", "영문", "OFL", "어린이 교재", "19"],
+    "moods": ["친근한", "밝은"], "features": ["열린자소", "또렷한받침"], tags: ["Read Primer", "읽는 글자", "본문", "한글", "영문", "OFL", "어린이 교재", "19", "친근한", "밝은", "열린자소", "또렷한받침", "어린이", "교재"],
     about: "쌍자음 사이를 벌리고 받침 위에 여백을 두었습니다. 낱자와 숫자를 동그라미 안에 넣은 학습용 기호 23자를 담았습니다.",
     file: "fonts/read-primer/ReadPrimer.zip",
     faces: [
@@ -53,7 +53,7 @@ const fonts = [
     id: "read-clarity",
     name: "고대비 접근성체",
     type: "고딕",
-    tags: ["Read Clarity", "읽는 글자", "본문", "한글", "영문", "OFL", "저시력 사용자용 UI", "18"],
+    "moods": ["선명한", "힘찬"], "features": ["굵은획", "고대비"], tags: ["Read Clarity", "읽는 글자", "본문", "한글", "영문", "OFL", "저시력 사용자용 UI", "18", "선명한", "힘찬", "굵은획", "고대비", "저시력", "접근성"],
     about: "굵은 글줄에서도 ㅎ과 숫자 8의 속을 넓게 열었습니다. 0 가운데에는 타원형 점을 찍어 영문 O와 구별했습니다.",
     file: "fonts/read-clarity/ReadClarity.zip",
     faces: [
@@ -66,7 +66,7 @@ const fonts = [
     id: "read-light",
     name: "잉크 절약체",
     type: "고딕",
-    tags: ["Read Light", "읽는 글자", "본문", "한글", "영문", "OFL", "대량 인쇄", "17"],
+    "moods": ["담백한", "가벼운"], "features": ["가는획", "단순한접합"], tags: ["Read Light", "읽는 글자", "본문", "한글", "영문", "OFL", "대량 인쇄", "17", "담백한", "가벼운", "가는획", "단순한접합", "대량인쇄", "유인물"],
     about: "얇은 획으로 인쇄물의 여백을 살렸습니다. ㄹ 가운데 획과 ㅊ의 짧은 꼭지는 주변보다 도톰하게 그렸습니다.",
     file: "fonts/read-light/ReadLight.zip",
     faces: [
@@ -79,17 +79,7 @@ const fonts = [
     "id": "cue-caption",
     "name": "화자막",
     "type": "고딕",
-    "tags": [
-      "Cue Caption",
-      "영상",
-      "자막",
-      "화자",
-      "소리",
-      "설명",
-      "방송",
-      "편집",
-      "OFL"
-    ],
+    "moods": ["담백한", "선명한"], "features": ["넓은속공간", "균일한획"], "tags": ["Cue Caption", "영상", "자막", "화자", "소리", "설명", "방송", "편집", "OFL", "담백한", "선명한", "넓은속공간", "균일한획", "유튜브", "대사"],
     "about": "대사와 소리 설명을 두 줄에 함께 쓰는 자막 서체입니다. 한글에는 넓은 속공간을 두고 숫자는 같은 폭으로 그렸습니다. 화자 구분용 꺾쇠와 대괄호, 음표와 말줄임표를 포함합니다.",
     "file": "fonts/cue-caption/CueCaption.zip",
     "faces": [
@@ -114,7 +104,7 @@ const fonts = [
     id: "read-grid",
     name: "균등 비례체",
     type: "고딕",
-    tags: ["Read Grid", "읽는 글자", "본문", "한글", "영문", "OFL", "표·행정 문서", "16"],
+    "moods": ["단정한", "정밀한"], "features": ["고정폭", "표"], tags: ["Read Grid", "읽는 글자", "본문", "한글", "영문", "OFL", "표·행정 문서", "16", "단정한", "정밀한", "고정폭", "표", "정렬", "행정문서"],
     about: "한글 한 칸과 영문·숫자 두 자리의 폭을 맞췄습니다. W의 중앙을 낮추고 I의 머리와 발은 넓혔습니다. 표에 넣을 수 있는 ☐와 ✓도 그렸습니다.",
     file: "fonts/read-grid/ReadGrid.zip",
     faces: [
@@ -123,21 +113,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-grid/ReadGrid.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-grid/OFL.txt" },
   },
-  {"id": "homeward", "name": "저녁 안부", "type": "손글씨", "tags": ["Homeward", "편지", "엽서", "붓글씨", "손편지", "OFL"], "about": "한 획 안에서 붓을 눌렀다가 가늘게 들어 올립니다. 비스듬히 흐르는 모음과 작게 감아 쓴 ㅇ을 편지 한 줄에 담았습니다.", "file": "fonts/homeward/Homeward.zip", "faces": [{"name": "Regular", "file": "fonts/homeward/Homeward.ttf", "web": "fonts/homeward/Homeward.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/homeward/Homeward.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/homeward/OFL.txt"}},
+  {"id": "homeward", "name": "저녁 안부", "type": "손글씨", "moods": ["서정적인", "따뜻한"], "features": ["필압", "기울임"], "tags": ["Homeward", "편지", "엽서", "붓글씨", "손편지", "OFL", "서정적인", "따뜻한", "필압", "기울임", "일기"], "about": "한 획 안에서 붓을 눌렀다가 가늘게 들어 올립니다. 비스듬히 흐르는 모음과 작게 감아 쓴 ㅇ을 편지 한 줄에 담았습니다.", "file": "fonts/homeward/Homeward.zip", "faces": [{"name": "Regular", "file": "fonts/homeward/Homeward.ttf", "web": "fonts/homeward/Homeward.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/homeward/Homeward.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/homeward/OFL.txt"}},
   {
     "id": "lot-price",
     "name": "묶음값",
     "type": "제목용",
-    "tags": [
-      "Lot Price",
-      "도매",
-      "가격표",
-      "묶음",
-      "단가",
-      "원화",
-      "역대비",
-      "OFL"
-    ],
+    "moods": ["강렬한", "복고풍"], "features": ["가로강조", "역대비"], "tags": ["Lot Price", "도매", "가격표", "묶음", "단가", "원화", "역대비", "OFL", "강렬한", "복고풍", "가로강조", "고정폭숫자", "시장"],
     "about": "굵은 가로획과 가는 세로획을 조합했습니다. 숫자 폭을 통일하고 천 단위 쉼표는 기준선 아래로 길게 뺐습니다. 한 상자 가격과 낱개 가격을 비교하는 표에 맞췄습니다.",
     "file": "fonts/lot-price/LotPrice.zip",
     "faces": [
@@ -162,7 +143,7 @@ const fonts = [
     id: "read-rhythm",
     name: "자연 비례체",
     type: "고딕",
-    tags: ["Read Rhythm", "읽는 글자", "본문", "한글", "영문", "OFL", "개인 블로그", "15"],
+    "moods": ["자연스러운", "편안한"], "features": ["비례폭", "글자별여백"], tags: ["Read Rhythm", "읽는 글자", "본문", "한글", "영문", "OFL", "개인 블로그", "15", "자연스러운", "편안한", "비례폭", "글자별여백", "블로그", "에세이"],
     about: "ㅣ 하나로 끝나는 글자와 그 아래 받침이 놓이는 글자의 폭을 달리했습니다. ㅘ·ㅙ·ㅚ도 각각 다른 너비로 그려 짧은 문장에 말의 리듬을 담았습니다.",
     file: "fonts/read-rhythm/ReadRhythm.zip",
     faces: [
@@ -171,21 +152,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-rhythm/ReadRhythm.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-rhythm/OFL.txt" },
   },
-  {"id": "trailmark", "name": "산행 표식", "type": "장식용", "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
+  {"id": "trailmark", "name": "산행 표식", "type": "장식용", "moods": ["힘찬", "거친"], "features": ["스텐실", "열린획"], "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL", "힘찬", "거친", "열린획", "캠핑"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
   {
     "id": "dim-note",
     "name": "치수선",
     "type": "고딕",
-    "tags": [
-      "Dim Note",
-      "도면",
-      "기계",
-      "제도",
-      "단위",
-      "공차",
-      "지름",
-      "OFL"
-    ],
+    "moods": ["정밀한", "간결한"], "features": ["가는획", "기울임"], "tags": ["Dim Note", "도면", "기계", "제도", "단위", "공차", "지름", "OFL", "정밀한", "간결한", "가는획", "기울임", "설계"],
     "about": "도면에서 치수와 부품명을 함께 쓰는 가는 오른기울임 글씨입니다. 지름 기호 ⌀는 원을 가로질러 밖으로 뻗고 숫자 0은 세로로 긴 타원입니다. ±, ×, °와 화살표를 포함합니다.",
     "file": "fonts/dim-note/DimNote.zip",
     "faces": [
@@ -210,7 +182,7 @@ const fonts = [
     id: "read-lift",
     name: "고중심 고딕",
     type: "고딕",
-    tags: ["Read Lift", "읽는 글자", "본문", "한글", "영문", "OFL", "교육 콘텐츠", "14"],
+    "moods": ["경쾌한", "밝은"], "features": ["높은중심", "짧은획"], tags: ["Read Lift", "읽는 글자", "본문", "한글", "영문", "OFL", "교육 콘텐츠", "14", "경쾌한", "밝은", "높은중심", "짧은획", "교육", "학습지"],
     about: "가로획과 영문 e의 중심을 위로 올려 질문이 경쾌하게 읽히도록 했습니다. 쌍자음 사이를 벌리고 받침의 획을 보강했습니다.",
     file: "fonts/read-lift/ReadLift.zip",
     faces: [
@@ -223,7 +195,7 @@ const fonts = [
     id: "read-ground",
     name: "저중심 고딕",
     type: "고딕",
-    tags: ["Read Ground", "읽는 글자", "본문", "한글", "영문", "OFL", "공공 안내", "13"],
+    "moods": ["안정적인", "차분한"], "features": ["저중심", "넓은받침"], tags: ["Read Ground", "읽는 글자", "본문", "한글", "영문", "OFL", "공공 안내", "13", "안정적인", "차분한", "저중심", "넓은받침", "공공안내", "표지판"],
     about: "아래로 무게를 두고 ㄴ의 바닥을 단단하게 그렸습니다. 받침 ㄹ과 ㅂ은 안쪽 획을 덜어 긴 안내문에서도 글줄 아래가 지나치게 짙어지지 않도록 했습니다.",
     file: "fonts/read-ground/ReadGround.zip",
     faces: [
@@ -232,20 +204,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-ground/ReadGround.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-ground/OFL.txt" },
   },
-  {"id": "keepsake", "name": "제비 수놓기", "type": "장식용", "tags": ["Keepsake", "자수", "십자수", "공예", "선물", "OFL"], "about": "작은 십자 땀을 이어 한글과 영문을 수놓았습니다. 직선 길이에 따라 땀 수를 고르고 사선은 실이 겹치지 않게 간격을 조절했습니다.", "file": "fonts/keepsake/Keepsake.zip", "faces": [{"name": "Regular", "file": "fonts/keepsake/Keepsake.ttf", "web": "fonts/keepsake/Keepsake.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/keepsake/Keepsake.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/keepsake/OFL.txt"}},
+  {"id": "keepsake", "name": "제비 수놓기", "type": "장식용", "moods": ["정겨운", "섬세한"], "features": ["십자수", "바늘땀"], "tags": ["Keepsake", "자수", "십자수", "공예", "선물", "OFL", "정겨운", "섬세한", "바늘땀"], "about": "작은 십자 땀을 이어 한글과 영문을 수놓았습니다. 직선 길이에 따라 땀 수를 고르고 사선은 실이 겹치지 않게 간격을 조절했습니다.", "file": "fonts/keepsake/Keepsake.zip", "faces": [{"name": "Regular", "file": "fonts/keepsake/Keepsake.ttf", "web": "fonts/keepsake/Keepsake.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/keepsake/Keepsake.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/keepsake/OFL.txt"}},
   {
     "id": "park-deck",
     "name": "주차층",
     "type": "제목용",
-    "tags": [
-      "Park Deck",
-      "주차장",
-      "층수",
-      "구역",
-      "안내",
-      "벽면",
-      "OFL"
-    ],
+    "moods": ["산업적인", "선명한"], "features": ["인라인", "속선"], "tags": ["Park Deck", "주차장", "층수", "구역", "안내", "벽면", "OFL", "산업적인", "선명한", "인라인", "속선"],
     "about": "획 안에 가느다란 빈 선을 넣은 대형 표기용 서체입니다. 획이 몰리는 작은 받침은 실선으로 전환합니다. 지하층 표시 B와 숫자 8은 왼쪽 윤곽으로 구별합니다.",
     "file": "fonts/park-deck/ParkDeck.zip",
     "faces": [
@@ -270,7 +234,7 @@ const fonts = [
     id: "read-air",
     name: "여백 본문체",
     type: "고딕",
-    tags: ["Read Air", "읽는 글자", "본문", "한글", "영문", "OFL", "명상·인문학", "12"],
+    "moods": ["고요한", "시원한"], "features": ["얇은획", "넓은속공간"], tags: ["Read Air", "읽는 글자", "본문", "한글", "영문", "OFL", "명상·인문학", "12", "고요한", "시원한", "얇은획", "넓은속공간", "인문학", "명상"],
     about: "한글의 넓은 여백을 지키며 ㅇ의 양쪽을 받쳐 주고 겹받침이 모인 부분의 먹을 덜었습니다. 영문 e의 열린 부분도 넓어졌습니다.",
     file: "fonts/read-air/ReadAir.zip",
     faces: [
@@ -279,20 +243,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-air/ReadAir.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-air/OFL.txt" },
   },
-  {"id": "bluehour", "name": "새벽관", "type": "장식용", "tags": ["BlueHour", "재즈", "네온", "야간", "라인", "공연", "OFL"], "about": "유리관 하나를 휘어 만든 네온사인처럼 ㄹ이 이어집니다. ㅂ의 가운데와 영문 E의 짧은 획은 살짝 띄워 불빛이 새어 나올 틈을 뒀습니다.", "file": "fonts/bluehour/BlueHour.zip", "faces": [{"name": "Regular", "file": "fonts/bluehour/BlueHour.ttf", "web": "fonts/bluehour/BlueHour.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bluehour/BlueHour.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bluehour/OFL.txt"}},
+  {"id": "bluehour", "name": "새벽관", "type": "장식용", "moods": ["세련된", "고요한"], "features": ["네온", "둥근끝"], "tags": ["BlueHour", "재즈", "네온", "야간", "라인", "공연", "OFL", "세련된", "고요한", "둥근끝"], "about": "유리관 하나를 휘어 만든 네온사인처럼 ㄹ이 이어집니다. ㅂ의 가운데와 영문 E의 짧은 획은 살짝 띄워 불빛이 새어 나올 틈을 뒀습니다.", "file": "fonts/bluehour/BlueHour.zip", "faces": [{"name": "Regular", "file": "fonts/bluehour/BlueHour.ttf", "web": "fonts/bluehour/BlueHour.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bluehour/BlueHour.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bluehour/OFL.txt"}},
   {
     "id": "lap-time",
     "name": "랩타임",
     "type": "제목용",
-    "tags": [
-      "Lap Time",
-      "육상",
-      "수영",
-      "기록",
-      "순위",
-      "스포츠",
-      "OFL"
-    ],
+    "moods": ["역동적인", "선명한"], "features": ["기울임", "고정폭숫자"], "tags": ["Lap Time", "육상", "수영", "기록", "순위", "스포츠", "OFL", "역동적인", "선명한", "기울임", "고정폭숫자", "기록판"],
     "about": "경기 기록판용 오른기울임 서체입니다. 숫자는 가로폭을 통일하고, 1과 7은 상단의 빗금 길이를 다르게 잡았습니다. 콜론과 소수점은 굵은 점으로 구분합니다.",
     "file": "fonts/lap-time/LapTime.zip",
     "faces": [
@@ -317,7 +273,7 @@ const fonts = [
     id: "read-compact",
     name: "고밀도 본문체",
     type: "고딕",
-    tags: ["Read Compact", "읽는 글자", "본문", "한글", "영문", "OFL", "사전·법전", "11"],
+    "moods": ["간결한", "단정한"], "features": ["좁은폭", "겹받침"], tags: ["Read Compact", "읽는 글자", "본문", "한글", "영문", "OFL", "사전·법전", "11", "간결한", "단정한", "좁은폭", "겹받침", "원문자", "고밀도", "사전", "조문", "법전"],
     about: "좁은 단에 싣는 사전 풀이와 조문을 위한 글꼴입니다. 한글 한 칸을 0.905em으로 넓히고 단어 사이를 띄웠습니다. ①부터 ⑳까지 원문자를 담았습니다.",
     file: "fonts/read-compact/ReadCompact.zip",
     faces: [
@@ -326,20 +282,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-compact/ReadCompact.zip" }, { name: "두 본문체의 A4 교정지 PDF", file: "samples/Reading-A4.pdf" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-compact/OFL.txt" },
   },
-  {"id": "bumper", "name": "풍년 목판", "type": "제목용", "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
+  {"id": "bumper", "name": "풍년 목판", "type": "제목용", "moods": ["복고풍", "정겨운"], "features": ["목판", "역대비"], "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL", "복고풍", "정겨운", "역대비", "농산물"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
   {
     "id": "trace-line",
     "name": "따라선",
     "type": "학습용",
-    "tags": [
-      "Trace Line",
-      "연습장",
-      "한글",
-      "수업",
-      "따라쓰기",
-      "점선",
-      "OFL"
-    ],
+    "moods": ["친근한", "단정한"], "features": ["점선", "둥근끝"], "tags": ["Trace Line", "연습장", "한글", "수업", "따라쓰기", "점선", "OFL", "친근한", "단정한", "둥근끝", "어린이"],
     "about": "연필로 이어 쓸 수 있게 획을 짧은 선으로 나눴습니다. 곡선과 직선의 끝은 둥글고, 소문자 a와 g는 한 층입니다. 48px 이상에서 점선이 분명하게 보입니다.",
     "file": "fonts/trace-line/TraceLine.zip",
     "faces": [
@@ -365,7 +313,7 @@ const fonts = [
     id: "read-semi-serif",
     name: "반명조 고딕",
     type: "고딕",
-    tags: ["Read Semi Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "전문 출판", "10"],
+    "moods": ["지적인", "단정한"], "features": ["반명조", "짧은부리"], tags: ["Read Semi Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "전문 출판", "10", "지적인", "단정한", "반명조", "짧은부리", "전문출판", "학술지"],
     about: "ㄱ과 ㅋ은 굽는 지점에서 끝으로 갈수록 가늘어집니다. 영문 n과 h에는 작은 받침선을 두어 도록의 한글 제목과 영문 표기가 이어지도록 했습니다.",
     file: "fonts/read-semi-serif/ReadSemiSerif.zip",
     faces: [
@@ -374,20 +322,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-semi-serif/ReadSemiSerif.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-semi-serif/OFL.txt" },
   },
-  {"id": "harbor", "name": "밤배 도트", "type": "픽셀", "tags": ["Harbor", "픽셀", "인디게임", "전광판", "도트", "OFL"], "about": "항구 불빛을 한 칸씩 켜듯 사선을 쌓았습니다. 배 시간표에 쓸 수 있게 숫자 폭을 통일하고 0에 빗금을 넣었습니다.", "file": "fonts/harbor/Harbor.zip", "faces": [{"name": "Regular", "file": "fonts/harbor/Harbor.ttf", "web": "fonts/harbor/Harbor.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/harbor/Harbor.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/harbor/OFL.txt"}},
+  {"id": "harbor", "name": "밤배 도트", "type": "픽셀", "moods": ["복고풍", "고요한"], "features": ["픽셀", "도트"], "tags": ["Harbor", "픽셀", "인디게임", "전광판", "도트", "OFL", "복고풍", "고요한", "시간표", "게임"], "about": "항구 불빛을 한 칸씩 켜듯 사선을 쌓았습니다. 배 시간표에 쓸 수 있게 숫자 폭을 통일하고 0에 빗금을 넣었습니다.", "file": "fonts/harbor/Harbor.zip", "faces": [{"name": "Regular", "file": "fonts/harbor/Harbor.ttf", "web": "fonts/harbor/Harbor.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/harbor/Harbor.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/harbor/OFL.txt"}},
   {
     "id": "crate-cut",
     "name": "상자판",
     "type": "제목용",
-    "tags": [
-      "Crate Cut",
-      "물류",
-      "포장",
-      "창고",
-      "스텐실",
-      "운송",
-      "OFL"
-    ],
+    "moods": ["산업적인", "힘찬"], "features": ["스텐실", "절개"], "tags": ["Crate Cut", "물류", "포장", "창고", "스텐실", "운송", "OFL", "산업적인", "힘찬", "절개"],
     "about": "상자 외부에 품목과 구역을 표시하는 스텐실 서체입니다. ㅁ과 ㅇ, 영문 O와 숫자 0의 윗변과 아랫변을 끊어 바탕이 보이도록 했습니다.",
     "file": "fonts/crate-cut/CrateCut.zip",
     "faces": [
@@ -412,7 +352,7 @@ const fonts = [
     id: "read-even-serif",
     name: "저대비 명조",
     type: "명조",
-    tags: ["Read Even Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "디지털 본문", "09"],
+    "moods": ["차분한", "담백한"], "features": ["저대비", "두꺼운가로획"], tags: ["Read Even Serif", "읽는 글자", "본문", "한글", "영문", "OFL", "디지털 본문", "09", "차분한", "담백한", "저대비", "두꺼운가로획", "디지털본문", "전자책"],
     about: "가는 가로획에도 힘이 남는 화면용 명조입니다. ㄹ의 세 가로획 간격을 맞추고 ㅌ의 중간 획은 짧은 부리로 맺었습니다.",
     file: "fonts/read-even-serif/ReadEvenSerif.zip",
     faces: [
@@ -421,20 +361,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-even-serif/ReadEvenSerif.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-even-serif/OFL.txt" },
   },
-  {"id": "velodrome", "name": "한 바퀴", "type": "제목용", "tags": ["Velodrome", "스포츠", "자전거", "경주", "기울임", "OFL"], "about": "트랙을 도는 자전거처럼 세로획을 앞으로 눕혔습니다. 가로획 뒤로 짧은 꼬리가 남고, ㅇ과 숫자 0은 긴 경기장을 닮았습니다.", "file": "fonts/velodrome/Velodrome.zip", "faces": [{"name": "Regular", "file": "fonts/velodrome/Velodrome.ttf", "web": "fonts/velodrome/Velodrome.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/velodrome/Velodrome.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/velodrome/OFL.txt"}},
+  {"id": "velodrome", "name": "한 바퀴", "type": "제목용", "moods": ["역동적인", "경쾌한"], "features": ["기울임", "속도감"], "tags": ["Velodrome", "스포츠", "자전거", "경주", "기울임", "OFL", "역동적인", "경쾌한", "속도감"], "about": "트랙을 도는 자전거처럼 세로획을 앞으로 눕혔습니다. 가로획 뒤로 짧은 꼬리가 남고, ㅇ과 숫자 0은 긴 경기장을 닮았습니다.", "file": "fonts/velodrome/Velodrome.zip", "faces": [{"name": "Regular", "file": "fonts/velodrome/Velodrome.ttf", "web": "fonts/velodrome/Velodrome.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/velodrome/Velodrome.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/velodrome/OFL.txt"}},
   {
     "id": "stack-index",
     "name": "서가색인",
     "type": "고딕",
-    "tags": [
-      "Stack Index",
-      "도서관",
-      "청구기호",
-      "분류번호",
-      "책등",
-      "색인",
-      "OFL"
-    ],
+    "moods": ["지적인", "단정한"], "features": ["장체", "좁은폭"], "tags": ["Stack Index", "도서관", "청구기호", "분류번호", "책등", "색인", "OFL", "지적인", "단정한", "장체", "좁은폭"],
     "about": "책등의 좁은 폭을 쓰는 세로로 긴 글자입니다. 초성 ㄱ은 왼쪽 아래로 길게 휘며 받침 ㄱ은 각을 유지합니다. 청구기호의 1에는 받침선을 넣고 I에는 위아래 가로선을 넣었습니다.",
     "file": "fonts/stack-index/StackIndex.zip",
     "faces": [
@@ -459,7 +391,7 @@ const fonts = [
     id: "read-essay",
     name: "현대 본문 명조",
     type: "명조",
-    tags: ["Read Essay", "읽는 글자", "본문", "한글", "영문", "OFL", "에세이·칼럼", "08"],
+    "moods": ["지적인", "세련된"], "features": ["짧은부리", "절제된곡선"], tags: ["Read Essay", "읽는 글자", "본문", "한글", "영문", "OFL", "에세이·칼럼", "08", "지적인", "세련된", "짧은부리", "절제된곡선", "에세이", "칼럼"],
     about: "에세이와 칼럼을 위한 본문체입니다. ㄴ은 짧은 부리로, ㅇ은 무게가 살짝 기운 곡선으로 마쳤습니다. 영문 e의 가로획과 g의 아랫부분에도 손의 방향을 남겼습니다.",
     file: "fonts/read-essay/ReadEssay.zip",
     faces: [
@@ -468,20 +400,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-essay/ReadEssay.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-essay/OFL.txt" },
   },
-  {"id": "calyx", "name": "꽃받침", "type": "명조", "tags": ["Calyx", "식물", "도감", "꽃", "잡지", "세리프", "OFL"], "about": "얇은 가로획 끝에 꽃봉오리 모양의 방점을 달았습니다. ㅅ과 ㅈ은 긴 곡선을 타고 내려오고, 영문 세로줄은 아래에서 작게 벌어집니다.", "file": "fonts/calyx/Calyx.zip", "faces": [{"name": "Regular", "file": "fonts/calyx/Calyx.ttf", "web": "fonts/calyx/Calyx.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/calyx/Calyx.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/calyx/OFL.txt"}},
+  {"id": "calyx", "name": "꽃받침", "type": "명조", "moods": ["우아한", "섬세한"], "features": ["방점", "곡선"], "tags": ["Calyx", "식물", "도감", "꽃", "잡지", "세리프", "OFL", "우아한", "섬세한", "방점", "곡선", "초대장"], "about": "얇은 가로획 끝에 꽃봉오리 모양의 방점을 달았습니다. ㅅ과 ㅈ은 긴 곡선을 타고 내려오고, 영문 세로줄은 아래에서 작게 벌어집니다.", "file": "fonts/calyx/Calyx.zip", "faces": [{"name": "Regular", "file": "fonts/calyx/Calyx.ttf", "web": "fonts/calyx/Calyx.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/calyx/Calyx.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/calyx/OFL.txt"}},
   {
     "id": "mass-dot",
     "name": "계량점",
     "type": "픽셀",
-    "tags": [
-      "Mass Dot",
-      "저울",
-      "계량",
-      "단위",
-      "LED",
-      "수치",
-      "OFL"
-    ],
+    "moods": ["정밀한", "복고풍"], "features": ["점행렬", "도트"], "tags": ["Mass Dot", "저울", "계량", "단위", "LED", "수치", "OFL", "정밀한", "복고풍", "점행렬", "도트", "숫자", "계량기"],
     "about": "계량 표시창을 위한 점행렬 서체입니다. 소수점과 쉼표의 위치를 달리하고, 숫자와 영문을 동일한 칸에 배열했습니다. kg, g, mL를 한글 품목명과 나란히 쓸 수 있습니다.",
     "file": "fonts/mass-dot/MassDot.zip",
     "faces": [
@@ -506,7 +430,7 @@ const fonts = [
     id: "read-novel",
     name: "장문 독서 명조",
     type: "명조",
-    tags: ["Read Novel", "읽는 글자", "본문", "한글", "영문", "OFL", "소설·전자책", "07"],
+    "moods": ["차분한", "고전적인"], "features": ["부리", "획대비"], tags: ["Read Novel", "읽는 글자", "본문", "한글", "영문", "OFL", "소설·전자책", "07", "차분한", "고전적인", "부리", "획대비", "소설", "전자책", "장문", "독서"],
     about: "긴 대화문에서 따옴표가 첫 글자와 마지막 글자를 가볍게 감싸도록 했습니다. 말줄임표는 글줄 가운데에 놓고 ㄴ의 끝을 붓처럼 살짝 들어 올렸습니다.",
     file: "fonts/read-novel/ReadNovel.zip",
     faces: [
@@ -515,12 +439,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-novel/ReadNovel.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-novel/OFL.txt" },
   },
-  {"id": "puddle", "name": "첨벙이", "type": "손글씨", "tags": ["Puddle", "그림책", "동요", "어린이", "그림일기", "OFL"], "about": "빗물에 발을 구를 때처럼 글자의 발끝이 살짝 들립니다. 통통한 동그라미와 아래로 휘는 영문 소문자를 함께 그렸습니다.", "file": "fonts/puddle/Puddle.zip", "faces": [{"name": "Regular", "file": "fonts/puddle/Puddle.ttf", "web": "fonts/puddle/Puddle.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/puddle/Puddle.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/puddle/OFL.txt"}},
+  {"id": "puddle", "name": "첨벙이", "type": "손글씨", "moods": ["귀여운", "발랄한"], "features": ["둥근획", "들린획끝"], "tags": ["Puddle", "그림책", "동요", "어린이", "그림일기", "OFL", "귀여운", "발랄한", "둥근획", "들린획끝", "동화"], "about": "빗물에 발을 구를 때처럼 글자의 발끝이 살짝 들립니다. 통통한 동그라미와 아래로 휘는 영문 소문자를 함께 그렸습니다.", "file": "fonts/puddle/Puddle.zip", "faces": [{"name": "Regular", "file": "fonts/puddle/Puddle.ttf", "web": "fonts/puddle/Puddle.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/puddle/Puddle.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/puddle/OFL.txt"}},
   {
     id: "read-micro",
     name: "미세 화면 고딕",
     type: "고딕",
-    tags: ["Read Micro", "읽는 글자", "본문", "한글", "영문", "OFL", "스마트워치·소형 화면", "06"],
+    "moods": ["선명한", "간결한"], "features": ["짧은획", "단순한구조"], tags: ["Read Micro", "읽는 글자", "본문", "한글", "영문", "OFL", "스마트워치·소형 화면", "06", "선명한", "간결한", "짧은획", "단순한구조", "작은화면", "스마트워치"],
     about: "작은 화면에서 획이 모이는 ㄹ과 ㅎ에 여백을 남기고, 숫자 0 가운데에 짧은 막대를 세웠습니다. 시간과 거리가 섞인 운동 기록을 위한 글꼴입니다.",
     file: "fonts/read-micro/ReadMicro.zip",
     faces: [
@@ -533,15 +457,7 @@ const fonts = [
     "id": "seat-mark",
     "name": "좌석표",
     "type": "제목용",
-    "tags": [
-      "Seat Mark",
-      "입장권",
-      "공연장",
-      "좌석",
-      "티켓",
-      "번호",
-      "OFL"
-    ],
+    "moods": ["단정한", "복고풍"], "features": ["짧은받침", "넓은받침대"], "tags": ["Seat Mark", "입장권", "공연장", "좌석", "티켓", "번호", "OFL", "단정한", "복고풍", "짧은받침", "넓은받침대"],
     "about": "짧은 받침과 넓은 가로 받침대를 붙인 입장권용 서체입니다. B는 곧은 기둥, 8은 두 개의 고리, 0은 사선으로 구분합니다. 숫자는 모두 같은 폭입니다.",
     "file": "fonts/seat-mark/SeatMark.zip",
     "faces": [
@@ -566,7 +482,7 @@ const fonts = [
     id: "read-open",
     name: "개방형 고딕",
     type: "고딕",
-    tags: ["Read Open", "읽는 글자", "본문", "한글", "영문", "OFL", "고령자용 UI", "05"],
+    "moods": ["시원한", "선명한"], "features": ["열린속공간", "넓은여백"], tags: ["Read Open", "읽는 글자", "본문", "한글", "영문", "OFL", "고령자용 UI", "05", "시원한", "선명한", "열린속공간", "넓은여백", "큰글씨", "안내"],
     about: "두 기둥이 있는 ㅐ와 ㅔ는 안쪽 간격을 넓혔습니다. ㅌ의 가운데 획은 짧게, 영문 e의 아래쪽은 더 열고 안내판용 ↔와 ↗를 더했습니다.",
     file: "fonts/read-open/ReadOpen.zip",
     faces: [
@@ -575,12 +491,12 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-open/ReadOpen.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-open/OFL.txt" },
   },
-  {"id": "interlude", "name": "막간 활자", "type": "제목용", "tags": ["Interlude", "영화", "티켓", "간판", "상영표", "OFL"], "about": "영화관 입장권에 찍힌 좁은 활자를 그렸습니다. 네모의 두 모서리를 비스듬히 잘라 내고, 영문 가로획은 허리보다 높게 올렸습니다.", "file": "fonts/interlude/Interlude.zip", "faces": [{"name": "Regular", "file": "fonts/interlude/Interlude.ttf", "web": "fonts/interlude/Interlude.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/interlude/Interlude.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/interlude/OFL.txt"}},
+  {"id": "interlude", "name": "막간 활자", "type": "제목용", "moods": ["고전적인", "세련된"], "features": ["좁은폭", "빗면"], "tags": ["Interlude", "영화", "티켓", "간판", "상영표", "OFL", "고전적인", "세련된", "좁은폭", "빗면", "입장권"], "about": "영화관 입장권에 찍힌 좁은 활자를 그렸습니다. 네모의 두 모서리를 비스듬히 잘라 내고, 영문 가로획은 허리보다 높게 올렸습니다.", "file": "fonts/interlude/Interlude.zip", "faces": [{"name": "Regular", "file": "fonts/interlude/Interlude.ttf", "web": "fonts/interlude/Interlude.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/interlude/Interlude.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/interlude/OFL.txt"}},
   {
     id: "read-precision",
     name: "정밀 고딕",
     type: "고딕",
-    tags: ["Read Precision", "읽는 글자", "본문", "한글", "영문", "OFL", "기술 문서", "04"],
+    "moods": ["정밀한", "단정한"], "features": ["균일한획", "직선"], tags: ["Read Precision", "읽는 글자", "본문", "한글", "영문", "OFL", "기술 문서", "04", "정밀한", "단정한", "균일한획", "직선", "기술문서", "매뉴얼"],
     about: "네모에 가까운 ㅇ과 수평으로 맺는 ㅌ, 작은 네모로 마친 영문 i를 조합했습니다. 기술 문서의 수식에 필요한 ≤ ≥ ≠ √ ∞를 더했습니다.",
     file: "fonts/read-precision/ReadPrecision.zip",
     faces: [
@@ -593,16 +509,7 @@ const fonts = [
     "id": "neo-mono",
     "name": "네오모노",
     "type": "고딕",
-    "tags": [
-      "Neo-Mono",
-      "개발",
-      "코딩",
-      "등폭",
-      "코드",
-      "모노스페이스",
-      "터미널",
-      "OFL"
-    ],
+    "moods": ["정밀한", "간결한"], "features": ["고정폭", "격자"], "tags": ["Neo-Mono", "개발", "코딩", "등폭", "코드", "모노스페이스", "터미널", "OFL", "정밀한", "간결한", "고정폭", "격자"],
     "about": "한글 한 글자와 영문 두 글자가 같은 너비를 차지합니다. 격자에 맞춘 획은 끝을 둥글게 마감했습니다. 숫자 0에는 사선을 긋고, 대문자 I와 소문자 l은 발 모양을 달리했습니다.",
     "file": "fonts/neo-mono/NeoMono.zip",
     "faces": [
@@ -627,7 +534,7 @@ const fonts = [
     id: "read-soft",
     name: "소프트 고딕",
     type: "고딕",
-    tags: ["Read Soft", "읽는 글자", "본문", "한글", "영문", "OFL", "일상 서비스", "03"],
+    "moods": ["부드러운", "친근한"], "features": ["둥근모서리", "유연한접합"], tags: ["Read Soft", "읽는 글자", "본문", "한글", "영문", "OFL", "일상 서비스", "03", "부드러운", "친근한", "둥근모서리", "유연한접합", "생활서비스", "UI"],
     about: "둥근 ㅁ 안팎과 살짝 휘어진 ㅅ에서 부드러운 촉감이 느껴집니다. 수건을 꺼낼 때 읽는 한 줄 알림처럼 가벼운 문장에 어울립니다.",
     file: "fonts/read-soft/ReadSoft.zip",
     faces: [
@@ -640,15 +547,7 @@ const fonts = [
     "id": "medium-scale",
     "name": "미디엄스케일",
     "type": "고딕",
-    "tags": [
-      "Medium Scale",
-      "보고서",
-      "공공문서",
-      "표",
-      "본문",
-      "숫자",
-      "OFL"
-    ],
+    "moods": ["단정한", "자연스러운"], "features": ["휘는획", "들린끝"], "tags": ["Medium Scale", "보고서", "공공문서", "표", "본문", "숫자", "OFL", "단정한", "자연스러운", "휘는획", "들린끝", "출판"],
     "about": "‘기록’의 첫 ㄱ은 안쪽으로 휘고 ‘한’의 받침 ㄴ은 오른쪽 끝에서 조금 올라갑니다. 한글의 평균 무게중심은 글자틀 아래에서 52%에 맞췄습니다. 숫자의 폭이 같아 연도별 실적을 나란히 비교하기 좋습니다.",
     "file": "fonts/medium-scale/MediumScale.zip",
     "faces": [
@@ -673,7 +572,7 @@ const fonts = [
     id: "read-humanist",
     name: "휴머니스트 고딕",
     type: "고딕",
-    tags: ["Read Humanist", "읽는 글자", "본문", "한글", "영문", "OFL", "장문 콘텐츠", "02"],
+    "moods": ["따뜻한", "자연스러운"], "features": ["열린속공간", "획변화"], tags: ["Read Humanist", "읽는 글자", "본문", "한글", "영문", "OFL", "장문 콘텐츠", "02", "따뜻한", "자연스러운", "열린속공간", "획변화", "긴글", "장문", "독서"],
     about: "걸음을 옮기듯 가볍게 뻗는 ㅅ과 기울어진 영문 e가 글줄에 리듬을 줍니다. 겹받침 사이는 더 벌렸습니다.",
     file: "fonts/read-humanist/ReadHumanist.zip",
     faces: [
@@ -686,16 +585,7 @@ const fonts = [
     "id": "planit",
     "name": "플래닛",
     "type": "고딕",
-    "tags": [
-      "Planit",
-      "스마트시티",
-      "IoT",
-      "안내",
-      "교통",
-      "원형",
-      "디지털",
-      "OFL"
-    ],
+    "moods": ["부드러운", "밝은"], "features": ["기하학", "원형"], "tags": ["Planit", "스마트시티", "IoT", "안내", "교통", "원형", "디지털", "OFL", "부드러운", "밝은", "기하학", "공원"],
     "about": "‘공원’의 초성과 받침에 원을 담고 ㄹ의 꺾임은 한 줄로 이어 그렸습니다. 획이 만나는 곳을 가늘게 다듬고 영문 n과 u에는 반원형 아치를 넣었습니다.",
     "file": "fonts/planit/Planit.zip",
     "faces": [
@@ -720,16 +610,7 @@ const fonts = [
     "id": "yul-do",
     "name": "율도",
     "type": "고딕",
-    "tags": [
-      "Yul-Do",
-      "뉴스",
-      "신문",
-      "기사",
-      "본문",
-      "속보",
-      "사선",
-      "OFL"
-    ],
+    "moods": ["단정한", "지적인"], "features": ["깎은끝", "휘는획"], "tags": ["Yul-Do", "뉴스", "신문", "기사", "본문", "속보", "사선", "OFL", "단정한", "지적인", "깎은끝", "휘는획", "편집", "책"],
     "about": "‘아침’의 세로획 끝을 오른쪽으로 깎고, ‘길’의 ㄱ은 아래로 갈수록 안쪽으로 휘게 그렸습니다. 제목에서 본문으로 크기가 바뀌어도 눈이 가로로 흐르도록 가로획을 살짝 올렸습니다.",
     "file": "fonts/yul-do/YulDo.zip",
     "faces": [
@@ -754,16 +635,7 @@ const fonts = [
     "id": "reflex",
     "name": "리플렉스",
     "type": "고딕",
-    "tags": [
-      "Reflex",
-      "Variable",
-      "가변",
-      "반응형",
-      "UI",
-      "자폭",
-      "굵기",
-      "OFL"
-    ],
+    "moods": ["미래적인", "정밀한"], "features": ["팔각형", "점있는숫자"], "tags": ["Reflex", "Variable", "가변", "반응형", "UI", "자폭", "굵기", "OFL", "미래적인", "정밀한", "팔각형", "점있는숫자", "기술"],
     "about": "팔각형 ㅇ과 O, 가운데 점이 있는 0을 그렸습니다. 굵기 300~700, 폭 86~110%에서 ㄱ의 모서리와 ㅅ·ㅈ의 안쪽 꺾임을 일정하게 유지합니다. HTML 견본에서 문장을 입력하고 두 축을 움직여 보세요.",
     "file": "fonts/reflex/Reflex.zip",
     "faces": [
@@ -792,7 +664,7 @@ const fonts = [
     id: "read-neutral",
     name: "중립 고딕",
     type: "고딕",
-    tags: ["Read Neutral", "읽는 글자", "본문", "한글", "영문", "OFL", "앱·웹 본문", "01"],
+    "moods": ["담백한", "중립적인"], "features": ["균일한획", "안정된비례"], tags: ["Read Neutral", "읽는 글자", "본문", "한글", "영문", "OFL", "앱·웹 본문", "01", "담백한", "중립적인", "균일한획", "안정된비례", "앱", "웹", "UI"],
     about: "앱과 웹의 안내 문장에 쓰는 고딕입니다. ㄱ의 굽음과 ㅏ 앞 여백을 조정하고 소문자 a를 두 층으로 그려 한영이 섞인 정류장 이름도 또렷이 읽히도록 했습니다.",
     file: "fonts/read-neutral/ReadNeutral.zip",
     faces: [
@@ -805,15 +677,7 @@ const fonts = [
     "id": "equilibrium",
     "name": "평형",
     "type": "고딕",
-    "tags": [
-      "Equilibrium",
-      "브랜딩",
-      "로고",
-      "한영병기",
-      "다국어",
-      "네오그로테스크",
-      "OFL"
-    ],
+    "moods": ["담백한", "세련된"], "features": ["균형", "혼식"], "tags": ["Equilibrium", "브랜딩", "로고", "한영병기", "다국어", "네오그로테스크", "OFL", "담백한", "세련된", "균형", "혼식", "브랜드"],
     "about": "한글과 영문으로 한 이름을 나란히 쓸 때, ‘사이’의 ㅇ과 영문 O가 같은 중심선에 놓입니다. 넓은 네모꼴과 수직으로 꺾이는 ㄱ, 끝까지 굵기를 유지하는 가로획으로 중심을 잡았습니다.",
     "file": "fonts/equilibrium/Equilibrium.zip",
     "faces": [
@@ -838,7 +702,7 @@ const fonts = [
     id: "sigma",
     name: "시그마",
     type: "고딕",
-    tags: ["Sigma", "핀테크", "데이터", "대시보드", "숫자", "고정폭 숫자", "금융", "UI", "OFL"],
+    "moods": ["정밀한", "안정적인"], "features": ["숫자정렬", "고정폭숫자"], tags: ["Sigma", "핀테크", "데이터", "대시보드", "숫자", "고정폭 숫자", "금융", "UI", "OFL", "정밀한", "안정적인", "숫자정렬", "고정폭숫자", "가계부"],
     about:
       "잔액이 바뀌어도 소수점이 같은 자리에 머뭅니다. 두 굵기에서 숫자 열 자와 더하기·빼기 기호의 폭을 같게 맞췄습니다. 한글 ㅇ의 안쪽은 모서리를 둥글린 네모로 다듬고, 숫자 0에는 영문 O와 구별되는 짧은 사선을 넣었습니다. Noto Sans KR을 바탕으로 한글 폭을 약 5.4% 줄이고 숫자를 새로 그렸습니다.",
     file: "fonts/sigma/Sigma.zip",
@@ -853,7 +717,7 @@ const fonts = [
     id: "softframe",
     name: "소프트프레임",
     type: "고딕",
-    tags: ["SoftFrame", "UI", "헬스케어", "건강", "산책", "라이프스타일", "둥근고딕", "앱", "한영", "OFL"],
+    "moods": ["부드러운", "편안한"], "features": ["둥근모서리", "직선"], tags: ["SoftFrame", "UI", "헬스케어", "건강", "산책", "라이프스타일", "둥근고딕", "앱", "한영", "OFL", "부드러운", "편안한", "둥근모서리", "직선", "모바일", "서비스"],
     about:
       "‘한 걸음’의 ㄴ과 ㄹ이 꺾이는 자리를 살짝 둥글렸습니다. 16pt에서 곧은 획 끝의 모서리 반경은 0.5pt입니다. 산책 기록과 하루의 안부를 한 화면에 담아 보세요. 영문과 숫자는 Nunito의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/softframe/SoftFrame.zip",
@@ -867,7 +731,7 @@ const fonts = [
     id: "aether",
     name: "에테르 고딕",
     type: "고딕",
-    tags: ["Aether", "UI", "가상현실", "헤드셋", "VR", "AR", "오버레이", "한영", "OFL"],
+    "moods": ["미래적인", "시원한"], "features": ["열린획", "가는틈"], tags: ["Aether", "UI", "가상현실", "헤드셋", "VR", "AR", "오버레이", "한영", "OFL", "미래적인", "시원한", "열린획", "가는틈", "우주", "과학"],
     about:
       "‘궤도’의 ㅔ와 ㅗ에서 가로획과 세로획 사이에 작은 틈을 냈습니다. ㅇ은 바깥 크기를 그대로 두고 기본 획으로 그린 원형보다 안쪽 면적을 약 15% 넓혔습니다. 반투명 화면 위에 띄우는 짧은 안내에 어울립니다. 영문과 숫자는 Space Grotesk의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/aether/Aether.zip",
@@ -881,7 +745,7 @@ const fonts = [
     id: "dotless",
     name: "도트리스",
     type: "고딕",
-    tags: ["Dotless", "UI", "스마트워치", "마이크로텍스트", "시계", "운동", "한영", "OFL"],
+    "moods": ["간결한", "담백한"], "features": ["연결획", "단순한구조"], tags: ["Dotless", "UI", "스마트워치", "마이크로텍스트", "시계", "운동", "한영", "OFL", "간결한", "담백한", "연결획", "단순한구조", "일상"],
     about:
       "‘오후’의 ㅇ과 ㅎ을 단순하게 다듬고 ㅎ의 꼭지를 가로획에 이었습니다. 글자 폭을 줄여 작은 시계 화면에 걸음 수와 시각을 나란히 담을 수 있습니다. 영문과 숫자는 Atkinson Hyperlegible의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/dotless/Dotless.zip",
@@ -895,7 +759,7 @@ const fonts = [
     id: "steelcore",
     name: "스틸코어",
     type: "고딕",
-    tags: ["SteelCore", "UI", "산업", "제조", "엔지니어링", "명판", "브랜딩", "한영", "OFL"],
+    "moods": ["산업적인", "강렬한"], "features": ["굵은획", "팔각형"], tags: ["SteelCore", "UI", "산업", "제조", "엔지니어링", "명판", "브랜딩", "한영", "OFL", "산업적인", "강렬한", "굵은획", "팔각형", "설비"],
     about:
       "‘정밀 압연’의 굵은 가로세로획과 모서리를 깎은 팔각형 ㅇ이 특징입니다. 설비 명판이나 제조사 로고에서 한글과 영문 모델 번호를 이어 써 보세요. 영문과 숫자는 Chakra Petch의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/steelcore/SteelCore.zip",
@@ -909,7 +773,7 @@ const fonts = [
     id: "centric",
     name: "센트릭",
     type: "고딕",
-    tags: ["Centric", "UI", "쇼핑몰", "가격", "결제", "전자상거래", "카탈로그", "한영", "OFL"],
+    "moods": ["단정한", "선명한"], "features": ["균등여백", "정렬"], tags: ["Centric", "UI", "쇼핑몰", "가격", "결제", "전자상거래", "카탈로그", "한영", "OFL", "단정한", "선명한", "균등여백", "정렬", "상품명", "쇼핑"],
     about:
       "ㄹ의 두 칸과 ㅂ의 위아래 여백을 각각 같은 높이로 나눴습니다. 상품명과 원화 가격, 할인 금액이 함께 놓이는 주문 내역을 떠올리며 그렸습니다. 영문과 숫자는 Inter의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/centric/Centric.zip",
@@ -923,7 +787,7 @@ const fonts = [
     id: "nouvelle",
     name: "누벨",
     type: "고딕",
-    tags: ["Nouvelle", "UI", "미술관", "전시", "아카이브", "예술", "가는고딕", "한영", "OFL"],
+    "moods": ["세련된", "시원한"], "features": ["넓은폭", "저대비"], tags: ["Nouvelle", "UI", "미술관", "전시", "아카이브", "예술", "가는고딕", "한영", "OFL", "세련된", "시원한", "넓은폭", "저대비", "포스터"],
     about:
       "넓은 글자 폭에 가로획과 세로획의 굵기를 거의 같게 맞췄습니다. 전시 제목부터 작은 영문 작가명까지 차분한 리듬으로 이어집니다. 영문과 숫자는 Raleway의 크기와 위치를 한글에 맞춰 조정했습니다.",
     file: "fonts/nouvelle/Nouvelle.zip",
@@ -937,7 +801,7 @@ const fonts = [
     id: "hexa-lattice",
     name: "육각 격자체",
     type: "제목용",
-    tags: ["Hexa Lattice", "육각형", "결정", "과학", "소재공학", "재료공학", "그래핀", "한글", "영문", "OFL"],
+    "moods": ["미래적인", "정밀한"], "features": ["육각형", "기하학"], tags: ["Hexa Lattice", "육각형", "결정", "과학", "소재공학", "재료공학", "그래핀", "한글", "영문", "OFL", "미래적인", "정밀한", "기하학", "기술"],
     about:
       "‘원자’의 ㅇ은 양옆이 뾰족하고 ‘아’의 ㅇ은 위아래가 뾰족합니다. 자리에 따라 육각형을 돌려 글자 안의 여백을 살렸습니다. 영문 O와 숫자 0에도 같은 각도를 쓰고 0에는 작은 점을 찍었습니다. 과학 잡지 표지와 재료공학 발표 제목에 어울립니다.",
     file: "fonts/hexa-lattice/HexaLattice-Regular.ttf",
@@ -951,7 +815,7 @@ const fonts = [
     id: "padonal",
     name: "파도날",
     type: "제목용",
-    tags: ["Padonal", "파도", "바다", "여름", "포스터", "앨범", "표지", "물결", "한글", "영문"],
+    "moods": ["역동적인", "강렬한"], "features": ["굴곡", "파도"], tags: ["Padonal", "파도", "바다", "여름", "포스터", "앨범", "표지", "물결", "한글", "영문", "역동적인", "강렬한", "굴곡", "공연", "음악"],
     about:
       "‘파’의 두 기둥은 허리가 잘록하고, ‘도’의 가로획은 파도처럼 끝에서 솟아오릅니다. 한글 ㅇ과 영문 O 안에는 비스듬한 잎 모양이 남습니다. 포스터나 앨범 표지에 48px 이상으로 크게 써 보세요.",
     file: "fonts/padonal/Padonal.ttf",
@@ -965,7 +829,7 @@ const fonts = [
     id: "yeoul-letter-flow",
     name: "여울편지 이음",
     type: "손글씨",
-    tags: ["Yeoul Letter Flow", "여울편지", "필기체", "흘림체", "편지", "청첩장", "결혼식", "초대장", "연결체", "영문"],
+    "moods": ["서정적인", "따뜻한"], "features": ["이음선", "흘림"], tags: ["Yeoul Letter Flow", "여울편지", "필기체", "흘림체", "편지", "청첩장", "결혼식", "초대장", "연결체", "영문", "서정적인", "따뜻한", "이음선", "흘림", "손편지"],
     about:
       "‘우리’의 ㅜ 끝에서 가는 선이 올라와 다음 글자의 ㄹ에 닿습니다. 겹받침 뒤에서는 펜을 들어 글자의 경계를 남겼습니다. 청첩장에 나란히 적는 한글 이름과 영문 이름을 같은 펜으로 그렸습니다. OpenType을 지원하는 앱에서 기본 자간으로 써 보세요.",
     file: "fonts/yeoul-letter-flow/YeoulLetterFlow-Regular.ttf",
@@ -978,7 +842,7 @@ const fonts = [
     id: "cheolgak02",
     name: "철각 02",
     type: "고딕",
-    tags: ["철각", "Cheolgak", "산업", "군용", "장비", "명판", "안내판", "표지판", "등폭 숫자", "한영", "제목용"],
+    "moods": ["산업적인", "힘찬"], "features": ["모서리절삭", "각진획"], tags: ["철각", "Cheolgak", "산업", "군용", "장비", "명판", "안내판", "표지판", "등폭 숫자", "한영", "제목용", "산업적인", "힘찬", "모서리절삭", "각진획", "번호", "표지"],
     about:
       "철판 모서리를 깎듯 ㅇ의 오른쪽 위와 왼쪽 아래에 빗면을 냈습니다. 장비 번호를 한눈에 읽을 수 있도록 숫자 폭을 맞추고 0에 사선을 그었습니다. 큰 표지에는 Bold를, 작은 명판에는 Regular를 써 보세요.",
     file: "fonts/cheolgak02/Cheolgak02.zip",
@@ -993,7 +857,7 @@ const fonts = [
     id: "yeoun",
     name: "여운 디스플레이",
     type: "제목용",
-    tags: ["여운", "Yeoun Display", "명조", "부리", "세리프", "로고", "브랜드", "향수", "패키지", "가는 획", "한글", "영문"],
+    "moods": ["우아한", "고요한"], "features": ["가는가로획", "타원"], tags: ["여운", "Yeoun Display", "명조", "부리", "세리프", "로고", "브랜드", "향수", "패키지", "가는 획", "한글", "영문", "우아한", "고요한", "가는가로획", "타원", "공예"],
     about:
       "가는 가로획 끝을 살짝 들어 올리고, ㅇ은 곁에 오는 모음과 받침에 맞춰 폭과 높이를 다듬었습니다. 한글과 영문을 함께 쓰는 로고나 향수 라벨에 어울립니다. 글자 사이를 조금 띄워 보세요.",
     file: "fonts/yeoun/YeounDisplay-Regular.otf",
@@ -1006,7 +870,7 @@ const fonts = [
     id: "pyeonsim",
     name: "편심",
     type: "제목용",
-    tags: ["Pyeonsim", "전시", "현대미술", "포스터", "비대칭", "실험", "한글", "영문"],
+    "moods": ["실험적인", "강렬한"], "features": ["비대칭", "두꺼운하단"], tags: ["Pyeonsim", "전시", "현대미술", "포스터", "비대칭", "실험", "한글", "영문", "실험적인", "강렬한", "두꺼운하단"],
     about:
       "ㅇ의 속을 오른쪽 위로 밀고 세로획은 아래로 갈수록 넓게 그렸습니다. 전시 포스터처럼 제목을 크게 놓으면 글자마다 무게가 다른 쪽으로 기우는 모습이 드러납니다.",
     file: "fonts/pyeonsim/Pyeonsim.ttf",
@@ -1019,7 +883,7 @@ const fonts = [
     id: "onmaru-beonjim",
     name: "온마루 번짐",
     type: "붓글씨",
-    tags: ["온마루", "붓", "먹", "한식당", "간판", "서예", "한글", "캘리그래피", "Onmaru Beonjim"],
+    "moods": ["정겨운", "강렬한"], "features": ["번짐", "먹물"], tags: ["온마루", "붓", "먹", "한식당", "간판", "서예", "한글", "캘리그래피", "Onmaru Beonjim", "정겨운", "강렬한", "번짐", "먹물", "음식점"],
     about:
       "붓을 꾹 누른 자리에 먹이 번지고, 붓을 들어 올린 자리에는 종이의 흰 결이 남습니다. 한식당의 간판이나 큰 제목에 어울립니다. 컬러 글꼴을 지원하는 앱에서 먹의 농담까지 볼 수 있습니다.",
     file: "fonts/onmaru-beonjim/Onmaru-Beonjim.ttf",
@@ -1033,7 +897,7 @@ const fonts = [
     id: "onmaru-galpil",
     name: "온마루 갈필",
     type: "붓글씨",
-    tags: ["온마루", "붓", "마른 붓", "갈필", "간판", "포스터", "메뉴판", "서예", "캘리그래피", "Onmaru Galpil"],
+    "moods": ["거친", "힘찬"], "features": ["갈필", "붓결"], tags: ["온마루", "붓", "마른 붓", "갈필", "간판", "포스터", "메뉴판", "서예", "캘리그래피", "Onmaru Galpil", "거친", "힘찬", "붓결", "전통"],
     about:
       "먹이 마른 붓을 한 번에 긋듯, 획 끝이 가느다란 여러 갈래로 갈라집니다. 글자색을 자유롭게 바꿀 수 있어 짙은 바탕의 간판과 포스터에도 잘 어울립니다.",
     file: "fonts/onmaru-galpil/Onmaru-Galpil.ttf",
@@ -1046,7 +910,7 @@ const fonts = [
     id: "danrak",
     name: "단락",
     type: "제목용",
-    tags: ["DANRAK", "게임", "사이버펑크", "절단획", "모듈", "고딕", "SF", "타이틀", "HUD", "한글", "영문"],
+    "moods": ["미래적인", "역동적인"], "features": ["사선", "절개"], tags: ["DANRAK", "게임", "사이버펑크", "절단획", "모듈", "고딕", "SF", "타이틀", "HUD", "한글", "영문", "미래적인", "역동적인", "사선", "절개"],
     about:
       "사선으로 획을 나눈 Cut은 게임 타이틀에, 획을 이어 그린 Core는 메뉴와 자막에 어울립니다. 한글 11,172자를 담고, 시간이 바뀌어도 타이머가 흔들리지 않도록 숫자 폭을 맞췄습니다.",
     file: "fonts/danrak/DANRAK-1.1.zip",
@@ -1062,7 +926,7 @@ const fonts = [
     id: "byeolbit16",
     name: "별빛 16",
     type: "픽셀",
-    tags: ["별빛", "Byeolbit 16", "한글", "레트로", "게임", "도트", "비트맵", "Pixel", "Bitmap", "RPG"],
+    "moods": ["귀여운", "복고풍"], "features": ["픽셀", "16비트"], tags: ["별빛", "Byeolbit 16", "한글", "레트로", "게임", "도트", "비트맵", "Pixel", "Bitmap", "RPG", "귀여운", "복고풍", "픽셀", "16비트", "대화창"],
     about:
       "레트로 게임의 대화창과 메뉴를 위해 한 픽셀씩 그린 글꼴입니다. 한글 한 칸에 영문 두 글자가 딱 맞아요. 16·32·48px에서 획이 또렷합니다.",
     file: "fonts/byeolbit16/Byeolbit16.ttf",
@@ -1081,7 +945,7 @@ const fonts = [
     id: "onmaru",
     name: "온마루 본문",
     type: "고딕",
-    tags: ["본문", "책", "교과서", "깔끔한", "읽기", "교육", "산세리프", "Onmaru Text"],
+    "moods": ["편안한", "담백한"], "features": ["자소간격", "또렷한받침"], tags: ["본문", "책", "교과서", "깔끔한", "읽기", "교육", "산세리프", "Onmaru Text", "편안한", "담백한", "자소간격", "또렷한받침", "과학", "장문", "독서"],
     about:
       "작은 글씨에서도 복잡한 받침을 읽기 쉽게 획 사이를 다듬은 본문용 고딕입니다. 교과서와 긴 글에 어울립니다.",
     file: "fonts/onmaru/Onmaru-Fonts.zip",
@@ -1104,7 +968,7 @@ const fonts = [
     id: "banggeut",
     name: "방긋체",
     type: "손글씨",
-    tags: ["방긋", "귀여운", "편지", "둥근", "포스터", "제목", "손글씨", "카드", "Banggeut"],
+    "moods": ["귀여운", "친근한"], "features": ["둥근획", "손글씨"], tags: ["방긋", "귀여운", "편지", "둥근", "포스터", "제목", "손글씨", "카드", "Banggeut", "친근한", "둥근획", "인사말"],
     about:
       "웃는 입꼬리처럼 획이 살짝 휘어지는 손글씨입니다. 짧은 인사말이나 카드에 따뜻한 표정을 더해 보세요.",
     file: "fonts/banggeut/Banggeut-Regular.ttf",

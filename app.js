@@ -410,7 +410,9 @@ function fontCard(font) {
     open.append(image);
     article.append(open);
   }
-  article.append(body, foot);
+  article.append(body);
+  if (layout !== "lines" && font.moods) article.append(tagList(font));
+  article.append(foot);
   return article;
 }
 // A paragraph at reading size comes first for the text families.
@@ -472,7 +474,7 @@ function details(font) {
   readingProof(font);
   $("#font-title").textContent = font.name;
   const box = $("#description");
-  box.replaceChildren(el("p", "", font.about));
+  box.replaceChildren(el("p", "", font.about), tagList(font, true));
   if (font.preview) box.append(link("픽셀 크기별로 써 보기 →", font.preview));
   const portfolio = photos.get(font.id);
   if (portfolio.length) {
@@ -536,6 +538,39 @@ const initials = (s) =>
     /[가-힣]/g,
     (c) => "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"[Math.floor((c.charCodeAt(0) - 44032) / 588)],
   );
+// Mood is independent of the existing type category and search query.
+const moodChoice = el("select", "mood-choice");
+moodChoice.id = "mood";
+moodChoice.setAttribute("aria-label", "미감으로 찾기");
+moodChoice.add(new Option("모든 분위기", ""));
+const palette = new Set(fonts.flatMap(f => f.moods || []));
+for (const m of [...palette].sort((a,b) => a.localeCompare(b,"ko"))) {
+  moodChoice.add(new Option(m, m));
+}
+$(".options").prepend(moodChoice);
+function tagList(font, detail = false) {
+  const box = el("div", "font-tags");
+  const labels = [...new Set([...(font.moods || []), ...(font.features || []),
+    ...(detail ? font.tags.filter(t => !["OFL","한글","영문",font.type].includes(t) && !/^\d+$/.test(t)) : [])])];
+  for (const tag of (detail ? labels : labels.slice(0,3))) {
+    const displayed = ({"넓은속공간":"넓은 속공간","고정폭숫자":"고정폭 숫자","가벼운획":"가벼운 획","둥근끝":"둥근 끝","조밀한획":"조밀한 획","넓은폭":"넓은 폭","좁은폭":"좁은 폭","짧은부리":"짧은 부리","세로획이굵은":"세로획이 굵은","균형잡힌":"균형 잡힌","정확한숫자":"정확한 숫자"})[tag] || tag;
+    const item = action(displayed, () => {
+      if (detail) $("#detail").close();
+      const isMood = palette.has(tag);
+      moodChoice.value = isMood ? tag : "";
+      query.value = isMood ? "" : tag;
+      category = "";
+      page = 1;
+      render();
+      $(".toolbar").scrollIntoView({block:"start"});
+      (isMood ? moodChoice : query).focus({preventScroll:true});
+    });
+    item.setAttribute("aria-label", displayed + " 글꼴 찾기");
+    if (palette.has(tag)) item.className = "tone";
+    box.append(item);
+  }
+  return box;
+}
 const index = new Map(
   fonts.map((f) => [
     f.id,
@@ -588,7 +623,8 @@ function render() {
     const font = getFont(item);
     if (section === "saved" && !saved.has(font.id)) return false;
     if (gallery && !wall.include(item)) return false;
-    if (category && font.type !== category) return false;
+    if (category && (font.type === '제목' ? '제목용' : font.type) !== category) return false;
+    if (moodChoice.value && !(font.moods || font.tags).includes(moodChoice.value)) return false;
     const haystack = index.get(font.id) + (gallery ? "|" + clean(item.title) : "");
     return words.every((w) => haystack.includes(w));
   });
@@ -622,6 +658,7 @@ function render() {
   paginate(total);
 }
 function resetFilter() {
+  moodChoice.value = "";
   category = "";
   query.value = "";
   page = 1;
@@ -636,9 +673,9 @@ function route() {
   hero.classList.remove("docked");
   hero.hidden = section === "gallery";
   wall.mode(hero.hidden);
-  query.placeholder = section === "gallery" ? "견본 제목, 글꼴 검색" : "글꼴 이름, 용도, 초성 검색";
+  query.placeholder = section === "gallery" ? "견본 제목, 분위기, 글꼴 검색" : "이름, 분위기, 용도, 초성 검색";
   const types = new Set(
-    (section === "gallery" ? pictures.map((p) => p.font) : fonts).map((f) => f.type),
+    (section === "gallery" ? pictures.map((p) => p.font) : fonts).map((f) => f.type === '제목' ? '제목용' : f.type),
   );
   $("#filters").replaceChildren(
     ...["", ...types].map((type) => {
@@ -657,7 +694,7 @@ function route() {
   const font = location.hash.startsWith("#font/") && byId.get(location.hash.slice(6));
   if (font) details(font);
 }
-query.oninput = $("#order").onchange = () => {
+moodChoice.onchange = query.oninput = $("#order").onchange = () => {
   page = 1;
   render();
 };

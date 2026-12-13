@@ -1132,3 +1132,16 @@ html:has(#try:not([hidden])) {
     font-size: 16px;
   }
 }
+
+.mood-choice { font:inherit; font-size:14px; border:1px solid #d4dad7; background:white; color:#233430; border-radius:9px; padding:8px; max-width:9em; min-height:40px; cursor:pointer }
+.font-tags { display:flex; flex-wrap:wrap; gap:4px 7px; align-items:center; margin:0 0 12px; text-align:left }
+.font-tags button { font-size:13px; color:#565b65; background:#f3f4f6; border-radius:6px; padding:5px 8px; line-height:1.4; min-height:29px; overflow-wrap:anywhere }
+.font-tags .tone { color:#254b40; background:#edf4ef }
+.font-tags button:hover, .font-tags button:focus-visible { color:#fff; background:#245448 }
+#description .font-tags { margin:12px 0 20px; }
+.night .card .font-tags button { color:#f3f4f5; background:#373c42 }
+.night .card .font-tags .tone { background:#304940; color:#d8f8ea }
+@media(max-width:580px) {
+  .toolbar .options { width:100%; justify-content:flex-end; flex-wrap:wrap; gap:9px }
+  .mood-choice { margin-right:auto; font-size:13px; padding:6px; }
+}
