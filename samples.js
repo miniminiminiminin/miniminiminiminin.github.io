@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "덧말", "title": "다시 읽은 곳", "src": "samples/MarginVoice.webp"},
+  {"font": "덧말", "title": "주 번호 13과 18", "src": "samples/MarginVoice-proof.webp"},
   {"font": "접지선", "title": "왼쪽은 소금밭", "src": "samples/FoldRegister.webp"},
   {"font": "접지선", "title": "동쪽과 서쪽", "src": "samples/FoldRegister-proof.webp"},
   {"font": "세로비", "title": "비가 그친 뒤에도", "src": "samples/RainColumn.webp"},
