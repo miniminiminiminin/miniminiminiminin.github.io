@@ -37,7 +37,7 @@ const samples = [
   {"font": "첨벙이", "title": "비가 더 왔으면!", "src": "samples/Puddle.webp"},
   {font:"미세 화면 고딕",title:"한 바퀴 더",src:"samples/ReadMicro.webp"},
   {"font": "좌석표", "title": "실내경기장 입장권", "src": "samples/seat-mark.webp"},
-  {font:"개방형 고딕",title:"어디로 가시나요?",src:"samples/ReadOpen.webp"},
+  {font:"개방형 고딕",title:"열람실로 가는 길",src:"samples/ReadOpen.webp"},
   {"font": "막간 활자", "title": "마지막 상영", "src": "samples/Interlude.webp"},
   {font:"정밀 고딕",title:"정밀한 차이",src:"samples/ReadPrecision.webp"},
   {"font": "네오모노", "title": "도시 이름으로 맞춰 보는 코드 열", "src": "samples/neo-mono.webp"},

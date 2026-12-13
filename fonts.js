@@ -545,7 +545,7 @@ const fonts = [
     name: "개방형 고딕",
     type: "고딕",
     tags: ["Read Open", "읽는 글자", "본문", "한글", "영문", "OFL", "고령자용 UI", "05"],
-    about: "모음과 받침 사이를 넓히고 받침 ㅇ의 속을 키웠습니다. 고령자용 화면을 염두에 두고 글자 사이에도 여유를 뒀습니다.",
+    about: "두 기둥이 있는 ㅐ와 ㅔ는 안쪽 간격을 넓혔습니다. ㅌ의 가운데 획은 짧게, 영문 e의 아래쪽은 더 열고 안내판용 ↔와 ↗를 더했습니다.",
     file: "fonts/read-open/ReadOpen.zip",
     faces: [
       { name: "Regular", file: "fonts/read-open/ReadOpen-Regular.ttf", web: "fonts/read-open/ReadOpen-Regular.woff2" },
