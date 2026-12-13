@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "눈금컵", "title": "물을 더하다", "src": "samples/MeasureCup.webp"},
+  {"font": "눈금컵", "title": "0.05와 0.5", "src": "samples/MeasureCup-proof.webp"},
   {"font": "작별붓", "title": "다시 만날 봄", "src": "samples/LastStroke.webp"},
   {"font": "작별붓", "title": "봄·빛·곁", "src": "samples/LastStroke-proof.webp"},
   {"font": "눈밭연필", "title": "발이 쏙 빠졌어!", "src": "samples/PowderPencil.webp"},
