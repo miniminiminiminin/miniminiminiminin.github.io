@@ -50,6 +50,16 @@ const thumbnails = {
     "width": 640,
     "height": 351
   },
+  "samples/NameBeside.webp": {
+    "file": "thumbs/bcee59796c4f8ec0.webp",
+    "width": 640,
+    "height": 360
+  },
+  "samples/NameBeside-proof.webp": {
+    "file": "thumbs/ff86bf7083c343f6.webp",
+    "width": 640,
+    "height": 360
+  },
   "samples/SoriSnap.webp": {
     "file": "thumbs/096aa7b7f45a1789.webp",
     "width": 640,
