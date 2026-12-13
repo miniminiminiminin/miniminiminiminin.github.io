@@ -499,7 +499,7 @@ const fonts = [
     name: "미세 화면 고딕",
     type: "고딕",
     tags: ["Read Micro", "읽는 글자", "본문", "한글", "영문", "OFL", "스마트워치·소형 화면", "06"],
-    about: "작은 화면에 맞춰 ㄱ의 꺾임을 직각으로 단순화했습니다. ㅎ과 ㄹ의 가로획을 덜어 내고 영문 소문자의 몸통을 높였습니다.",
+    about: "작은 화면에서 획이 모이는 ㄹ과 ㅎ에 여백을 남기고, 숫자 0 가운데에 짧은 막대를 세웠습니다. 시간과 거리가 섞인 운동 기록을 위한 글꼴입니다.",
     file: "fonts/read-micro/ReadMicro.zip",
     faces: [
       { name: "Regular", file: "fonts/read-micro/ReadMicro-Regular.ttf", web: "fonts/read-micro/ReadMicro-Regular.woff2" },

@@ -181,9 +181,9 @@ const thumbnails = {
     "height": 800
   },
   "samples/ReadMicro.webp": {
-    "file": "thumbs/893de40350c65f62.webp",
+    "file": "thumbs/dc6c1fe16117bb1f.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/seat-mark.webp": {
     "file": "thumbs/5c64a38902e44ae3.webp",
