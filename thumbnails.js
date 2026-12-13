@@ -360,6 +360,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-trace-line.webp": {
+    "file": "thumbs/097f406f1203364d.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/trace-line.webp": {
     "file": "thumbs/250d0c78fb1e0ca4.webp",
     "width": 640,

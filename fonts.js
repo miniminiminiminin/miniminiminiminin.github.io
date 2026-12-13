@@ -351,7 +351,8 @@ const fonts = [
       {
         "name": "설치용·웹폰트·라이선스 ZIP",
         "file": "fonts/trace-line/TraceLine.zip"
-      }
+      },
+      { "name": "한글과 숫자 쓰기 A4 연습장 PDF", "file": "samples/Trace-A4.pdf" }
     ],
     "license": {
       "name": "SIL Open Font License 1.1",
