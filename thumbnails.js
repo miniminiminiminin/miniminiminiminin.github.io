@@ -531,7 +531,7 @@ const thumbnails = {
     "height": 800
   },
   "samples/ReadPrecision.webp": {
-    "file": "thumbs/84eaeb918b275f21.webp",
+    "file": "thumbs/e8e1709cb380ebeb.webp",
     "width": 640,
     "height": 427
   },
