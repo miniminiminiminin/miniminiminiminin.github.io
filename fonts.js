@@ -16,7 +16,7 @@ const fonts = [
     name: "신문 본문체",
     type: "명조",
     tags: ["Read Press", "읽는 글자", "본문", "한글", "영문", "OFL", "뉴스·시사", "20"],
-    about: "좁은 신문 단에 맞춘 명조입니다. 세로로 긴 글자에 굵은 기둥과 짧은 부리를 붙이고 ㄹ과 ㅌ의 가로획 사이를 벌렸습니다.",
+    about: "좁은 신문 단에 맞춘 부리 글꼴입니다. 받침 ㄹ의 두 칸을 고르게 나누고 숫자와 쉼표, 퍼센트 기호 양옆에는 여유를 더했습니다.",
     file: "fonts/read-press/ReadPress.zip",
     faces: [
       { name: "Regular", file: "fonts/read-press/ReadPress-Regular.ttf", web: "fonts/read-press/ReadPress-Regular.woff2" },

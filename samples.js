@@ -21,7 +21,7 @@ const samples = [
   {"font": "접지선", "title": "동쪽과 서쪽", "src": "samples/FoldRegister-proof.webp"},
   {"font": "세로비", "title": "비가 그친 뒤에도", "src": "samples/RainColumn.webp"},
   {"font": "세로비", "title": "물, 잎, 빗방울.", "src": "samples/RainColumn-proof.webp"},
-  {font:"신문 본문체",title:"골목에 돌아온 책방",src:"samples/ReadPress.webp"},
+  {font:"신문 본문체",title:"우산 하나가 지나간 골목",src:"samples/ReadPress.webp"},
   {font:"아동 독서체",title:"토끼가 키운 꽃",src:"samples/ReadPrimer.webp"},
   {font:"고대비 접근성체",title:"시청 앞 환승 안내",src:"samples/ReadClarity.webp"},
   {font:"잉크 절약체",title:"종이 정원",src:"samples/ReadLight.webp"},
