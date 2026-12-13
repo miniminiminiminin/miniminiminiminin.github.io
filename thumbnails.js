@@ -166,9 +166,9 @@ const thumbnails = {
     "height": 467
   },
   "samples/ReadEssay.webp": {
-    "file": "thumbs/40db1de1801a200b.webp",
+    "file": "thumbs/f0585ba5e50b7c49.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/Calyx.webp": {
     "file": "thumbs/1710e709b226b62b.webp",

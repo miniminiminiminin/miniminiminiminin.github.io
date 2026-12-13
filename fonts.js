@@ -439,7 +439,7 @@ const fonts = [
     name: "현대 본문 명조",
     type: "명조",
     tags: ["Read Essay", "읽는 글자", "본문", "한글", "영문", "OFL", "에세이·칼럼", "08"],
-    about: "가로획 끝의 부리를 줄이고 ㅇ을 세로로 길게 다듬었습니다. 글줄이 가볍게 이어지도록 ㅅ의 키도 조금 낮췄습니다.",
+    about: "에세이와 칼럼을 위한 본문체입니다. ㄴ은 짧은 부리로, ㅇ은 무게가 살짝 기운 곡선으로 마쳤습니다. 영문 e의 가로획과 g의 아랫부분에도 손의 방향을 남겼습니다.",
     file: "fonts/read-essay/ReadEssay.zip",
     faces: [
       { name: "Regular", file: "fonts/read-essay/ReadEssay-Regular.ttf", web: "fonts/read-essay/ReadEssay-Regular.woff2" },

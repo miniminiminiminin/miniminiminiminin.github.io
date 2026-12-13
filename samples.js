@@ -32,7 +32,7 @@ const samples = [
   {font:"저대비 명조",title:"밤의 독서실",src:"samples/ReadEvenSerif.webp"},
   {"font": "한 바퀴", "title": "한 바퀴 더", "src": "samples/Velodrome.webp"},
   {"font": "서가색인", "title": "분류번호와 서명", "src": "samples/stack-index.webp"},
-  {font:"현대 본문 명조",title:"나의 작은 활자들",src:"samples/ReadEssay.webp"},
+  {font:"현대 본문 명조",title:"연필의 말투",src:"samples/ReadEssay.webp"},
   {"font": "꽃받침", "title": "꽃이 지는 순서", "src": "samples/Calyx.webp"},
   {"font": "계량점", "title": "계량대 순중량과 용기 중량", "src": "samples/mass-dot.webp"},
   {font:"장문 독서 명조",title:"물가의 작은 불빛",src:"samples/ReadNovel.webp"},
