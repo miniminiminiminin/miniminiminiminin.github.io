@@ -416,7 +416,7 @@ const thumbnails = {
     "height": 385
   },
   "samples/ReadCompact.webp": {
-    "file": "thumbs/1ea63b6d8ee67e6c.webp",
+    "file": "thumbs/58c4652c70a6aa2c.webp",
     "width": 640,
     "height": 427
   },
