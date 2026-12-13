@@ -99,7 +99,7 @@ const fonts = [
     name: "균등 비례체",
     type: "고딕",
     tags: ["Read Grid", "읽는 글자", "본문", "한글", "영문", "OFL", "표·행정 문서", "16"],
-    about: "한글 한 칸과 영문·숫자 두 칸의 폭을 맞췄습니다. 글자쌍에 따른 간격 보정을 꺼서 표에서 같은 자릿수끼리 맞춰 쓸 수 있습니다.",
+    about: "한글 한 칸과 영문·숫자 두 자리의 폭을 맞췄습니다. W의 중앙을 낮추고 I의 머리와 발은 넓혔습니다. 표에 넣을 수 있는 ☐와 ✓도 그렸습니다.",
     file: "fonts/read-grid/ReadGrid.zip",
     faces: [
       { name: "Regular", file: "fonts/read-grid/ReadGrid-Regular.ttf", web: "fonts/read-grid/ReadGrid-Regular.woff2" },

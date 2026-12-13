@@ -96,9 +96,9 @@ const thumbnails = {
     "height": 360
   },
   "samples/ReadGrid.webp": {
-    "file": "thumbs/486debddbc6c3c7a.webp",
+    "file": "thumbs/da7747953672e96e.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/Homeward.webp": {
     "file": "thumbs/c9d5d27688af69c1.webp",
