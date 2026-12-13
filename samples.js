@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "소리딱", "title": "마지막 한 알까지 팡!", "src": "samples/SoriSnap.webp"},
+  {"font": "소리딱", "title": "쿵! 팡! 와르르…", "src": "samples/SoriSnap-proof.webp"},
   {"font": "나란장", "title": "이달의 잔액", "src": "samples/LedgerPair.webp"},
   {"font": "나란장", "title": "괄호와 빼기 부호", "src": "samples/LedgerPair-proof.webp"},
   {"font": "눈금컵", "title": "물을 더하다", "src": "samples/MeasureCup.webp"},
