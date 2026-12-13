@@ -535,8 +535,13 @@ const thumbnails = {
     "width": 640,
     "height": 492
   },
+  "samples/Edition-reflex.webp": {
+    "file": "thumbs/f4cd113c1f8c1073.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/reflex.webp": {
-    "file": "thumbs/085110e872bd2ed9.webp",
+    "file": "thumbs/b38dfd514c6f8a48.webp",
     "width": 640,
     "height": 448
   },
