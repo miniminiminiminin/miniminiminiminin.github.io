@@ -1,5 +1,6 @@
 // 새 글꼴은 맨 앞에 추가합니다. id는 보관함과 공유 링크에 쓰이므로 바꾸지 않습니다.
 const fonts = [
+  {"id": "fold-register", "name": "접지선", "type": "제목", "tags": ["Fold Register", "지도", "방향", "산책", "한글", "영문", "OFL"], "about": "접힌 종이처럼 모퉁이를 비스듬히 자른 지도용 글꼴입니다. ㄱ과 ㄴ은 돌아서는 안쪽을 열고, N과 W에는 방향이 바뀌는 자리에 짧은 평면을 남겼습니다.", "file": "fonts/fold-register/FoldRegister.zip", "faces": [{"name": "Regular", "file": "fonts/fold-register/FoldRegister-Regular.ttf", "web": "fonts/fold-register/FoldRegister-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/fold-register/FoldRegister.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/fold-register/OFL.txt"}},
   {"id": "rain-column", "name": "세로비", "type": "본문", "tags": ["Rain Column", "세로쓰기", "시집", "책등", "한글", "영문", "OFL"], "about": "빗물이 유리를 따라 흐르는 모양을 세로획에 담았습니다. 살짝 들린 가로획과 물방울이 맺힌 기둥이 한 줄로 이어집니다. 세로 조판에서 두 자리 숫자는 가로 묶음으로 설정해 보세요.", "file": "fonts/rain-column/RainColumn.zip", "faces": [{"name": "Regular", "file": "fonts/rain-column/RainColumn-Regular.ttf", "web": "fonts/rain-column/RainColumn-Regular.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/rain-column/RainColumn.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/rain-column/OFL.txt"}},
   {
     id: "read-press",
