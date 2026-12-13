@@ -260,7 +260,11 @@ function getFace(font) {
   }
   const key = "preview-" + font.id + "-" + index;
   if (!loads.has(key)) {
-    const resource = new FontFace(key, 'url("' + encodeURI(src) + '")');
+    // Each re-typeset cover carries the release's content hash.
+    const first = photos.get(font.id)?.[0];
+    const version = first && typeof thumbnails !== "undefined" && thumbnails[first.src]?.file;
+    const url = encodeURI(src) + (version ? "?v=" + version.split("/").pop().split(".")[0] : "");
+    const resource = new FontFace(key, 'url("' + url + '")');
     loads.set(
       key,
       resource.load().then((loaded) => {

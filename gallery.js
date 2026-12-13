@@ -204,7 +204,8 @@ function createGallery() {
       font = item.font;
     const img = $("#original");
     img.alt = item.title;
-    img.src = $("#take-image").href = item.src;
+    const revision = media[item.src]?.file;
+    img.src = $("#take-image").href = item.src + (revision ? "?v=" + revision.split("/").pop().split(".")[0] : "");
     $("#caption").textContent = item.title;
     $("#byline").textContent = font.name + "  ·  " + font.faces[weights.get(font.id) || 0].name;
     $("#take-font").href = font.file;
