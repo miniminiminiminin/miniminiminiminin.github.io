@@ -486,7 +486,7 @@ const fonts = [
     name: "장문 독서 명조",
     type: "명조",
     tags: ["Read Novel", "읽는 글자", "본문", "한글", "영문", "OFL", "소설·전자책", "07"],
-    about: "가는 가로획과 굵은 세로획을 짝지었습니다. ㄴ이 꺾여 나가는 자리에 부리를 두고 긴 문장에서 겹모음이 든 글자의 폭을 조금 넓혔습니다.",
+    about: "긴 대화문에서 따옴표가 첫 글자와 마지막 글자를 가볍게 감싸도록 했습니다. 말줄임표는 글줄 가운데에 놓고 ㄴ의 끝을 붓처럼 살짝 들어 올렸습니다.",
     file: "fonts/read-novel/ReadNovel.zip",
     faces: [
       { name: "Regular", file: "fonts/read-novel/ReadNovel-Regular.ttf", web: "fonts/read-novel/ReadNovel-Regular.woff2" },

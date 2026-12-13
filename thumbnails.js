@@ -181,9 +181,9 @@ const thumbnails = {
     "height": 383
   },
   "samples/ReadNovel.webp": {
-    "file": "thumbs/df5b15c2c627095b.webp",
+    "file": "thumbs/f02f036935f6151c.webp",
     "width": 640,
-    "height": 424
+    "height": 427
   },
   "samples/Puddle.webp": {
     "file": "thumbs/ca403c61f3fb630c.webp",
