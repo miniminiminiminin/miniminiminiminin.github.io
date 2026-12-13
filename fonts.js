@@ -40,7 +40,7 @@ const fonts = [
     name: "고대비 접근성체",
     type: "고딕",
     tags: ["Read Clarity", "읽는 글자", "본문", "한글", "영문", "OFL", "저시력 사용자용 UI", "18"],
-    about: "굵은 획과 넓은 글자 칸을 함께 썼습니다. 숫자 0의 점, 대문자 I의 가로획, 소문자 l의 굽은 끝을 서로 다르게 그렸습니다.",
+    about: "굵은 글줄에서도 ㅎ과 숫자 8의 속을 넓게 열었습니다. 0 가운데에는 타원형 점을 찍어 영문 O와 구별했습니다.",
     file: "fonts/read-clarity/ReadClarity.zip",
     faces: [
       { name: "Regular", file: "fonts/read-clarity/ReadClarity-Regular.ttf", web: "fonts/read-clarity/ReadClarity-Regular.woff2" },
