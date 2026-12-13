@@ -475,6 +475,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-velodrome.webp": {
+    "file": "thumbs/37f35676079c9b75.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/Velodrome.webp": {
     "file": "thumbs/ee70aed3d0d324d6.webp",
     "width": 640,

@@ -94,6 +94,7 @@ const samples = [
   {"font": "밤배 도트", "title": "섬으로 가는 밤배", "src": "samples/Harbor.webp"},
   {"font": "상자판", "title": "부품 상자 적재 표기", "src": "samples/crate-cut.webp"},
   {font:"저대비 명조",title:"밤의 독서실",src:"samples/ReadEvenSerif.webp"},
+  {"font": "한 바퀴", "title": "마지막 한 바퀴", "src": "samples/Edition-velodrome.webp"},
   {"font": "한 바퀴", "title": "한 바퀴 더", "src": "samples/Velodrome.webp"},
   {"font": "서가색인", "title": "분류번호와 서명", "src": "samples/stack-index.webp"},
   {font:"현대 본문 명조",title:"연필의 말투",src:"samples/ReadEssay.webp"},
