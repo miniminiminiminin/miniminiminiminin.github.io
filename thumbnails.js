@@ -191,12 +191,12 @@ const thumbnails = {
     "height": 324
   },
   "samples/Wicklight.webp": {
-    "file": "thumbs/ba798596ac9694dc.webp",
+    "file": "thumbs/d60b9144a795712f.webp",
     "width": 640,
     "height": 421
   },
   "samples/Wicklight-proof.webp": {
-    "file": "thumbs/2c719d26cc9b9fef.webp",
+    "file": "thumbs/1460ba8a865db8f6.webp",
     "width": 640,
     "height": 401
   },
