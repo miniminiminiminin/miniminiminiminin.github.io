@@ -375,6 +375,11 @@ const thumbnails = {
     "width": 640,
     "height": 427
   },
+  "samples/Edition-harbor.webp": {
+    "file": "thumbs/32c707d500103cff.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/Harbor.webp": {
     "file": "thumbs/4676c062fd62222a.webp",
     "width": 640,
