@@ -31,12 +31,12 @@ const thumbnails = {
     "height": 371
   },
   "samples/TalkTurn.webp": {
-    "file": "thumbs/480fce7d27722d1d.webp",
+    "file": "thumbs/0d3195ce491ad5c0.webp",
     "width": 640,
     "height": 360
   },
   "samples/TalkTurn-proof.webp": {
-    "file": "thumbs/1702466fa3107f0b.webp",
+    "file": "thumbs/cc02b8f3fed0fac8.webp",
     "width": 640,
     "height": 360
   },
