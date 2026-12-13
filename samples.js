@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "말차례", "title": "— 오늘도 걸어갈까?", "src": "samples/TalkTurn.webp"},
+  {"font": "말차례", "title": "— 오늘도 걸어갈까?", "src": "samples/TalkTurn-proof.webp"},
   {"font": "갈림별", "title": "북쪽 하늘", "src": "samples/StarSplit.webp"},
   {"font": "갈림별", "title": "지금 몇 시야?", "src": "samples/StarSplit-proof.webp"},
   {"font": "소리딱", "title": "마지막 한 알까지 팡!", "src": "samples/SoriSnap.webp"},
