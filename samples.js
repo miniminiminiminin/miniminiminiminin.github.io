@@ -41,6 +41,7 @@ const samples = [
   {font:"자연 비례체",title:"토요일의 부엌",src:"samples/ReadRhythm.webp"},
   {"font": "산행 표식", "title": "해 뜨기 전 1.8 km", "src": "samples/Edition-trailmark.webp"},
   {"font": "산행 표식", "title": "능선 산악회", "src": "samples/Trailmark.webp"},
+  {"font": "치수선", "title": "합판 의자 분해도", "src": "samples/Edition-dim-note.webp"},
   {"font": "치수선", "title": "판재 치수와 구멍 간격", "src": "samples/dim-note.webp"},
   {font:"고중심 고딕",title:"구름은 어디서 올까?",src:"samples/ReadLift.webp"},
   {font:"저중심 고딕",title:"광장으로 가는 길",src:"samples/ReadGround.webp"},

@@ -210,6 +210,11 @@ const thumbnails = {
     "width": 640,
     "height": 800
   },
+  "samples/Edition-dim-note.webp": {
+    "file": "thumbs/32532873eb1e8058.webp",
+    "width": 640,
+    "height": 427
+  },
   "samples/dim-note.webp": {
     "file": "thumbs/2c87578eb5cdc426.webp",
     "width": 640,
