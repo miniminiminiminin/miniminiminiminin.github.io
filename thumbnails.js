@@ -41,12 +41,12 @@ const thumbnails = {
     "height": 360
   },
   "samples/StarSplit.webp": {
-    "file": "thumbs/7c5d8ba2060d1564.webp",
+    "file": "thumbs/318b8274355d38c3.webp",
     "width": 640,
     "height": 375
   },
   "samples/StarSplit-proof.webp": {
-    "file": "thumbs/ee8779d94de49cfa.webp",
+    "file": "thumbs/f3f2e5175b4543de.webp",
     "width": 640,
     "height": 351
   },
