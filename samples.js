@@ -22,7 +22,7 @@ const samples = [
   {font:"자연 비례체",title:"토요일의 부엌",src:"samples/ReadRhythm.webp"},
   {"font": "산행 표식", "title": "능선 산악회", "src": "samples/Trailmark.webp"},
   {"font": "치수선", "title": "판재 치수와 구멍 간격", "src": "samples/dim-note.webp"},
-  {font:"고중심 고딕",title:"물방울의 여행",src:"samples/ReadLift.webp"},
+  {font:"고중심 고딕",title:"구름은 어디서 올까?",src:"samples/ReadLift.webp"},
   {font:"저중심 고딕",title:"광장으로 가는 길",src:"samples/ReadGround.webp"},
   {"font": "제비 수놓기", "title": "봄을 수놓다", "src": "samples/Keepsake.webp"},
   {"font": "주차층", "title": "주차 위치 안내", "src": "samples/park-deck.webp"},

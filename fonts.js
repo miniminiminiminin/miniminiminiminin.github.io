@@ -194,7 +194,7 @@ const fonts = [
     name: "고중심 고딕",
     type: "고딕",
     tags: ["Read Lift", "읽는 글자", "본문", "한글", "영문", "OFL", "교육 콘텐츠", "14"],
-    about: "모음의 짧은 획을 위로 올리고 초성을 받침보다 굵게 그렸습니다. 교재의 짧은 질문과 설명을 나란히 놓고 읽어 보세요.",
+    about: "가로획과 영문 e의 중심을 위로 올려 질문이 경쾌하게 읽히도록 했습니다. 쌍자음 사이를 벌리고 받침의 획을 보강했습니다.",
     file: "fonts/read-lift/ReadLift.zip",
     faces: [
       { name: "Regular", file: "fonts/read-lift/ReadLift-Regular.ttf", web: "fonts/read-lift/ReadLift-Regular.woff2" },
