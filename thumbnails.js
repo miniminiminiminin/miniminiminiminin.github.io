@@ -121,12 +121,12 @@ const thumbnails = {
     "height": 297
   },
   "samples/LadleNote.webp": {
-    "file": "thumbs/d7ca4a611504237d.webp",
+    "file": "thumbs/00224615e2637d8f.webp",
     "width": 640,
     "height": 369
   },
   "samples/LadleNote-proof.webp": {
-    "file": "thumbs/b82d38fbcff6bd59.webp",
+    "file": "thumbs/9ba88ed4fc4f9950.webp",
     "width": 640,
     "height": 321
   },
