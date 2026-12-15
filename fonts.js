@@ -146,7 +146,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-grid/ReadGrid.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-grid/OFL.txt" },
   },
-  {"id": "homeward", "name": "저녁 안부", "type": "손글씨", "moods": ["서정적인", "따뜻한"], "features": ["필압", "기울임"], "tags": ["Homeward", "편지", "엽서", "붓글씨", "손편지", "OFL", "서정적인", "따뜻한", "필압", "기울임", "일기"], "about": "한 획 안에서 붓을 눌렀다가 가늘게 들어 올립니다. 비스듬히 흐르는 모음과 작게 감아 쓴 ㅇ을 편지 한 줄에 담았습니다.", "file": "fonts/homeward/Homeward.zip", "faces": [{"name": "Regular", "file": "fonts/homeward/Homeward.ttf", "web": "fonts/homeward/Homeward.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/homeward/Homeward.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/homeward/OFL.txt"}},
+  {"id": "homeward", "revision": "f2f215ea790f", "name": "저녁 안부", "type": "손글씨", "moods": ["서정적인", "따뜻한"], "features": ["필압", "기울임"], "tags": ["Homeward", "편지", "엽서", "붓글씨", "손편지", "OFL", "서정적인", "따뜻한", "필압", "기울임", "일기"], "about": "한 획 안에서 붓을 눌렀다가 가늘게 들어 올립니다. 비스듬히 흐르는 모음과 작게 감아 쓴 ㅇ을 편지 한 줄에 담았습니다.", "file": "fonts/homeward/Homeward.zip", "faces": [{"name": "Regular", "file": "fonts/homeward/Homeward.ttf", "web": "fonts/homeward/Homeward.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/homeward/Homeward.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/homeward/OFL.txt"}},
   {
     "id": "lot-price",
     "name": "묶음값",
