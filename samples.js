@@ -42,6 +42,7 @@ const samples = [
   {"font": "극장1920", "title": "청춘의 극장", "src": "samples/Forms-geukjang1920.webp"},
   {"font": "극장1920", "title": "극장1920", "src": "samples/Geukjang1920.webp"},
   {"font": "극장1920", "title": "극장1920", "src": "samples/Geukjang1920-proof.webp"},
+  {"font": "금박활자", "title": "첫 번째 장", "src": "samples/Forms-geumbak-hwalja.webp"},
   {"font": "금박활자", "title": "금박활자", "src": "samples/GeumbakHwalja.webp"},
   {"font": "금박활자", "title": "금박활자", "src": "samples/GeumbakHwalja-proof.webp"},
   {"font": "긴장선", "title": "긴장선", "src": "samples/Ginjangseon.webp"},

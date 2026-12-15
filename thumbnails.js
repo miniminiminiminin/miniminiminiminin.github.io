@@ -969,5 +969,10 @@ const thumbnails = {
     "file": "thumbs/2fb26161c4be20a2.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-geumbak-hwalja.webp": {
+    "file": "thumbs/81d837016370d3a1.webp",
+    "width": 640,
+    "height": 394
   }
 };
