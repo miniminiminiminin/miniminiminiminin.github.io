@@ -1039,5 +1039,10 @@ const thumbnails = {
     "file": "thumbs/926d579f59f857b4.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-breath-mark.webp": {
+    "file": "thumbs/98fc87c86a51a941.webp",
+    "width": 640,
+    "height": 394
   }
 };
