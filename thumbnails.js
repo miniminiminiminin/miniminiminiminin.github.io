@@ -1004,5 +1004,10 @@ const thumbnails = {
     "file": "thumbs/470dea62811004dc.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-jedo.webp": {
+    "file": "thumbs/1022112043b2622d.webp",
+    "width": 640,
+    "height": 394
   }
 };

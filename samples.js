@@ -63,6 +63,7 @@ const samples = [
   {"font": "HPY 자막선", "title": "첫 장면의 대사", "src": "samples/Forms-hpy-jamakseon.webp"},
   {"font": "HPY 자막선", "title": "HPY 자막선", "src": "samples/HPYJamakseon.webp"},
   {"font": "HPY 자막선", "title": "HPY 자막선", "src": "samples/HPYJamakseon-proof.webp"},
+  {"font": "HPY 제도", "title": "연간 실적 보고", "src": "samples/Forms-hpy-jedo.webp"},
   {"font": "HPY 제도", "title": "HPY 제도", "src": "samples/HPYJedo.webp"},
   {"font": "HPY 제도", "title": "HPY 제도", "src": "samples/HPYJedo-proof.webp"},
   {"font": "HPY 매듭결", "title": "HPY 매듭결", "src": "samples/HPYMaedeupgyeol.webp"},
