@@ -125,6 +125,7 @@ const samples = [
   {"font": "모래톱", "title": "그해 여름의 파도", "src": "samples/Forms-moraetop-inlet.webp"},
   {"font": "모래톱", "title": "물이 빠진 자리", "src": "samples/MoraetopInlet.webp"},
   {"font": "모래톱", "title": "해안에서 읽는 글자", "src": "samples/MoraetopInlet-proof.webp"},
+  {"font": "차광막", "title": "골목 끝 가게", "src": "samples/Forms-shade-cloth.webp"},
   {"font": "차광막", "title": "참외가 왔어요", "src": "samples/ShadeCloth.webp"},
   {"font": "차광막", "title": "한낮의 가격표", "src": "samples/ShadeCloth-proof.webp"},
   {"font": "철판소리", "title": "한 번 더 울려", "src": "samples/SheetEcho.webp"},
