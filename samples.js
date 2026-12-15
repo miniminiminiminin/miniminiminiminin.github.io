@@ -1,6 +1,6 @@
 const samples = [
-  {"font": "온칸 Sans", "title": "결제 전에 한 번 더", "src": "samples/OnkanSans.webp"},
-  {"font": "온칸 Sans", "title": "다음 열차는 08:06에 출발합니다.", "src": "samples/OnkanBoard.webp"},
+  {"font": "온칸 Sans", "title": "결제 전에 한 번 더", "src": "samples/OnkanSans-110.webp"},
+  {"font": "온칸 Sans", "title": "다음 열차는 08:06에 출발합니다.", "src": "samples/OnkanBoard-110.webp"},
   {"font": "말끝증발", "title": "다 해놨…는데요.", "src": "samples/BalkakFade.webp"},
   {"font": "영업미소", "title": "어서 오세요!", "src": "samples/BalkakSmile.webp"},
   {"font": "이악물음", "title": "네, 알겠습니다.", "src": "samples/BalkakClench.webp"},

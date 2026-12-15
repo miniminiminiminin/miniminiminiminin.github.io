@@ -426,7 +426,7 @@ function readingProof(font) {
   $("#reading-proof")?.remove();
   const art = $("#art");
   art.classList.remove("folded");
-  if (!font.id.startsWith("read-")) return;
+  if (!font.id.startsWith("read-") && font.id !== "onkan-sans") return;
   const dictionary = "갈피 [명사] 겹쳐 놓은 종이나 책장 사이. 책갈피에 붉은 단풍잎을 끼워 두었다.\n\n갈피를 잡다　일의 흐름이나 사정을 알아차리다. 처음에는 막막했지만 기록을 날짜별로 늘어놓으니 조금씩 갈피가 잡혔다.";
   const article = "동네 극장이 8년 만에 문을 열었다. 첫 상영은 오전 10시였지만, 매표소 앞에는 이른 아침부터 줄이 늘어섰다.\n\n골목 건너편에서 빵집을 하는 주인은 “영화가 끝나면 다들 이쪽으로 오거든요. 오늘은 반죽을 두 번 더 했어요”라며 웃었다.";
   const prose = "새벽에 비가 그쳤다. 마당에 나가 보니 밤새 떨어진 살구가 돌계단 아래에 수북했다. 그중에 가장 노란 것을 하나 집어 소매에 문질렀다.\n\n옆집 대문이 열렸다. 바구니를 든 아이가 고개를 내밀었다. “우리 집 나무에서도 이쪽으로 떨어졌을까요?”";
@@ -438,7 +438,7 @@ function readingProof(font) {
   panel.id = "reading-proof";
   panel.setAttribute("aria-label", "본문 크기로 읽어 보기");
   for (const id of Object.keys(types)) kind.add(new Option(id, id));
-  kind.value = defaults[font.id.slice(5)] || "산문";
+  kind.value = font.id === "onkan-sans" ? "안내문" : (defaults[font.id.slice(5)] || "산문");
   if (font.id !== "read-compact") types["조문 예시"] = clause.replace("①", "(1)").replace("②", "(2)");
   kind.setAttribute("aria-label", "본문 종류");
   const text = el("div", "reading-text", types[kind.value]);
