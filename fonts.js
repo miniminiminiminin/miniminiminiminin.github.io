@@ -315,7 +315,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-compact/ReadCompact.zip" }, { name: "두 본문체의 A4 교정지 PDF", file: "samples/Reading-A4.pdf" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-compact/OFL.txt" },
   },
-  {"id": "bumper", "name": "풍년 목판", "type": "제목용", "moods": ["복고풍", "정겨운"], "features": ["목판", "역대비"], "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL", "복고풍", "정겨운", "역대비", "농산물"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
+  {"id": "bumper", "revision": "25957d0442eb", "name": "풍년 목판", "type": "제목용", "moods": ["복고풍", "정겨운"], "features": ["목판", "역대비"], "tags": ["Bumper", "간판", "시장", "목판", "포장", "레트로", "OFL", "복고풍", "정겨운", "역대비", "농산물"], "about": "시장 과일 상자의 상표처럼 가로획에 힘을 실었습니다. 칼이 닿는 모서리를 삐뚤게 깎고, ㅁ과 영문 A는 아래쪽이 넓게 벌어집니다.", "file": "fonts/bumper/Bumper.zip", "faces": [{"name": "Regular", "file": "fonts/bumper/Bumper.ttf", "web": "fonts/bumper/Bumper.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bumper/Bumper.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bumper/OFL.txt"}},
   {
     "id": "trace-line",
     "name": "따라선",
