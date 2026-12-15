@@ -1009,5 +1009,10 @@ const thumbnails = {
     "file": "thumbs/1022112043b2622d.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-maedeupgyeol.webp": {
+    "file": "thumbs/8f9780c407af2b0b.webp",
+    "width": 640,
+    "height": 394
   }
 };
