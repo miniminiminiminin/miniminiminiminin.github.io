@@ -237,7 +237,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-ground/ReadGround.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-ground/OFL.txt" },
   },
-  {"id": "keepsake", "name": "제비 수놓기", "type": "장식용", "moods": ["정겨운", "섬세한"], "features": ["십자수", "바늘땀"], "tags": ["Keepsake", "자수", "십자수", "공예", "선물", "OFL", "정겨운", "섬세한", "바늘땀"], "about": "작은 십자 땀을 이어 한글과 영문을 수놓았습니다. 직선 길이에 따라 땀 수를 고르고 사선은 실이 겹치지 않게 간격을 조절했습니다.", "file": "fonts/keepsake/Keepsake.zip", "faces": [{"name": "Regular", "file": "fonts/keepsake/Keepsake.ttf", "web": "fonts/keepsake/Keepsake.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/keepsake/Keepsake.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/keepsake/OFL.txt"}},
+  {"id": "keepsake", "revision": "98532b328585", "name": "제비 수놓기", "type": "장식용", "moods": ["정겨운", "섬세한"], "features": ["십자수", "바늘땀"], "tags": ["Keepsake", "자수", "십자수", "공예", "선물", "OFL", "정겨운", "섬세한", "바늘땀"], "about": "작은 십자 땀을 이어 한글과 영문을 수놓았습니다. 직선 길이에 따라 땀 수를 고르고 사선은 실이 겹치지 않게 간격을 조절했습니다.", "file": "fonts/keepsake/Keepsake.zip", "faces": [{"name": "Regular", "file": "fonts/keepsake/Keepsake.ttf", "web": "fonts/keepsake/Keepsake.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/keepsake/Keepsake.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/keepsake/OFL.txt"}},
   {
     "id": "park-deck",
     "name": "주차층",
