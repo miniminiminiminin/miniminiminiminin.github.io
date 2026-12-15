@@ -154,6 +154,7 @@ const samples = [
   {"font": "화자막", "title": "막차에서 들은 말", "src": "samples/Edition-cue-caption.webp"},
   {"font": "화자막", "title": "대사와 소리 설명", "src": "samples/cue-caption.webp"},
   {font:"균등 비례체",title:"열람실 이용표",src:"samples/ReadGrid.webp"},
+  {"font": "저녁 안부", "title": "그곳은 어떤가요", "src": "samples/Forms-homeward.webp"},
   {"font": "저녁 안부", "title": "불 켜진 집", "src": "samples/Edition-homeward.webp"},
   {"font": "저녁 안부", "title": "밥은 먹었어?", "src": "samples/Homeward.webp"},
   {"font": "묶음값", "title": "수박 세 쪽에 얼마?", "src": "samples/Edition-lot-price.webp"},
