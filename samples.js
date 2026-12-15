@@ -33,6 +33,7 @@ const samples = [
   {"font": "방긋 나이테", "title": "한 해의 나이", "src": "samples/Forms-naite.webp"},
   {"font": "방긋 나이테", "title": "나무의 결을 따라 마음이 자란다.", "src": "samples/BanggeutNaite.webp"},
   {"font": "방긋 나이테", "title": "나무의 결을 따라 마음이 자란다.", "src": "samples/BanggeutNaite-proof.webp"},
+  {"font": "방긋 엮음", "title": "비단 한 필", "src": "samples/Forms-banggeut-yeokkeum.webp"},
   {"font": "방긋 엮음", "title": "한 올의 마음을 곱게 엮다.", "src": "samples/BanggeutYeokkeum.webp"},
   {"font": "방긋 엮음", "title": "한 올의 마음을 곱게 엮다.", "src": "samples/BanggeutYeokkeum-proof.webp"},
   {"font": "방긋 영사", "title": "흔들리는 장면에도 작은 빛은 남는다.", "src": "samples/BanggeutYeongsa.webp"},

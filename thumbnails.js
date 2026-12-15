@@ -954,5 +954,10 @@ const thumbnails = {
     "file": "thumbs/f7d55c610a43e7c4.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-banggeut-yeokkeum.webp": {
+    "file": "thumbs/6799ccbcf26a8f5a.webp",
+    "width": 640,
+    "height": 394
   }
 };
