@@ -1059,5 +1059,10 @@ const thumbnails = {
     "file": "thumbs/60415bdee1550123.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-soft-turn.webp": {
+    "file": "thumbs/94dd6bc8702b891d.webp",
+    "width": 640,
+    "height": 394
   }
 };
