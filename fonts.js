@@ -276,7 +276,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-air/ReadAir.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-air/OFL.txt" },
   },
-  {"id": "bluehour", "name": "새벽관", "type": "장식용", "moods": ["세련된", "고요한"], "features": ["네온", "둥근끝"], "tags": ["BlueHour", "재즈", "네온", "야간", "라인", "공연", "OFL", "세련된", "고요한", "둥근끝"], "about": "유리관 하나를 휘어 만든 네온사인처럼 ㄹ이 이어집니다. ㅂ의 가운데와 영문 E의 짧은 획은 살짝 띄워 불빛이 새어 나올 틈을 뒀습니다.", "file": "fonts/bluehour/BlueHour.zip", "faces": [{"name": "Regular", "file": "fonts/bluehour/BlueHour.ttf", "web": "fonts/bluehour/BlueHour.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bluehour/BlueHour.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bluehour/OFL.txt"}},
+  {"id": "bluehour", "revision": "eab6d5d3a7a2", "name": "새벽관", "type": "장식용", "moods": ["세련된", "고요한"], "features": ["네온", "둥근끝"], "tags": ["BlueHour", "재즈", "네온", "야간", "라인", "공연", "OFL", "세련된", "고요한", "둥근끝"], "about": "유리관 하나를 휘어 만든 네온사인처럼 ㄹ이 이어집니다. ㅂ의 가운데와 영문 E의 짧은 획은 살짝 띄워 불빛이 새어 나올 틈을 뒀습니다.", "file": "fonts/bluehour/BlueHour.zip", "faces": [{"name": "Regular", "file": "fonts/bluehour/BlueHour.ttf", "web": "fonts/bluehour/BlueHour.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/bluehour/BlueHour.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/bluehour/OFL.txt"}},
   {
     "id": "lap-time",
     "name": "랩타임",
