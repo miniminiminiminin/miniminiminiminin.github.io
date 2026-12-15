@@ -51,6 +51,7 @@ const samples = [
   {"font": "HPY 계기", "title": "분기별 변동", "src": "samples/Forms-hpy-gyegi.webp"},
   {"font": "HPY 계기", "title": "HPY 계기", "src": "samples/HPYGyegi.webp"},
   {"font": "HPY 계기", "title": "HPY 계기", "src": "samples/HPYGyegi-proof.webp"},
+  {"font": "HPY 격자", "title": "변수와 함수", "src": "samples/Forms-hpy-gyeokja.webp"},
   {"font": "HPY 격자", "title": "HPY 격자", "src": "samples/HpyGyeokja.webp"},
   {"font": "HPY 격자", "title": "HPY 격자", "src": "samples/HpyGyeokja-proof.webp"},
   {"font": "HPY 활판", "title": "HPY 활판", "src": "samples/HPYHwalpan.webp"},
