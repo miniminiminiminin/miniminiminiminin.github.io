@@ -27,6 +27,7 @@ const samples = [
   {"font": "방긋 밀랍", "title": "오래된 봉인", "src": "samples/Forms-banggeut-millap.webp"},
   {"font": "방긋 밀랍", "title": "고요한 밤, 밀랍에 맺힌 빛.", "src": "samples/BanggeutMillap.webp"},
   {"font": "방긋 밀랍", "title": "고요한 밤, 밀랍에 맺힌 빛.", "src": "samples/BanggeutMillap-proof.webp"},
+  {"font": "방긋 몽돌", "title": "천 개의 작은 돌", "src": "samples/Forms-banggeut-mongdol.webp"},
   {"font": "방긋 몽돌", "title": "젖은 모래 위에 동그란 마음을 남겨요.", "src": "samples/BanggeutMongdol.webp"},
   {"font": "방긋 몽돌", "title": "젖은 모래 위에 동그란 마음을 남겨요.", "src": "samples/BanggeutMongdol-proof.webp"},
   {"font": "방긋 나이테", "title": "나무의 결을 따라 마음이 자란다.", "src": "samples/BanggeutNaite.webp"},
