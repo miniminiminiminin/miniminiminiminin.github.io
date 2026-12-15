@@ -1044,5 +1044,10 @@ const thumbnails = {
     "file": "thumbs/98fc87c86a51a941.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-wicklight.webp": {
+    "file": "thumbs/afb3d92da43e3ed3.webp",
+    "width": 640,
+    "height": 394
   }
 };
