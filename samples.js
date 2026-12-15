@@ -24,6 +24,7 @@ const samples = [
   {"font": "방긋 주물", "title": "단단한 표면", "src": "samples/Forms-banggeut-jumul.webp"},
   {"font": "방긋 주물", "title": "차갑게 굳어도 중심은 단단하게.", "src": "samples/BanggeutJumul.webp"},
   {"font": "방긋 주물", "title": "차갑게 굳어도 중심은 단단하게.", "src": "samples/BanggeutJumul-proof.webp"},
+  {"font": "방긋 밀랍", "title": "오래된 봉인", "src": "samples/Forms-banggeut-millap.webp"},
   {"font": "방긋 밀랍", "title": "고요한 밤, 밀랍에 맺힌 빛.", "src": "samples/BanggeutMillap.webp"},
   {"font": "방긋 밀랍", "title": "고요한 밤, 밀랍에 맺힌 빛.", "src": "samples/BanggeutMillap-proof.webp"},
   {"font": "방긋 몽돌", "title": "젖은 모래 위에 동그란 마음을 남겨요.", "src": "samples/BanggeutMongdol.webp"},
