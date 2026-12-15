@@ -18,6 +18,7 @@ const samples = [
   {"font": "방긋 저기압", "title": "번지는 먹구름", "src": "samples/Forms-banggeut-jeogiap.webp"},
   {"font": "방긋 저기압", "title": "비가 내려도 마음은 이곳에.", "src": "samples/BanggeutJeogiap.webp"},
   {"font": "방긋 저기압", "title": "비가 내려도 마음은 이곳에.", "src": "samples/BanggeutJeogiap-proof.webp"},
+  {"font": "방긋 접힘", "title": "편지 한 장의 각도", "src": "samples/Forms-banggeut-jeophim.webp"},
   {"font": "방긋 접힘", "title": "종이를 접으면 작은 음악이 피어난다.", "src": "samples/BanggeutJeophim.webp"},
   {"font": "방긋 접힘", "title": "종이를 접으면 작은 음악이 피어난다.", "src": "samples/BanggeutJeophim-proof.webp"},
   {"font": "방긋 주물", "title": "차갑게 굳어도 중심은 단단하게.", "src": "samples/BanggeutJumul.webp"},
