@@ -144,6 +144,7 @@ const samples = [
   {"font": "덧말", "title": "주 번호 13과 18", "src": "samples/MarginVoice-proof.webp"},
   {"font": "접지선", "title": "왼쪽은 소금밭", "src": "samples/FoldRegister.webp"},
   {"font": "접지선", "title": "동쪽과 서쪽", "src": "samples/FoldRegister-proof.webp"},
+  {"font": "세로비", "title": "고인 빗물", "src": "samples/Forms-rain-column.webp"},
   {"font": "세로비", "title": "비가 그친 뒤에도", "src": "samples/RainColumn.webp"},
   {"font": "세로비", "title": "물, 잎, 빗방울.", "src": "samples/RainColumn-proof.webp"},
   {font:"신문 본문체",title:"우산 하나가 지나간 골목",src:"samples/ReadPress.webp"},

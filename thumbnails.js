@@ -1079,5 +1079,10 @@ const thumbnails = {
     "file": "thumbs/96242f01363afa81.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-rain-column.webp": {
+    "file": "thumbs/6cc2245f06648a72.webp",
+    "width": 640,
+    "height": 394
   }
 };
