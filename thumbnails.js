@@ -934,5 +934,10 @@ const thumbnails = {
     "file": "thumbs/63ed618cb2208571.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-banggeut-jumul.webp": {
+    "file": "thumbs/0a19164eeb3b2167.webp",
+    "width": 640,
+    "height": 394
   }
 };

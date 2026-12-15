@@ -21,6 +21,7 @@ const samples = [
   {"font": "방긋 접힘", "title": "편지 한 장의 각도", "src": "samples/Forms-banggeut-jeophim.webp"},
   {"font": "방긋 접힘", "title": "종이를 접으면 작은 음악이 피어난다.", "src": "samples/BanggeutJeophim.webp"},
   {"font": "방긋 접힘", "title": "종이를 접으면 작은 음악이 피어난다.", "src": "samples/BanggeutJeophim-proof.webp"},
+  {"font": "방긋 주물", "title": "단단한 표면", "src": "samples/Forms-banggeut-jumul.webp"},
   {"font": "방긋 주물", "title": "차갑게 굳어도 중심은 단단하게.", "src": "samples/BanggeutJumul.webp"},
   {"font": "방긋 주물", "title": "차갑게 굳어도 중심은 단단하게.", "src": "samples/BanggeutJumul-proof.webp"},
   {"font": "방긋 밀랍", "title": "고요한 밤, 밀랍에 맺힌 빛.", "src": "samples/BanggeutMillap.webp"},
