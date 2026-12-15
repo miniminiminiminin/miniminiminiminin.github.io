@@ -524,7 +524,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-open/ReadOpen.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-open/OFL.txt" },
   },
-  {"id": "interlude", "name": "막간 활자", "type": "제목용", "moods": ["고전적인", "세련된"], "features": ["좁은폭", "빗면"], "tags": ["Interlude", "영화", "티켓", "간판", "상영표", "OFL", "고전적인", "세련된", "좁은폭", "빗면", "입장권"], "about": "영화관 입장권에 찍힌 좁은 활자를 그렸습니다. 네모의 두 모서리를 비스듬히 잘라 내고, 영문 가로획은 허리보다 높게 올렸습니다.", "file": "fonts/interlude/Interlude.zip", "faces": [{"name": "Regular", "file": "fonts/interlude/Interlude.ttf", "web": "fonts/interlude/Interlude.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/interlude/Interlude.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/interlude/OFL.txt"}},
+  {"id": "interlude", "revision": "3864e8a26767", "name": "막간 활자", "type": "제목용", "moods": ["고전적인", "세련된"], "features": ["좁은폭", "빗면"], "tags": ["Interlude", "영화", "티켓", "간판", "상영표", "OFL", "고전적인", "세련된", "좁은폭", "빗면", "입장권"], "about": "영화관 입장권에 찍힌 좁은 활자를 그렸습니다. 네모의 두 모서리를 비스듬히 잘라 내고, 영문 가로획은 허리보다 높게 올렸습니다.", "file": "fonts/interlude/Interlude.zip", "faces": [{"name": "Regular", "file": "fonts/interlude/Interlude.ttf", "web": "fonts/interlude/Interlude.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/interlude/Interlude.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/interlude/OFL.txt"}},
   {
     id: "read-precision",
     name: "정밀 고딕",
