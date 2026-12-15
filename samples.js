@@ -69,6 +69,7 @@ const samples = [
   {"font": "HPY 매듭결", "title": "편지를 읽는 저녁", "src": "samples/Forms-hpy-maedeupgyeol.webp"},
   {"font": "HPY 매듭결", "title": "HPY 매듭결", "src": "samples/HPYMaedeupgyeol.webp"},
   {"font": "HPY 매듭결", "title": "HPY 매듭결", "src": "samples/HPYMaedeupgyeol-proof.webp"},
+  {"font": "HPY 판형", "title": "한 권의 구조", "src": "samples/Forms-hpy-panhyeong.webp"},
   {"font": "HPY 판형", "title": "HPY 판형", "src": "samples/HPY Panhyeong.webp"},
   {"font": "HPY 판형", "title": "HPY 판형", "src": "samples/HPY Panhyeong-proof.webp"},
   {"font": "HPY 손길", "title": "HPY 손길", "src": "samples/HPYSongil.webp"},

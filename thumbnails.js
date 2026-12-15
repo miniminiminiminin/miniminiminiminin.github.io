@@ -1014,5 +1014,10 @@ const thumbnails = {
     "file": "thumbs/8f9780c407af2b0b.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-panhyeong.webp": {
+    "file": "thumbs/edab7aaf3dd9b80c.webp",
+    "width": 640,
+    "height": 394
   }
 };
