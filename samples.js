@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "길마루", "title": "한강공원 Hangang Park", "src": "samples/Gilmaru.webp"},
+  {"font": "길마루", "title": "다리 건너 왼쪽으로", "src": "samples/GilmaruNight.webp"},
   {"font": "온칸 Sans", "title": "결제 전에 한 번 더", "src": "samples/OnkanSans-130.webp"},
   {"font": "온칸 Sans", "title": "다음 열차는 08:06에 출발합니다.", "src": "samples/OnkanBoard-130.webp"},
   {"font": "말끝증발", "title": "다 해놨…는데요.", "src": "samples/BalkakFade.webp"},
