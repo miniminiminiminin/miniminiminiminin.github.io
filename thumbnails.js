@@ -1049,5 +1049,10 @@ const thumbnails = {
     "file": "thumbs/afb3d92da43e3ed3.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-moraetop-inlet.webp": {
+    "file": "thumbs/fa74e013c82b3422.webp",
+    "width": 640,
+    "height": 394
   }
 };

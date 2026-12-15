@@ -122,6 +122,7 @@ const samples = [
   {"font": "등잔심", "title": "고요한 책방", "src": "samples/Forms-wicklight.webp"},
   {"font": "등잔심", "title": "밤 열한 시의 책", "src": "samples/Wicklight.webp"},
   {"font": "등잔심", "title": "심야 낭독회", "src": "samples/Wicklight-proof.webp"},
+  {"font": "모래톱", "title": "그해 여름의 파도", "src": "samples/Forms-moraetop-inlet.webp"},
   {"font": "모래톱", "title": "물이 빠진 자리", "src": "samples/MoraetopInlet.webp"},
   {"font": "모래톱", "title": "해안에서 읽는 글자", "src": "samples/MoraetopInlet-proof.webp"},
   {"font": "차광막", "title": "참외가 왔어요", "src": "samples/ShadeCloth.webp"},
