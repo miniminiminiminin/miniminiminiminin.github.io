@@ -949,5 +949,10 @@ const thumbnails = {
     "file": "thumbs/d191b5f3640ed4e4.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-naite.webp": {
+    "file": "thumbs/f7d55c610a43e7c4.webp",
+    "width": 640,
+    "height": 394
   }
 };
