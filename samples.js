@@ -60,6 +60,7 @@ const samples = [
   {"font": "HPY 이정", "title": "시청 앞 108번", "src": "samples/Forms-hpy-ijeong.webp"},
   {"font": "HPY 이정", "title": "HPY 이정", "src": "samples/HPYIjeong.webp"},
   {"font": "HPY 이정", "title": "HPY 이정", "src": "samples/HPYIjeong-proof.webp"},
+  {"font": "HPY 자막선", "title": "첫 장면의 대사", "src": "samples/Forms-hpy-jamakseon.webp"},
   {"font": "HPY 자막선", "title": "HPY 자막선", "src": "samples/HPYJamakseon.webp"},
   {"font": "HPY 자막선", "title": "HPY 자막선", "src": "samples/HPYJamakseon-proof.webp"},
   {"font": "HPY 제도", "title": "HPY 제도", "src": "samples/HPYJedo.webp"},

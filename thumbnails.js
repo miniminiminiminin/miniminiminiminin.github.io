@@ -999,5 +999,10 @@ const thumbnails = {
     "file": "thumbs/ef016369db67fad5.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-jamakseon.webp": {
+    "file": "thumbs/470dea62811004dc.webp",
+    "width": 640,
+    "height": 394
   }
 };
