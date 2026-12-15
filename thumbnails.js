@@ -1171,12 +1171,12 @@ const thumbnails = {
     "height": 384
   },
   "samples/Gilmaru.webp": {
-    "file": "thumbs/37dfb9bce0525148.webp",
+    "file": "thumbs/aef4cf8bd88e418d.webp",
     "width": 640,
     "height": 384
   },
   "samples/GilmaruNight.webp": {
-    "file": "thumbs/d1e892def4b41475.webp",
+    "file": "thumbs/3b85a42e5b64ff29.webp",
     "width": 640,
     "height": 384
   }
