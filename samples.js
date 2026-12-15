@@ -1,6 +1,7 @@
 const samples = [
   {"font": "밤비단", "title": "첫 곡은 자정에", "src": "samples/VelvetNocturne.webp"},
   {"font": "밤비단", "title": "고요가 끝날 때", "src": "samples/VelvetNocturne-proof.webp"},
+  {"font": "한글 건축", "title": "한 칸의 여백", "src": "samples/Forms-hangeul-geonchuk.webp"},
   {"font": "한글 건축", "title": "자소가 세운 건축", "src": "samples/HangeulGeonchuk.webp"},
   {"font": "한글 건축", "title": "자소가 세운 건축", "src": "samples/HangeulGeonchuk-proof.webp"},
   {"font": "만화육성", "title": "오늘도 신나는 하루!", "src": "samples/ManhwaYukseong.webp"},

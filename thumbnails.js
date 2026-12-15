@@ -899,5 +899,10 @@ const thumbnails = {
     "file": "thumbs/3f470a796933f702.webp",
     "width": 640,
     "height": 427
+  },
+  "samples/Forms-hangeul-geonchuk.webp": {
+    "file": "thumbs/e808d7c0daba85f3.webp",
+    "width": 640,
+    "height": 394
   }
 };
