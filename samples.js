@@ -136,6 +136,7 @@ const samples = [
   {"font": "실매듭", "title": "한 땀의 기록", "src": "samples/Forms-thread-end.webp"},
   {"font": "실매듭", "title": "두 땀 건너", "src": "samples/ThreadEnd.webp"},
   {"font": "실매듭", "title": "앞면과 뒷면", "src": "samples/ThreadEnd-proof.webp"},
+  {"font": "양면활자", "title": "묻고 답하는 사이", "src": "samples/Forms-facing-voices.webp"},
   {"font": "양면활자", "title": "처음 들은 말", "src": "samples/FacingVoices.webp"},
   {"font": "양면활자", "title": "질문에서 답변으로", "src": "samples/FacingVoices-proof.webp"},
   {"font": "덧말", "title": "다시 읽은 곳", "src": "samples/MarginVoice.webp"},
