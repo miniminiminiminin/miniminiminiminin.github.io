@@ -1099,5 +1099,10 @@ const thumbnails = {
     "file": "thumbs/32fa2dfadefe655d.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-padonal.webp": {
+    "file": "thumbs/1df0210c8f89f322.webp",
+    "width": 640,
+    "height": 394
   }
 };

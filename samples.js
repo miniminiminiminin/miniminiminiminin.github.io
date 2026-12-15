@@ -240,6 +240,7 @@ const samples = [
   {"font": "육각 격자체", "title": "눈의 결정", "src": "samples/Type-hexa-lattice.webp"},
   {font:"육각 격자체",title:"결정의 질서",src:"samples/HexaLattice-Order.webp"},
   {font:"육각 격자체",title:"비틀린 원자층",src:"samples/HexaLattice-Twist.webp"},
+  {"font": "파도날", "title": "파도가 그린 곡선", "src": "samples/Forms-padonal.webp"},
   {"font": "파도날", "title": "밀려온다!", "src": "samples/Type-padonal.webp"},
   {font:"파도날",title:"부서져도 다시 파도",src:"samples/Padonal-Poster.webp"},
   {font:"파도날",title:"밤의 주파수",src:"samples/Padonal-Radio.webp"},
