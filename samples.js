@@ -1,4 +1,5 @@
 const samples = [
+  {"font": "말끝증발", "title": "다 해놨…는데요.", "src": "samples/BalkakFade.webp"},
   {"font": "영업미소", "title": "어서 오세요!", "src": "samples/BalkakSmile.webp"},
   {"font": "이악물음", "title": "네, 알겠습니다.", "src": "samples/BalkakClench.webp"},
   {"font": "비명직전", "title": "끄아아아악!!!", "src": "samples/PanicYell.webp"},

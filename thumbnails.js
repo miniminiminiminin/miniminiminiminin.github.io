@@ -1124,5 +1124,10 @@ const thumbnails = {
     "file": "thumbs/808caa19b7679e50.webp",
     "width": 640,
     "height": 384
+  },
+  "samples/BalkakFade.webp": {
+    "file": "thumbs/2e0aa09263fc5e09.webp",
+    "width": 640,
+    "height": 384
   }
 };
