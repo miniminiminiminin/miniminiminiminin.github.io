@@ -889,5 +889,15 @@ const thumbnails = {
     "file": "thumbs/5e00f18e05b63786.webp",
     "width": 640,
     "height": 905
+  },
+  "samples/VelvetNocturne.webp": {
+    "file": "thumbs/cb0350ea1d8a3096.webp",
+    "width": 640,
+    "height": 427
+  },
+  "samples/VelvetNocturne-proof.webp": {
+    "file": "thumbs/3f470a796933f702.webp",
+    "width": 640,
+    "height": 427
   }
 };
