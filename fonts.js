@@ -185,7 +185,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-rhythm/ReadRhythm.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-rhythm/OFL.txt" },
   },
-  {"id": "trailmark", "name": "산행 표식", "type": "장식용", "moods": ["힘찬", "거친"], "features": ["스텐실", "열린획"], "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL", "힘찬", "거친", "열린획", "캠핑"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
+  {"id": "trailmark", "revision": "07cb25fce51f", "name": "산행 표식", "type": "장식용", "moods": ["힘찬", "거친"], "features": ["스텐실", "열린획"], "tags": ["Trailmark", "스텐실", "야외", "산악", "장비", "등산", "OFL", "힘찬", "거친", "열린획", "캠핑"], "about": "배낭과 천막에 찍는 스텐실을 떠올렸습니다. ㅁ과 ㅇ의 위아래에 틈을 남기고, 영문과 숫자도 닫힌 공간을 열어 두었습니다.", "file": "fonts/trailmark/Trailmark.zip", "faces": [{"name": "Regular", "file": "fonts/trailmark/Trailmark.ttf", "web": "fonts/trailmark/Trailmark.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/trailmark/Trailmark.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/trailmark/OFL.txt"}},
   {
     "id": "dim-note",
     "name": "치수선",
