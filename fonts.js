@@ -433,7 +433,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-essay/ReadEssay.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-essay/OFL.txt" },
   },
-  {"id": "calyx", "name": "꽃받침", "type": "명조", "moods": ["우아한", "섬세한"], "features": ["방점", "곡선"], "tags": ["Calyx", "식물", "도감", "꽃", "잡지", "세리프", "OFL", "우아한", "섬세한", "방점", "곡선", "초대장"], "about": "얇은 가로획 끝에 꽃봉오리 모양의 방점을 달았습니다. ㅅ과 ㅈ은 긴 곡선을 타고 내려오고, 영문 세로줄은 아래에서 작게 벌어집니다.", "file": "fonts/calyx/Calyx.zip", "faces": [{"name": "Regular", "file": "fonts/calyx/Calyx.ttf", "web": "fonts/calyx/Calyx.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/calyx/Calyx.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/calyx/OFL.txt"}},
+  {"id": "calyx", "revision": "af32517c77f5", "name": "꽃받침", "type": "명조", "moods": ["우아한", "섬세한"], "features": ["방점", "곡선"], "tags": ["Calyx", "식물", "도감", "꽃", "잡지", "세리프", "OFL", "우아한", "섬세한", "방점", "곡선", "초대장"], "about": "얇은 가로획 끝에 꽃봉오리 모양의 방점을 달았습니다. ㅅ과 ㅈ은 긴 곡선을 타고 내려오고, 영문 세로줄은 아래에서 작게 벌어집니다.", "file": "fonts/calyx/Calyx.zip", "faces": [{"name": "Regular", "file": "fonts/calyx/Calyx.ttf", "web": "fonts/calyx/Calyx.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/calyx/Calyx.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/calyx/OFL.txt"}},
   {
     "id": "mass-dot",
     "name": "계량점",
