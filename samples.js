@@ -54,6 +54,7 @@ const samples = [
   {"font": "HPY 격자", "title": "변수와 함수", "src": "samples/Forms-hpy-gyeokja.webp"},
   {"font": "HPY 격자", "title": "HPY 격자", "src": "samples/HpyGyeokja.webp"},
   {"font": "HPY 격자", "title": "HPY 격자", "src": "samples/HpyGyeokja-proof.webp"},
+  {"font": "HPY 활판", "title": "이번 호의 표지", "src": "samples/Forms-hpy-hwalpan.webp"},
   {"font": "HPY 활판", "title": "HPY 활판", "src": "samples/HPYHwalpan.webp"},
   {"font": "HPY 활판", "title": "HPY 활판", "src": "samples/HPYHwalpan-proof.webp"},
   {"font": "HPY 이정", "title": "HPY 이정", "src": "samples/HPYIjeong.webp"},

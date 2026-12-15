@@ -989,5 +989,10 @@ const thumbnails = {
     "file": "thumbs/56c70fae12375235.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-hwalpan.webp": {
+    "file": "thumbs/60b3d5742099005a.webp",
+    "width": 640,
+    "height": 394
   }
 };
