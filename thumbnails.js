@@ -919,5 +919,10 @@ const thumbnails = {
     "file": "thumbs/e276e7e067910754.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-banggeut-deulsum.webp": {
+    "file": "thumbs/ed669be53488051e.webp",
+    "width": 640,
+    "height": 394
   }
 };

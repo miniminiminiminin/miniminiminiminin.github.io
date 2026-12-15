@@ -12,6 +12,7 @@ const samples = [
   {"font": "방긋 빙열", "title": "한겨울의 균열", "src": "samples/Forms-banggeut-bingyeol.webp"},
   {"font": "방긋 빙열", "title": "균열 속에서도 중심을 지키다.", "src": "samples/BanggeutBingyeol.webp"},
   {"font": "방긋 빙열", "title": "균열 속에서도 중심을 지키다.", "src": "samples/BanggeutBingyeol-proof.webp"},
+  {"font": "방긋 들숨", "title": "천천히 들이쉬기", "src": "samples/Forms-banggeut-deulsum.webp"},
   {"font": "방긋 들숨", "title": "방긋 들숨", "src": "samples/BanggeutDeulsum.webp"},
   {"font": "방긋 들숨", "title": "방긋 들숨", "src": "samples/BanggeutDeulsum-proof.webp"},
   {"font": "방긋 저기압", "title": "비가 내려도 마음은 이곳에.", "src": "samples/BanggeutJeogiap.webp"},
