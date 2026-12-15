@@ -1159,5 +1159,15 @@ const thumbnails = {
     "file": "thumbs/609aba0f3840fd7e.webp",
     "width": 640,
     "height": 384
+  },
+  "samples/OnkanSans-130.webp": {
+    "file": "thumbs/178c2dc552345d4e.webp",
+    "width": 640,
+    "height": 384
+  },
+  "samples/OnkanBoard-130.webp": {
+    "file": "thumbs/fe527f93f5ecb75e.webp",
+    "width": 640,
+    "height": 384
   }
 };
