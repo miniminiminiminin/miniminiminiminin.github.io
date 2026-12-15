@@ -1094,5 +1094,10 @@ const thumbnails = {
     "file": "thumbs/b2a1a8bcc83003ff.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-calyx.webp": {
+    "file": "thumbs/32fa2dfadefe655d.webp",
+    "width": 640,
+    "height": 394
   }
 };
