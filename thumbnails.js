@@ -1019,5 +1019,10 @@ const thumbnails = {
     "file": "thumbs/edab7aaf3dd9b80c.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-songil.webp": {
+    "file": "thumbs/9e8973835adf4358.webp",
+    "width": 640,
+    "height": 394
   }
 };
