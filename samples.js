@@ -36,6 +36,7 @@ const samples = [
   {"font": "방긋 엮음", "title": "비단 한 필", "src": "samples/Forms-banggeut-yeokkeum.webp"},
   {"font": "방긋 엮음", "title": "한 올의 마음을 곱게 엮다.", "src": "samples/BanggeutYeokkeum.webp"},
   {"font": "방긋 엮음", "title": "한 올의 마음을 곱게 엮다.", "src": "samples/BanggeutYeokkeum-proof.webp"},
+  {"font": "방긋 영사", "title": "마지막 장면", "src": "samples/Forms-banggeut-yeongsa.webp"},
   {"font": "방긋 영사", "title": "흔들리는 장면에도 작은 빛은 남는다.", "src": "samples/BanggeutYeongsa.webp"},
   {"font": "방긋 영사", "title": "흔들리는 장면에도 작은 빛은 남는다.", "src": "samples/BanggeutYeongsa-proof.webp"},
   {"font": "극장1920", "title": "극장1920", "src": "samples/Geukjang1920.webp"},

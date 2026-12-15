@@ -959,5 +959,10 @@ const thumbnails = {
     "file": "thumbs/6799ccbcf26a8f5a.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-banggeut-yeongsa.webp": {
+    "file": "thumbs/e06b797c5c5e8a57.webp",
+    "width": 640,
+    "height": 394
   }
 };
