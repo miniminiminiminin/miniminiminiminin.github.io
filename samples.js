@@ -48,6 +48,7 @@ const samples = [
   {"font": "긴장선", "title": "한 번의 역전", "src": "samples/Forms-ginjangseon.webp"},
   {"font": "긴장선", "title": "긴장선", "src": "samples/Ginjangseon.webp"},
   {"font": "긴장선", "title": "긴장선", "src": "samples/Ginjangseon-proof.webp"},
+  {"font": "HPY 계기", "title": "분기별 변동", "src": "samples/Forms-hpy-gyegi.webp"},
   {"font": "HPY 계기", "title": "HPY 계기", "src": "samples/HPYGyegi.webp"},
   {"font": "HPY 계기", "title": "HPY 계기", "src": "samples/HPYGyegi-proof.webp"},
   {"font": "HPY 격자", "title": "HPY 격자", "src": "samples/HpyGyeokja.webp"},

@@ -979,5 +979,10 @@ const thumbnails = {
     "file": "thumbs/f9103a0281ab82b8.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-hpy-gyegi.webp": {
+    "file": "thumbs/a7e9fcd29a38eb03.webp",
+    "width": 640,
+    "height": 394
   }
 };
