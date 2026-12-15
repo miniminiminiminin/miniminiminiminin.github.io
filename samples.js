@@ -4,6 +4,7 @@ const samples = [
   {"font": "한글 건축", "title": "한 칸의 여백", "src": "samples/Forms-hangeul-geonchuk.webp"},
   {"font": "한글 건축", "title": "자소가 세운 건축", "src": "samples/HangeulGeonchuk.webp"},
   {"font": "한글 건축", "title": "자소가 세운 건축", "src": "samples/HangeulGeonchuk-proof.webp"},
+  {"font": "만화육성", "title": "이번엔 내 차례!", "src": "samples/Forms-manhwa-yukseong.webp"},
   {"font": "만화육성", "title": "오늘도 신나는 하루!", "src": "samples/ManhwaYukseong.webp"},
   {"font": "만화육성", "title": "오늘도 신나는 하루!", "src": "samples/ManhwaYukseong-proof.webp"},
   {"font": "방긋 물빛", "title": "여름의 빛은 물결 위에 오래 머물렀다.", "src": "samples/BanggeutWaterlight-proof.webp"},

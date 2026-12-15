@@ -904,5 +904,10 @@ const thumbnails = {
     "file": "thumbs/e808d7c0daba85f3.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-manhwa-yukseong.webp": {
+    "file": "thumbs/1bb84dfa60359ad8.webp",
+    "width": 640,
+    "height": 394
   }
 };
