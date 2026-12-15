@@ -472,7 +472,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-novel/ReadNovel.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-novel/OFL.txt" },
   },
-  {"id": "puddle", "name": "첨벙이", "type": "손글씨", "moods": ["귀여운", "발랄한"], "features": ["둥근획", "들린획끝"], "tags": ["Puddle", "그림책", "동요", "어린이", "그림일기", "OFL", "귀여운", "발랄한", "둥근획", "들린획끝", "동화"], "about": "빗물에 발을 구를 때처럼 글자의 발끝이 살짝 들립니다. 통통한 동그라미와 아래로 휘는 영문 소문자를 함께 그렸습니다.", "file": "fonts/puddle/Puddle.zip", "faces": [{"name": "Regular", "file": "fonts/puddle/Puddle.ttf", "web": "fonts/puddle/Puddle.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/puddle/Puddle.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/puddle/OFL.txt"}},
+  {"id": "puddle", "revision": "3c3148f1214c", "name": "첨벙이", "type": "손글씨", "moods": ["귀여운", "발랄한"], "features": ["둥근획", "들린획끝"], "tags": ["Puddle", "그림책", "동요", "어린이", "그림일기", "OFL", "귀여운", "발랄한", "둥근획", "들린획끝", "동화"], "about": "빗물에 발을 구를 때처럼 글자의 발끝이 살짝 들립니다. 통통한 동그라미와 아래로 휘는 영문 소문자를 함께 그렸습니다.", "file": "fonts/puddle/Puddle.zip", "faces": [{"name": "Regular", "file": "fonts/puddle/Puddle.ttf", "web": "fonts/puddle/Puddle.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/puddle/Puddle.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/puddle/OFL.txt"}},
   {
     id: "read-micro",
     name: "미세 화면 고딕",
