@@ -394,7 +394,7 @@ const fonts = [
     extras: [{ name: "설치용·웹폰트·라이선스 ZIP", file: "fonts/read-even-serif/ReadEvenSerif.zip" }],
     license: { name: "SIL Open Font License 1.1", url: "fonts/read-even-serif/OFL.txt" },
   },
-  {"id": "velodrome", "name": "한 바퀴", "type": "제목용", "moods": ["역동적인", "경쾌한"], "features": ["기울임", "속도감"], "tags": ["Velodrome", "스포츠", "자전거", "경주", "기울임", "OFL", "역동적인", "경쾌한", "속도감"], "about": "트랙을 도는 자전거처럼 세로획을 앞으로 눕혔습니다. 가로획 뒤로 짧은 꼬리가 남고, ㅇ과 숫자 0은 긴 경기장을 닮았습니다.", "file": "fonts/velodrome/Velodrome.zip", "faces": [{"name": "Regular", "file": "fonts/velodrome/Velodrome.ttf", "web": "fonts/velodrome/Velodrome.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/velodrome/Velodrome.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/velodrome/OFL.txt"}},
+  {"id": "velodrome", "revision": "3932af981889", "name": "한 바퀴", "type": "제목용", "moods": ["역동적인", "경쾌한"], "features": ["기울임", "속도감"], "tags": ["Velodrome", "스포츠", "자전거", "경주", "기울임", "OFL", "역동적인", "경쾌한", "속도감"], "about": "트랙을 도는 자전거처럼 세로획을 앞으로 눕혔습니다. 가로획 뒤로 짧은 꼬리가 남고, ㅇ과 숫자 0은 긴 경기장을 닮았습니다.", "file": "fonts/velodrome/Velodrome.zip", "faces": [{"name": "Regular", "file": "fonts/velodrome/Velodrome.ttf", "web": "fonts/velodrome/Velodrome.woff2"}], "extras": [{"name": "설치용·웹폰트·라이선스 ZIP", "file": "fonts/velodrome/Velodrome.zip"}], "license": {"name": "SIL Open Font License 1.1", "url": "fonts/velodrome/OFL.txt"}},
   {
     "id": "stack-index",
     "name": "서가색인",
