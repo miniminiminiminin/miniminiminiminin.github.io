@@ -1119,5 +1119,10 @@ const thumbnails = {
     "file": "thumbs/3fda0fa375a1935f.webp",
     "width": 640,
     "height": 384
+  },
+  "samples/BalkakSmile.webp": {
+    "file": "thumbs/808caa19b7679e50.webp",
+    "width": 640,
+    "height": 384
   }
 };
