@@ -974,5 +974,10 @@ const thumbnails = {
     "file": "thumbs/81d837016370d3a1.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-ginjangseon.webp": {
+    "file": "thumbs/f9103a0281ab82b8.webp",
+    "width": 640,
+    "height": 394
   }
 };

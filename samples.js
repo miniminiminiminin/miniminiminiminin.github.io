@@ -45,6 +45,7 @@ const samples = [
   {"font": "금박활자", "title": "첫 번째 장", "src": "samples/Forms-geumbak-hwalja.webp"},
   {"font": "금박활자", "title": "금박활자", "src": "samples/GeumbakHwalja.webp"},
   {"font": "금박활자", "title": "금박활자", "src": "samples/GeumbakHwalja-proof.webp"},
+  {"font": "긴장선", "title": "한 번의 역전", "src": "samples/Forms-ginjangseon.webp"},
   {"font": "긴장선", "title": "긴장선", "src": "samples/Ginjangseon.webp"},
   {"font": "긴장선", "title": "긴장선", "src": "samples/Ginjangseon-proof.webp"},
   {"font": "HPY 계기", "title": "HPY 계기", "src": "samples/HPYGyegi.webp"},
