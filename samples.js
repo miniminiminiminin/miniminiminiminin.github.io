@@ -57,6 +57,7 @@ const samples = [
   {"font": "HPY 활판", "title": "이번 호의 표지", "src": "samples/Forms-hpy-hwalpan.webp"},
   {"font": "HPY 활판", "title": "HPY 활판", "src": "samples/HPYHwalpan.webp"},
   {"font": "HPY 활판", "title": "HPY 활판", "src": "samples/HPYHwalpan-proof.webp"},
+  {"font": "HPY 이정", "title": "시청 앞 108번", "src": "samples/Forms-hpy-ijeong.webp"},
   {"font": "HPY 이정", "title": "HPY 이정", "src": "samples/HPYIjeong.webp"},
   {"font": "HPY 이정", "title": "HPY 이정", "src": "samples/HPYIjeong-proof.webp"},
   {"font": "HPY 자막선", "title": "HPY 자막선", "src": "samples/HPYJamakseon.webp"},
