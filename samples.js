@@ -139,6 +139,7 @@ const samples = [
   {"font": "양면활자", "title": "묻고 답하는 사이", "src": "samples/Forms-facing-voices.webp"},
   {"font": "양면활자", "title": "처음 들은 말", "src": "samples/FacingVoices.webp"},
   {"font": "양면활자", "title": "질문에서 답변으로", "src": "samples/FacingVoices-proof.webp"},
+  {"font": "덧말", "title": "각주에 남긴 말", "src": "samples/Forms-margin-voice.webp"},
   {"font": "덧말", "title": "다시 읽은 곳", "src": "samples/MarginVoice.webp"},
   {"font": "덧말", "title": "주 번호 13과 18", "src": "samples/MarginVoice-proof.webp"},
   {"font": "접지선", "title": "왼쪽은 소금밭", "src": "samples/FoldRegister.webp"},

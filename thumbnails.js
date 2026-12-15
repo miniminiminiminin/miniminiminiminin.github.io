@@ -1074,5 +1074,10 @@ const thumbnails = {
     "file": "thumbs/a71ac2e92d037e8e.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-margin-voice.webp": {
+    "file": "thumbs/96242f01363afa81.webp",
+    "width": 640,
+    "height": 394
   }
 };
