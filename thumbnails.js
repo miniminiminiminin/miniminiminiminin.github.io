@@ -1034,5 +1034,10 @@ const thumbnails = {
     "file": "thumbs/02273c8ea99efdde.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-tteollim-set.webp": {
+    "file": "thumbs/926d579f59f857b4.webp",
+    "width": 640,
+    "height": 394
   }
 };

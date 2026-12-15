@@ -113,6 +113,7 @@ const samples = [
   {"font": "중계석", "title": "09에서 10으로", "src": "samples/LiveCall-proof.webp"},
   {"font": "첫발끝", "title": "한 발씩 가볍게!", "src": "samples/ToeTap.webp"},
   {"font": "첫발끝", "title": "가볍게 뛰어 봐", "src": "samples/ToeTap-proof.webp"},
+  {"font": "떨림판", "title": "다음 곡은 자정에", "src": "samples/Forms-tteollim-set.webp"},
   {"font": "떨림판", "title": "여덟 마디 뒤에", "src": "samples/TteollimSet.webp"},
   {"font": "떨림판", "title": "다음 곡은 일곱 시", "src": "samples/TteollimSet-proof.webp"},
   {"font": "둥근숨", "title": "바람 따라 가요", "src": "samples/BreathMark.webp"},
