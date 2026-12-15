@@ -1089,5 +1089,10 @@ const thumbnails = {
     "file": "thumbs/9972be61ec82e2d4.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-velodrome.webp": {
+    "file": "thumbs/b2a1a8bcc83003ff.webp",
+    "width": 640,
+    "height": 394
   }
 };

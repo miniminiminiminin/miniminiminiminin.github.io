@@ -186,6 +186,7 @@ const samples = [
   {"font": "상자판", "title": "108번 부표", "src": "samples/Edition-crate-cut.webp"},
   {"font": "상자판", "title": "부품 상자 적재 표기", "src": "samples/crate-cut.webp"},
   {font:"저대비 명조",title:"밤의 독서실",src:"samples/ReadEvenSerif.webp"},
+  {"font": "한 바퀴", "title": "곡선을 돌아", "src": "samples/Forms-velodrome.webp"},
   {"font": "한 바퀴", "title": "마지막 한 바퀴", "src": "samples/Edition-velodrome.webp"},
   {"font": "한 바퀴", "title": "한 바퀴 더", "src": "samples/Velodrome.webp"},
   {"font": "서가색인", "title": "헌책방 지도", "src": "samples/Type-stack-index.webp"},
