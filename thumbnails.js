@@ -1104,5 +1104,15 @@ const thumbnails = {
     "file": "thumbs/1df0210c8f89f322.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/PanicYell.webp": {
+    "file": "thumbs/a65673c8062f6c41.webp",
+    "width": 640,
+    "height": 360
+  },
+  "samples/PanicYell-Type.webp": {
+    "file": "thumbs/df2cc38deaa33862.webp",
+    "width": 640,
+    "height": 480
   }
 };

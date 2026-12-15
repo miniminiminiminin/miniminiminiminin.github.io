@@ -1,4 +1,6 @@
 const samples = [
+  {"font": "비명직전", "title": "끄아아아악!!!", "src": "samples/PanicYell.webp"},
+  {"font": "비명직전", "title": "저장... 안 했어?!", "src": "samples/PanicYell-Type.webp"},
   {"font": "밤비단", "title": "첫 곡은 자정에", "src": "samples/VelvetNocturne.webp"},
   {"font": "밤비단", "title": "고요가 끝날 때", "src": "samples/VelvetNocturne-proof.webp"},
   {"font": "한글 건축", "title": "한 칸의 여백", "src": "samples/Forms-hangeul-geonchuk.webp"},
