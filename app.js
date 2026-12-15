@@ -246,6 +246,11 @@ $("#reset").onclick = () => {
 };
 updateSize();
 
+// Binary-only releases can keep their existing cover image.
+function fontUrl(font, path) {
+  return font.revision ? path + "?v=" + font.revision : path;
+}
+
 // Load only the requested cut when its preview approaches the screen.
 const loads = new Map();
 function getFace(font) {
@@ -260,10 +265,11 @@ function getFace(font) {
   }
   const key = "preview-" + font.id + "-" + index;
   if (!loads.has(key)) {
-    // Each re-typeset cover carries the release's content hash.
+    // Fall back to the cover hash for older releases.
     const first = photos.get(font.id)?.[0];
     const version = first && typeof thumbnails !== "undefined" && thumbnails[first.src]?.file;
-    const url = encodeURI(src) + (version ? "?v=" + version.split("/").pop().split(".")[0] : "");
+    const revision = font.revision || (version && version.split("/").pop().split(".")[0]);
+    const url = encodeURI(src) + (revision ? "?v=" + revision : "");
     const resource = new FontFace(key, 'url("' + url + '")');
     loads.set(
       key,
@@ -379,7 +385,7 @@ function fontCard(font) {
   } else foot.append(el("span", "cut", font.faces[0].name));
   const portfolio = photos.get(font.id);
   if (portfolio.length) foot.append(action("견본", () => show(portfolio, 0), "sample", "photo"));
-  const download = link("다운로드", font.file, true);
+  const download = link("다운로드", fontUrl(font, font.file), true);
   download.prepend(icon("save"));
   download.className = "download";
   download.setAttribute(
@@ -493,10 +499,10 @@ function details(font) {
   const links = el("div", "files");
   for (const face of font.faces) {
     for (const path of [face.file, face.web].filter(Boolean)) {
-      links.append(link(face.name + " " + path.split(".").pop().toUpperCase() + " ↓", path, true));
+      links.append(link(face.name + " " + path.split(".").pop().toUpperCase() + " ↓", fontUrl(font, path), true));
     }
   }
-  for (const extra of font.extras || []) links.append(link(extra.name + " ↓", extra.file, true));
+  for (const extra of font.extras || []) links.append(link(extra.name + " ↓", extra.file === font.file ? fontUrl(font, extra.file) : extra.file, true));
   if (font.specimen) links.append(link("견본 PDF ↗", font.specimen));
   box.append(el("h3", "", "파일별 다운로드"), links, el("h3", "", "사용 조건"));
   box.append(
