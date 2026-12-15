@@ -1029,5 +1029,10 @@ const thumbnails = {
     "file": "thumbs/0b8c3a53dfb7e4b8.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-last-stroke.webp": {
+    "file": "thumbs/02273c8ea99efdde.webp",
+    "width": 640,
+    "height": 394
   }
 };
