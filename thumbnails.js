@@ -1116,7 +1116,7 @@ const thumbnails = {
     "height": 480
   },
   "samples/BalkakClench.webp": {
-    "file": "thumbs/4f7299b6daef9d0e.webp",
+    "file": "thumbs/3fda0fa375a1935f.webp",
     "width": 640,
     "height": 384
   }
