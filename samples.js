@@ -39,6 +39,7 @@ const samples = [
   {"font": "방긋 영사", "title": "마지막 장면", "src": "samples/Forms-banggeut-yeongsa.webp"},
   {"font": "방긋 영사", "title": "흔들리는 장면에도 작은 빛은 남는다.", "src": "samples/BanggeutYeongsa.webp"},
   {"font": "방긋 영사", "title": "흔들리는 장면에도 작은 빛은 남는다.", "src": "samples/BanggeutYeongsa-proof.webp"},
+  {"font": "극장1920", "title": "청춘의 극장", "src": "samples/Forms-geukjang1920.webp"},
   {"font": "극장1920", "title": "극장1920", "src": "samples/Geukjang1920.webp"},
   {"font": "극장1920", "title": "극장1920", "src": "samples/Geukjang1920-proof.webp"},
   {"font": "금박활자", "title": "금박활자", "src": "samples/GeumbakHwalja.webp"},

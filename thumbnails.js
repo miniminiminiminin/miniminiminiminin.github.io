@@ -964,5 +964,10 @@ const thumbnails = {
     "file": "thumbs/e06b797c5c5e8a57.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-geukjang1920.webp": {
+    "file": "thumbs/2fb26161c4be20a2.webp",
+    "width": 640,
+    "height": 394
   }
 };
