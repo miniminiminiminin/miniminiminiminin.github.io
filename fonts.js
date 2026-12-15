@@ -958,6 +958,7 @@ const fonts = [
   },
   {
     id: "byeolbit16",
+    revision: "d87de5c6ee4a",
     name: "별빛 16",
     type: "픽셀",
     "moods": ["귀여운", "복고풍"], "features": ["픽셀", "16비트"], tags: ["별빛", "Byeolbit 16", "한글", "레트로", "게임", "도트", "비트맵", "Pixel", "Bitmap", "RPG", "귀여운", "복고풍", "픽셀", "16비트", "대화창"],
