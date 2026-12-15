@@ -7,6 +7,7 @@ const samples = [
   {"font": "만화육성", "title": "이번엔 내 차례!", "src": "samples/Forms-manhwa-yukseong.webp"},
   {"font": "만화육성", "title": "오늘도 신나는 하루!", "src": "samples/ManhwaYukseong.webp"},
   {"font": "만화육성", "title": "오늘도 신나는 하루!", "src": "samples/ManhwaYukseong-proof.webp"},
+  {"font": "방긋 물빛", "title": "청빛에 번진 물결", "src": "samples/Forms-banggeut-waterlight.webp"},
   {"font": "방긋 물빛", "title": "여름의 빛은 물결 위에 오래 머물렀다.", "src": "samples/BanggeutWaterlight-proof.webp"},
   {"font": "방긋 빙열", "title": "균열 속에서도 중심을 지키다.", "src": "samples/BanggeutBingyeol.webp"},
   {"font": "방긋 빙열", "title": "균열 속에서도 중심을 지키다.", "src": "samples/BanggeutBingyeol-proof.webp"},

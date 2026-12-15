@@ -909,5 +909,10 @@ const thumbnails = {
     "file": "thumbs/1bb84dfa60359ad8.webp",
     "width": 640,
     "height": 394
+  },
+  "samples/Forms-banggeut-waterlight.webp": {
+    "file": "thumbs/efb255b22f300048.webp",
+    "width": 640,
+    "height": 394
   }
 };
