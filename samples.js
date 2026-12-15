@@ -75,6 +75,7 @@ const samples = [
   {"font": "HPY 손길", "title": "알림 한 건", "src": "samples/Forms-hpy-songil.webp"},
   {"font": "HPY 손길", "title": "HPY 손길", "src": "samples/HPYSongil.webp"},
   {"font": "HPY 손길", "title": "HPY 손길", "src": "samples/HPYSongil-proof.webp"},
+  {"font": "HPY 쐐기", "title": "전면 개편", "src": "samples/Forms-hpy-sswaegi.webp"},
   {"font": "HPY 쐐기", "title": "HPY 쐐기", "src": "samples/HPYSswaegi.webp"},
   {"font": "HPY 쐐기", "title": "HPY 쐐기", "src": "samples/HPYSswaegi-proof.webp"},
   {"font": "얇은얼음", "title": "찬 공기의 결", "src": "samples/ClearIce.webp"},
